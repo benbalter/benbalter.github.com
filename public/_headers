@@ -67,6 +67,13 @@
   ! Cache-Control
   Cache-Control: no-store
 
+# Cloudflare health-check target (src/pages/health.json.ts): always fresh, and
+# kept out of search results
+/health.json
+  ! Cache-Control
+  Cache-Control: no-store
+  X-Robots-Tag: noindex
+
 # Link-preview metadata, fetched by post pages; changes only when posts do
 /posts-meta.json
   ! Cache-Control

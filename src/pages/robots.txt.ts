@@ -7,12 +7,14 @@
 
 import type { APIRoute } from 'astro';
 
-// Paths to disallow from crawling. Only list URLs that 404 or are crawl traps.
+// Paths to disallow from crawling. Only list URLs that 404, are crawl traps,
+// or are machine endpoints like the health check.
 // Don't list pages that redirect or carry a noindex meta tag (e.g. /fine-print/,
 // /resume/linkedin/): a blocked crawler never fetches them, so it can't follow
 // the 301 or see the noindex, and may index the bare URL anyway.
 const disallowedPaths = [
   '/404.html',
+  '/health.json',
   '/open-source-demystified/',
   '/tag*',
   '/tags*',
