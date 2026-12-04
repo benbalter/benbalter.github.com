@@ -7,9 +7,8 @@ import { test, expect } from '@playwright/test';
  * of these the way production does. worker/index.test.js unit-tests the
  * Worker with a mocked ASSETS binding; these check the pieces wired together.
  *
- * Markdown content negotiation (Accept: text/markdown -> the page's .md file)
- * is a Cloudflare zone rule, which `wrangler dev` doesn't run, so it's checked
- * against production by script/check-markdown-negotiation instead.
+ * Accept: text/markdown is answered by Cloudflare's Markdown for Agents, a
+ * zone setting that `wrangler dev` doesn't run, so it isn't covered here.
  */
 
 const POST_MD = '/2014/11/06/rules-of-communicating-at-github.md';

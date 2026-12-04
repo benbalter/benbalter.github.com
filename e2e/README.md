@@ -59,7 +59,7 @@ npx playwright test --project=chromium
 
 ### Testing Against an Existing Server
 
-Tests run against the production Worker ([`worker/index.js`](../worker/index.js)) served locally by `wrangler dev --local` on `127.0.0.1:8792`, not `astro preview`. That way they cover what production serves: Markdown content negotiation, `POST /api/event`, `public/_headers`, the built `_redirects`, trailing-slash redirects, and the 404 page. Local mode needs no Cloudflare login.
+Tests run against the production Worker ([`worker/index.js`](../worker/index.js)) served locally by `wrangler dev --local` on `127.0.0.1:8792`, not `astro preview`. That way they cover what production serves: `POST /api/event`, `public/_headers`, the built `_redirects`, trailing-slash redirects, and the 404 page. Local mode needs no Cloudflare login.
 
 Playwright reuses a Worker that's already running on that port, so you can keep one up between runs:
 

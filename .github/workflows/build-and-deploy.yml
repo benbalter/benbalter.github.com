@@ -78,11 +78,6 @@ jobs:
       - name: Validate built _redirects
         run: script/validate-redirects dist-astro/_redirects
 
-      # The zone's Markdown negotiation rewrite can't check that a file exists,
-      # so a page without its .md sibling would 404 for agents.
-      - name: Validate Markdown siblings
-        run: script/validate-markdown-siblings dist-astro
-
       # Tag and describe each Worker version with its commit, so Cloudflare's
       # version list (and its one-click rollback) says which commit is which.
       # The subject is read from git inside the script rather than from the

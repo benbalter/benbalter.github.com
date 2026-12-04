@@ -68,7 +68,7 @@ const canonicalPath = rawPath === '/' || rawPath.endsWith('/') || /\.[a-z0-9]+$/
   ? rawPath
   : rawPath + '/';
 const canonicalUrl = new URL(canonicalPath, siteConfig.url).toString();
-// Pages with a pre-built .md sibling advertise it, for agents that don't negotiate
+// Pages with a pre-built .md sibling advertise it
 const markdownPath = markdownAlternatePath(canonicalPath);
 
 // Resolve robots directives. An explicit `robots` value (from post/page

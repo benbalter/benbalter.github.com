@@ -1,8 +1,7 @@
 /**
- * Homepage Markdown representation for agent content negotiation.
- *
- * Emitted at `/index.md` and served by the Worker (worker/index.js) when a
- * request for `/` carries `Accept: text/markdown`. The homepage has no single
+ * Homepage Markdown representation, emitted at `/index.md` and linked from
+ * llms.txt and the homepage's `<link rel="alternate">`. (Accept: text/markdown
+ * on `/` gets Cloudflare's Markdown for Agents conversion instead.) The homepage has no single
  * Markdown source, so this composes a concise overview — site description,
  * primary pages, and recent posts — rather than converting the rendered HTML.
  */

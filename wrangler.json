@@ -6,7 +6,7 @@
     "directory": "./dist-astro",
     "not_found_handling": "404-page",
     "binding": "ASSETS",
-    "//": "Run the Worker only for /api/event; every other request is served by the asset layer (_headers and _redirects still apply) without counting against the account's daily Worker request cap. Markdown content negotiation (Accept: text/markdown -> the page's .md sibling, plus Vary: Accept) is done by Cloudflare zone rules on the balter.com zone (a URL Rewrite Rule and Response Header Transform Rules), not here. worker/routing.test.js guards this list.",
+    "//": "Run the Worker only for /api/event; every other request is served by the asset layer (_headers and _redirects still apply) without counting against the account's daily Worker request cap. Accept: text/markdown is answered by Cloudflare's Markdown for Agents, a balter.com zone setting, not here. worker/routing.test.js guards this list.",
     "run_worker_first": ["/api/event"]
   },
   "analytics_engine_datasets": [

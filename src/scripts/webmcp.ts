@@ -9,10 +9,10 @@
  *
  * Both tools are read-only and reuse what the site already builds:
  * - `search_site` queries the Pagefind index the search modal uses.
- * - `get_page` asks for `Accept: text/markdown`, which the zone's rewrite rule
- *   answers with the page's pre-built `.md` sibling. Pages without one (and
- *   local previews, which skip the zone rules) come back as HTML, so the
- *   article text is pulled out of that instead.
+ * - `get_page` asks for `Accept: text/markdown`, which Cloudflare's Markdown
+ *   for Agents answers with the page converted to Markdown. Local previews
+ *   don't run it and get HTML, so the article text is pulled out of that
+ *   instead.
  *
  * Posts tied to Ben's book carry a one-line, factual note saying so (from
  * /book.json), and `get_book` describes the book itself. Only those posts get

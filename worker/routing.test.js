@@ -6,8 +6,8 @@ import { describe, it, expect } from 'vitest';
  * Guards `assets.run_worker_first` in wrangler.json. Only /api/event needs the
  * Worker; anything else it matches is a Worker run (counted against the
  * account's daily request cap) that just passes an asset through. Markdown
- * content negotiation is done by zone rules, not the Worker, so pages must
- * stay off this list too.
+ * for agents is a zone setting (Markdown for Agents), not the Worker, so pages
+ * must stay off this list too.
  */
 const { assets } = JSON.parse(
   readFileSync(new URL('../wrangler.json', import.meta.url), 'utf8'),

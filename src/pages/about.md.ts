@@ -1,8 +1,6 @@
 /**
- * About — Markdown (.md) representation for agent content negotiation.
- *
- * Emitted at `/about.md` and served by the Worker (worker/index.js) when a
- * request for `/about/` carries `Accept: text/markdown`. Composes the same
+ * About — Markdown (.md) representation, emitted at `/about.md` and linked
+ * from llms.txt and the page's `<link rel="alternate">`. Composes the same
  * material shown on /about (src/pages/about.astro) — bio, at-a-glance facts,
  * popular writing, and contact links — from the shared sources so the .md
  * never drifts from the HTML page.

@@ -1,10 +1,10 @@
 /**
- * Per-post Markdown representation for agent content negotiation.
+ * Per-post Markdown representation.
  *
  * Emits a `.md` sibling next to each post's HTML page (e.g.
- * `/2020/01/01/slug.md` alongside `/2020/01/01/slug/`). The Worker
- * (worker/index.js) serves this file when a request for the post carries
- * `Accept: text/markdown`, falling back to HTML otherwise.
+ * `/2020/01/01/slug.md` alongside `/2020/01/01/slug/`), linked from llms.txt
+ * and the post's `<link rel="alternate">`. (Accept: text/markdown on the post
+ * URL gets Cloudflare's Markdown for Agents conversion instead.)
  *
  * Post bodies are already authored in Markdown, so the highest-fidelity
  * representation is the source itself — we only prepend the title as an H1 and

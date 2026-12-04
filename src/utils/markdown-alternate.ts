@@ -1,9 +1,8 @@
 /**
  * The `.md` sibling for a page path, or null when the page has none.
  *
- * Mirrors the pages that the zone's `Accept: text/markdown` rewrite targets
- * (and that script/validate-markdown-siblings checks): the homepage, About,
- * the résumé, and posts. Used to advertise the Markdown version with
+ * Mirrors the pages that build one in src/pages/**​/*.md.ts: the homepage,
+ * About, the résumé, and posts. Used to advertise the Markdown version with
  * `<link rel="alternate" type="text/markdown">`, so agents that don't send
  * an Accept header can still find it.
  */

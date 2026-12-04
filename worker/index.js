@@ -11,13 +11,9 @@
  * book CTA click — sent by src/scripts/track.ts) to Workers Analytics Engine.
  * Anything else that reaches the Worker falls through to the assets binding.
  *
- * Markdown content negotiation (`Accept: text/markdown` -> the page's
- * pre-built `.md` sibling from src/pages/**​/*.md.ts, with `Vary: Accept`)
- * used to live here but is now a Cloudflare URL Rewrite Rule plus Response
- * Header Transform Rules on the zone, so it no longer needs a Worker run per
- * page view. script/validate-markdown-siblings checks every page those rules
- * rewrite has its `.md` file; script/check-markdown-negotiation checks the
- * live behavior.
+ * Markdown content negotiation (`Accept: text/markdown`) used to live here.
+ * It's now Cloudflare's Markdown for Agents, a zone setting that converts the
+ * page's HTML at the edge, so it needs no Worker run per page view.
  *
  * Query events via the Analytics Engine SQL API, e.g.:
  *   SELECT blob1 AS event, blob2 AS path, SUM(_sample_interval) AS count
