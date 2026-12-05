@@ -40,7 +40,7 @@ These make writing feel machine-generated:
 **The coffee test**: read aloud. Does it sound like something you'd actually say to a colleague?
 **The "anyone test"**: could this have been written by literally anyone? If there's no personality, rewrite it.
 
-Many of these patterns are enforced mechanically by the `AIPatterns` [Vale](https://vale.sh) style (maintained in [benbalter/vale-styles](https://github.com/benbalter/vale-styles/tree/master/AIPatterns) and pulled in through `Packages` in [`.vale.ini`](../../.vale.ini)), which runs in CI via [`script/vale`](../../script/vale). Unambiguous AI tells (hedging openers, meta-commentary, "This ensures…", performative enthusiasm) are errors and block CI; transitions and setup phrases are warnings. Em dashes are flagged by the `AIPatterns.EmDash` rule (warning, being cleaned up retroactively). Run `vale <file> --minAlertLevel=suggestion` to see everything.
+Many of these patterns are enforced mechanically by the `AIPatterns` [Vale](https://vale.sh) style (maintained in [benbalter/vale-styles](https://github.com/benbalter/vale-styles/tree/main/AIPatterns) and pulled in through `Packages` in [`.vale.ini`](../../.vale.ini)), which runs in CI via [`script/vale`](../../script/vale). Unambiguous AI tells (hedging openers, meta-commentary, "This ensures…", performative enthusiasm) are errors and block CI; transitions and setup phrases are warnings. Em dashes are flagged by the `AIPatterns.EmDash` rule (warning, being cleaned up retroactively). Run `vale <file> --minAlertLevel=suggestion` to see everything.
 
 ## Grammar and Mechanics
 
@@ -69,6 +69,8 @@ Replace buzzwords with specific language:
 | move the needle | the specific metric |
 
 Cut ruthlessly: "It is important to note that" → delete. "in order to" → "to". "due to the fact that" → "because".
+
+Show the math behind any number you derived ("about a third of my meetings, 9 of 26 last month"), so a reader can check it. Define a term the first time a reader who wasn't there would trip on it. Acronyms go in the glossary instead (see Grammar and Mechanics).
 
 ## Structure
 
