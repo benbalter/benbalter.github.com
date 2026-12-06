@@ -20,7 +20,7 @@ That only applies to code created by a US government employee, an increasingly r
 
 Yet all this is academic (not to mention dry). Waldo Jaquith and Anil Dash [made a great suggestion](https://twitter.com/anildash/statuses/227476701599391744): let's be pragmatic here. :quote[Government doesn't hold on to software because they are concerned about licensing.]{#government-not-concerned-about-licensing} They hold on to software because they have better things to do, because it's not within the culture, and because there's no angry mob slamming a battering ram against the metaphorical front gates when they don't.
 
-I don't think the nuances of federal procurement law are even close to the first thing we should care about here. [^6] The concern is about whether feds should do the leg work to open source it or not. The question for us as developers, for the thought leaders in the space, isn't how should the US government best license / not license software, but *how can the open source community help it to do so.* How can we get more software out the door? In a world of finite time, *how can we make open sourcing* [^7] *a bona fide priority*?
+I don't think the nuances of federal procurement law are even close to the first thing we should care about here. [^6] The concern is about whether feds should do the leg work to open source it or not. The question for us as developers, for the people shaping policy in the space, isn't how should the US government best license / not license software, but *how can the open source community help it to do so.* How can we get more software out the door? In a world of finite time, *how can we make open sourcing* [^7] *a bona fide priority*?
 
 ## Help agencies ship the code
 

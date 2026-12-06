@@ -30,6 +30,8 @@ Does it ~~blend~~ scale? WordPress, the open source content management system, h
 
 What makes this management-free collaboration possible? Ryan Tomayko [outlines](https://tomayko.com/writings/adopt-an-open-source-process-constraints) his experience applying the open source philosophy to an entire (for-profit) venture, noting four key features to the system:
 
+<!-- vale BenBalter.Cliches = NO -->
+
 > - **Electronic**: Discussion, planning, and operations process should use a high fidelity form of electronic communication like email, GitHub.com, or chat with transcripts wherever possible. Avoid meatspace discussion and meetings.
 >
 > - **Available**: Work should be visible and expose process. Work should have a URL. It should be possible to move backward from a piece of product or a system failure and understand how it came to be that way. Prefer git, issues, pull requests, mailing lists, and chat with transcripts over URL-less mediums.
@@ -37,6 +39,8 @@ What makes this management-free collaboration possible? Ryan Tomayko [outlines](
 > - **Asynchronous**: Almost no part of the product development process requires that one person interrupt another's immediate attention or that people be in the same place at the same time, or even that people be in different places at the same time. Even small meetings or short phone calls can wreck flow so consider laying it out in (a thought out) email or sending a pull request instead.
 >
 > - **Lock free**: Avoid synchronization / lock points when designing process. This is [distributed version control](https://en.wikipedia.org/wiki/Distributed_revision_control) writ large. We don't have a development manager that grants commit bit to repositories before you can do work, or a release manager that approves deploys, or a product manager that approves work on experimental product ideas. Work toward a goal should never be blocked on approval. Push approval/rejection to the review stage or automate it, but surface work early to get feedback.
+
+<!-- vale BenBalter.Cliches = YES -->
 
 ## What if we cut the friction?
 

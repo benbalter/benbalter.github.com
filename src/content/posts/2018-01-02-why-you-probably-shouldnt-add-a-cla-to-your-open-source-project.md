@@ -19,14 +19,18 @@ Unlike licenses, however, contributor license agreements, or CLAs, are not stand
 
 I suspect projects often adopt a CLA because they don't consider (or underestimate) its impact on potential contributors and how likely those people are to contribute. Or they deliberately put minimizing legal risk ahead of maximizing the project's potential community. There's not a lot published in support of CLAs, but Julien Ponge, a CS professor, [writes](https://julien.ponge.org/blog/in-defense-of-contributor-license-agreements/):
 
+<!-- vale BenBalter.Cliches = NO -->
+
 > Requiring a contributor license agreement is a sign that you intend to sustain your project in the long run with responsible practices regarding intellectual property management. Responsible open source developers aren't afraid of signing contributor license agreements: they simply understand the legal implications of sharing source code with the rest of the world.
+
+<!-- vale BenBalter.Cliches = YES -->
 
 I'd push back on the assertion that "responsible" open source developers appreciate CLAs (or that "fear" should be the bar for adoption), as well as the implication that projects should only cater to established developers. Much of open source is about growing communities around code, and a big part of that is inspiring the next generation of software developers, especially those from non-formal backgrounds.
 
 CLAs are generally a [cover-yourself measure](https://en.wikipedia.org/wiki/Cover_your_ass), meant to keep maintainers (or the project or its corporate backer) from facing legal trouble over the community contributions they accept. They are one way to manage a maintainer's exposure to intellectual property liability, especially if that maintainer is a for-profit business. Specifically, they make ownership of (and liability for) the project's intellectual property explicit.
 
 :::objection[What if the business model is selling exceptions to the GPL?]
-Then a CLA is the cost of that business model, so be honest about who pays it. Dual licensing (copyleft for the community, a proprietary license for anyone willing to pay, the way MySQL and Qt have done it) only works if the company can relicense every line, including the ones volunteers wrote for free. Contributors notice when their gift becomes someone else's product. And the same control that lets you sell exceptions lets you change the license outright. When HashiCorp did that to Terraform, and Elastic and Redis made similar moves, forks followed (OpenTofu, OpenSearch, and Valkey), and plenty of the community went with them. A CLA can protect your revenue. It can't buy back goodwill. If all you need is to know contributors have the right to submit their code, a [Developer Certificate of Origin](https://developercertificate.org/) does that without the paperwork.
+Then a CLA is the cost of that business model, so be honest about who pays it. Dual licensing (copyleft for the community, a proprietary license for anyone willing to pay, the way MySQL and Qt have done it) only works if the company can relicense every line, including the ones volunteers wrote without pay. Contributors notice when their gift becomes someone else's product. And the same control that lets you sell exceptions lets you change the license outright. When HashiCorp did that to Terraform, and Elastic and Redis made similar moves, forks followed (OpenTofu, OpenSearch, and Valkey), and plenty of the community went with them. A CLA can protect your revenue. It can't buy back goodwill. If all you need is to know contributors have the right to submit their code, a [Developer Certificate of Origin](https://developercertificate.org/) does that without the paperwork.
 :::
 
 ## Maintainers should advocate for their community's needs
