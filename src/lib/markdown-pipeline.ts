@@ -11,6 +11,7 @@
 import type { RehypePlugin, RehypePlugins, RemarkPlugin, RemarkPlugins, ShikiConfig } from '@astrojs/markdown-remark';
 import remarkEmoji from 'remark-emoji';
 import remarkGfm from 'remark-gfm';
+import { remarkHeadingIds } from './remark-heading-ids';
 import remarkSmartypantsPlugin from 'remark-smartypants';
 import remarkTextr from 'remark-textr';
 import remarkDirective from 'remark-directive';
@@ -111,6 +112,8 @@ const remarkTextrConfig = [remarkTextr, {
 
 // Shared remark plugins list
 export const sharedRemarkPlugins = [
+  // Pinned heading anchors: ## Heading {#id}
+  remarkHeadingIds,
   remarkGfm,
   remarkEmoji,
   remarkSmartypants,
