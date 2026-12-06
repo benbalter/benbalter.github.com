@@ -6,7 +6,7 @@ tldr: "US Government Works aren't subject to domestic copyright, and absent perm
 
 A petition was recently posted on [We The People](https://web.archive.org/web/20120723171042/https://petitions.whitehouse.gov/) demanding [that federally funded software be released under an open source license](https://web.archive.org/web/20120724104212/https://petitions.whitehouse.gov/petition/maximize-public-benefit-federal-technology-sharing-government-developed-software-under-open-source/6n5ZBBwf?utm_source=wh.gov&utm_medium=shorturl&utm_campaign=shorturl). Makes sense. The public should have access to what is technically their property.
 
-However, [TechDirt posed the question](http://www.techdirt.com/articles/20120723/12181319800/should-software-created-federal-govt-be-open-source-licensed-public-domain.shtml) of whether it should be released under an open-source license or public domain, and I'm afraid they really missed the point.
+However, [TechDirt posed the question](http://www.techdirt.com/articles/20120723/12181319800/should-software-created-federal-govt-be-open-source-licensed-public-domain.shtml) of whether it should be released under an open source license or public domain, and I'm afraid they really missed the point.
 
 I'm sure the petition's creator was asking one question: "I can haz source code?" Plain and simple. Put it in context: 99% of the time when an organization (or an individual) releases software to the public, they do so under the terms of an open source license. It tells users what they can and can't do, and tells contributors under what terms they can contribute. It sets the ground rules. It's a contract with the public. It's a prenup for code.
 
@@ -20,7 +20,7 @@ That only applies to code created by a US government employee, an increasingly r
 
 Yet all this is academic (not to mention dry). Waldo Jaquith and Anil Dash [made a great suggestion](https://twitter.com/anildash/statuses/227476701599391744): let's be pragmatic here. :quote[Government doesn't hold on to software because they are concerned about licensing.]{#government-not-concerned-about-licensing} They hold on to software because they have better things to do, because it's not within the culture, and because there's no angry mob slamming a battering ram against the metaphorical front gates when they don't.
 
-I don't think the nuances of federal procurement law are even close to the first thing we should care about here. [^6] The concern is about whether feds should do the leg work to open source it or not. The question for us as developers, for the thought leaders in the space, isn't how should the US government best license / not license software, but *how can the open source community help it to do so.* How can we get more software out the door? In a world of finite time, *how can we make open sourcing* [^7] *a bona fide priority*?
+I don't think the nuances of federal procurement law are even close to the first thing we should care about here. [^6] The concern is about whether feds should do the leg work to open source it or not. The question for us as developers, for the people shaping policy in the space, isn't how should the US government best license / not license software, but *how can the open source community help it to do so.* How can we get more software out the door? In a world of finite time, *how can we make open sourcing* [^7] *a bona fide priority*?
 
 ## Help agencies ship the code
 

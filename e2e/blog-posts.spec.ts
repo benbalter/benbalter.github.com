@@ -226,7 +226,7 @@ test.describe('Blog Posts', () => {
       const improveText = page.locator('text=Help improve this article');
       await expect(improveText).toBeVisible();
       
-      // Check for open-source CTA link to GitHub
+      // Check for open source CTA link to GitHub
       const editButton = page.locator('a.open-source-cta');
       await expect(editButton).toBeVisible();
       

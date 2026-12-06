@@ -5,7 +5,7 @@ tldr: "Last week writer Monica Gaudio received an e-mail from a friend congratul
 archived: true
 ---
 
-Everyone knows the old adage: "If it's on the internet, it must be true free.[^1]" It turns out despite the internet's [otherwise murky attribution waters](http://www.huffingtonpost.com/jay-rosen/the-uncharted-from-off-th_b_96575.html), that's not quite the case.
+Everyone knows the adage: "If it's on the internet, it must be true free.[^1]" It turns out despite the internet's [otherwise murky attribution waters](http://www.huffingtonpost.com/jay-rosen/the-uncharted-from-off-th_b_96575.html), that's not quite the case.
 
 <img src="https://ben.balter.com/wp-content/uploads/2010/11/244921874_44ec1cbfa9-292x300.jpg" alt="Apple Pie Courtesy @belochkavita" title="Apple Pie Courtesy belochkavita" class="float-left mr-3 rounded" />
 

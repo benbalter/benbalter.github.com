@@ -1,6 +1,6 @@
 ---
 title: 'WordPress Emphasis Plugin: Highlight Text'
-description: A WordPress plugin implementing the NYT open-source emphasis script for highlighting and permalinking text at the paragraph and sentence level.
+description: A WordPress plugin implementing the NYT open source emphasis script for highlighting and permalinking text at the paragraph and sentence level.
 tldr: "A one-click WordPress plugin that brings the New York Times' open source Emphasis script to your site. Readers can highlight any paragraph or sentence and share a permalink straight to it."
 archived: true
 ---

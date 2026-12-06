@@ -62,7 +62,7 @@ Many negative interactions happen [when well-intentioned features assume implici
 
 ### Also necessary: Internal education, consulting, shared services, and expertise
 
-Building one-off tools or writing policies will never be enough. You also need a team with deep, platform-specific expertise. That team builds shared systems, teaches feature teams the risks and remediations, reviews features for potential abuse vectors early in the product lifecycle, sets policy and moderates content with care and context, and drives a safety-centric product and engineering culture more broadly. :quote[Trust and safety only succeeds in the long run when it's part of the company's DNA, with widespread executive and grassroots support.]{#trust-safety-company-dna}
+Building one-off tools or writing policies will never be enough. You also need a team with deep, platform-specific expertise. That team builds shared systems, teaches feature teams the risks and remediations, reviews features for potential abuse vectors early in the product lifecycle, sets policy and moderates content with care and context, and drives a safety-centric product and engineering culture more broadly. :quote[Trust and safety only lasts when it's part of the company's DNA, with widespread executive and grassroots support.]{#trust-safety-company-dna}
 
 ## Blocking and reporting are only the start
 

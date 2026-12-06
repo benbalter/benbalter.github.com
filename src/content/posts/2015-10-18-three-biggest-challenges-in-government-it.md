@@ -22,7 +22,7 @@ This risk-reduction comes in the form of process: it's the procurement process d
 Government should be risk averse. Take a look at DC's brutalist architecture and you'll quickly realize that government constructs buildings differently than the rest of society, Corinthian columns and all. After all, government operates on a multi-century time scale, while private-sector companies focus on quarter-to-quarter earnings. While government agencies certainly shouldn't adopt the latest fly-by-night, just-posted-to-hacker-news-yesterday framework, there's a happy medium between that and "what we've used since the '90s", and a process designed to reduce risk to as close to absolute zero as humanly possible is not the solution.
 :::
 
-*A system that seeks to reduce risk by instituting process will increase risk in the long run when that same process fails to adapt to the changing environment it seeks to control.*
+*A system that seeks to reduce risk by instituting process will increase risk over time, when that same process fails to adapt to the changing environment it seeks to control.*
 
 ## Lack of technocratic leadership
 

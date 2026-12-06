@@ -17,7 +17,7 @@ Even a casual observer of the industry can see the direction things are heading.
 
 As we say in open source software, the easy problems have already been solved. How to get information in and out of a database, how to stand up a blog, or how to convert tabular data between formats are all problems for which well-established open source solutions already exist. Why waste time reinventing the wheel when a better one already exists?
 
-In the government space, the decision becomes even more clear. The types of challenges government agencies face are not unique to the particular agency. A press release is a press release. A FOIA request is a FOIA request. :quote[Unlike, say, Coke and Pepsi, where one's advantage hurts the other's bottom line, everyone wins when the Department of Commerce open sources a Drupal module.]{#everyone-wins-drupal-module} The Department of Energy benefits because it doesn't have to make the same upfront investment. Taxpayers benefit because their tax dollars go further. And the Department of Commerce will likely be better off in the long run, splitting future development costs as other agencies contribute improvements to the shared code.
+In the government space, the decision becomes even more clear. The types of challenges government agencies face are not unique to the particular agency. A press release is a press release. A FOIA request is a FOIA request. :quote[Unlike, say, Coke and Pepsi, where one's advantage hurts the other's bottom line, everyone wins when the Department of Commerce open sources a Drupal module.]{#everyone-wins-drupal-module} The Department of Energy benefits because it doesn't have to make the same upfront investment. Taxpayers benefit because their tax dollars go further. And the Department of Commerce will likely come out ahead over time, splitting future development costs as other agencies contribute improvements to the shared code.
 
 In an environment where agencies are receiving increasing pressure to do more with less, government contractors that embrace open source can deliver agencies the same solution, for a fraction of the cost they would otherwise, extracting larger profit margins, or passing the cost savings on to taxpayers.
 
@@ -43,7 +43,7 @@ IT contracts fall into two big buckets: software development, and operations and
 
 With open source, there's always a built-in maintenance component. Once open sourced, agencies will require someone with the technical know-how to foster a community around the code, evaluate proposed changes, and answer questions in the support forums, rather than let the project dry up and die on the vine. Whereas an agency may choose not to develop new features, once in the hands of the community, there's a high probability it will be improved upon for a particular use case or that bugs will surface. Most agencies don't have that expertise in-house, and are increasingly turning to industry partners to maintain the day-to-day operations of the project.
 
-Rather than being a one-off engagement, open source lets government contractors establish long-term maintenance and engagement contracts and advise the agency on open-source best practices throughout the lifecycle of the project.
+Rather than being a one-off engagement, open source lets government contractors establish long-term maintenance and engagement contracts and advise the agency on open source best practices throughout the lifecycle of the project.
 
 ## 6. Day-to-day visibility
 
@@ -57,7 +57,7 @@ Open source eliminates that overhead by facilitating the free-flow of informatio
 
 Open source software is developed by teams rarely in the same place at the same time, rarely working on the same thing at the same time, rarely with fully aligned interests, and despite this complexity, consistently delivers higher quality software than its purpose-built and proprietary counterparts. It's the story of Wikipedia versus Encyclopedia Britannica.
 
-Adopting open-source workflows, even if the code itself is never made public, can be a force multiplier for teams, allowing them to shed bureaucratic cruft and adopt leaner, more agile workflows. While it's certainly possible to publish code developed under a waterfall approach, the decentralized nature of open source, absent a centralized planning authority, almost necessitates iterative development.
+Adopting open source workflows, even if the code itself is never made public, can be a force multiplier for teams, allowing them to shed bureaucratic cruft and adopt leaner, more agile workflows. While it's certainly possible to publish code developed under a waterfall approach, the decentralized nature of open source, absent a centralized planning authority, almost necessitates iterative development.
 
 Whether shared with the development team, the agency, or with the public, open source workflows allow government contractors to adopt best-of-breed development practices, and to streamline their own internal communication practices.
 
@@ -75,6 +75,6 @@ Assuming you engage in more than one project over the lifetime of the contractin
 Open source has traditionally [gotten a bad rap](/2014/09/22/open-source-is-not-insecure/) as being a fringe effort, being buggy, or being hard to break into. All three of those assumptions have changed dramatically in the past years, especially in government, as we see open source increasingly used in place of traditional, "enterprise-grade" solutions with positive results.
 :::
 
-If you haven't recently, take a closer look at open source. You'll be surprised. Find something small and open source it: a fix to the software that powers your site, a shared library used internally, or a tool from your own workflow. :quote[Government contractors may be stereotypically hesitant to embrace the latest industry trend, but open source is neither risky nor a passing fad.]{#not-risky-not-a-fad} Open source is here to stay.
+If you haven't recently, take a closer look at open source. You'll be surprised. Find something small and open source it: a fix to the software that powers your site, a shared library used internally, or a tool from your own workflow. :quote[Government contractors may be stereotypically hesitant to embrace the latest industry trend, but open source is neither risky nor a fad.]{#not-risky-not-a-fad} Open source is here to stay.
 
 As young firms begin to bring their open source experience to the marketplace, the only question is whether existing government contracting firms will finally get ahead of, or continue to lag behind the technology adoption curve.

@@ -10,7 +10,7 @@ I gave a brief talk at March's joint [WordPress DC and Hacks/Hackers DC MeetUp](
 
 <img src="https://ben.balter.com/wp-content/uploads/2011/03/branding-300x224.png" alt="Why Brand?" title="Why Brand?" class="float-right ml-3" />
 
-- In the olden days, people used to be scared to put personal information online; they felt the need to be pseudonymous (*see* handles like @SparklePrincess87); life online was distinct from life offline.
+- In the early days of the web, people used to be scared to put personal information online; they felt the need to be pseudonymous (*see* handles like @SparklePrincess87); life online was distinct from life offline.
 - As more of our analog lives became digital, the need for a second identity diminished; we no longer represent ourselves with anonymous screen names, but rather as ourselves.
 - Social networking and mobile computing contributed to this shift by interfacing the online and offline worlds. Today's radical transparency (*for example,* lifecasters posting pictures of their lunch) shows we have come a full 180.
 - We shift from corporate brand associations in the '50s (*for example,* "I work for IBM") to personal brands today (*for example,* "I'm an independent contractor").

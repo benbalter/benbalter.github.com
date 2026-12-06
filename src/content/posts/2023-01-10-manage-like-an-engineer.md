@@ -22,7 +22,7 @@ Using engineering tools like GitHub to track management tasks is *much* more tha
 
 ## What it means to manage like an engineer
 
-This level of open-source-like managerial transparency is far from automatic or the default for most management workstreams today. The software tools we use as managers may help influence some outcomes,[^6] but ultimately, leaders must be deliberate in *how* they work for their team to reap the benefits of transparent and collaborative decision making.
+This level of open source–like managerial transparency is far from automatic or the default for most management workstreams today. The software tools we use as managers may help influence some outcomes,[^6] but ultimately, leaders must be deliberate in *how* they work for their team to reap the benefits of transparent and collaborative decision making.
 
 Here are a few of the engineer-inspired "how we work" principles which I strive to embody through my own management:
 

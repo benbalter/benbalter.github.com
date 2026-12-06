@@ -5,11 +5,11 @@ description: "In thirteen years at GitHub I was part of 25 reorgs, almost one ev
 tldr: "Twenty-five reorgs in thirteen years taught me that reorgs are baseline, not exception. Don't panic, re-onboard yourself, reset with your new manager, and treat the shuffle as a chance to renegotiate your scope. Optimize for what persists: reputation, relationships, and the work itself."
 ---
 
-In thirteen years at GitHub, I was part of 25 reorgs and reported to 13 different managers. That's a new org chart roughly every six months and a new boss roughly every year, like clockwork.[^clockwork]
+In thirteen years at GitHub, I was part of 25 reorgs and reported to 13 different managers. That's a new org chart roughly every six months and a new boss roughly every year.[^clockwork]
 
 I know these numbers because I tracked them. What started as a humble spreadsheet eventually metastasized (as my side projects tend to do) into a full statistical forecast model that predicted the date of my next reorg with confidence intervals.[^repo] When colleagues asked how I stayed so calm during shake-ups, the honest answer was that I'd seen the data: reorgs are a fact of life in tech, and most of the stress comes from treating each one as a surprise.
 
-[^clockwork]: "Like clockwork" is generous. The actual gaps ranged from six weeks to fifteen months, which is exactly why predicting the next one required increasingly heavy statistical machinery. The clock is real. It just has terrible build quality.
+[^clockwork]: "Roughly" is generous. The actual gaps ranged from six weeks to fifteen months, which is exactly why predicting the next one required increasingly heavy statistical machinery. The clock is real. It just has terrible build quality.
 
 [^repo]: The project began as a CSV with two columns and ended, several late nights later, as a statistical apparatus wildly disproportionate to the question it answered. Its README footer (reproduced in full at the end of this post, because it deserves to be) is the most honest line of documentation I've ever written. It's [open source now](https://github.com/benbalter/reorg-tuesdays), in all its over-engineered glory.
 

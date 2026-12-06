@@ -20,7 +20,7 @@ The rapid pace of innovation has left many stakeholders and decision makers unsu
 
 ## Calculated risk doesn't explain the resistance
 
-If technological innovation were only a matter of calculated risk and switching costs, one would expect firms to be *equally* as unlikely to upgrade an existing technology as they would be to switch to a new one. Mathematically, upgrading in-house servers to the next version of Microsoft Exchange may [far outweigh](https://web.archive.org/web/20110830152620/http://www.google.com/apps/intl/en/business/messaging_value.html) a move to the cloud. Yet, large firms have been [slow to make the change](http://googleenterprise.blogspot.com/2009/07/paving-road-to-apps-adoption-in-large.html).
+If technological innovation were only a matter of calculated risk and switching costs, one would expect firms to be *just* as unlikely to upgrade an existing technology as they would be to switch to a new one. Mathematically, upgrading in-house servers to the next version of Microsoft Exchange may [far outweigh](https://web.archive.org/web/20110830152620/http://www.google.com/apps/intl/en/business/messaging_value.html) a move to the cloud. Yet, large firms have been [slow to make the change](http://googleenterprise.blogspot.com/2009/07/paving-road-to-apps-adoption-in-large.html).
 
 There's a whole world out there of distributed, open innovation that, with the exception of a few startups, [^5] has been widely ignored by IT departments, and as Yochai Benkler argues in *[The Wealth of Networks](https://www.amazon.com/Wealth-Networks-Production-Transforms-Markets/dp/0300110561?tag=benbalter07-20),* if history suggests anything, it is that the proprietary model is on its way to the endangered species list.
 
@@ -32,7 +32,7 @@ So what's the answer? How can open source fanatics and other early adopters resc
 - **Move past "If it ain't broke, don't fix it."** :quote["It's good enough" should never be a persuasive argument for stagnation.]{#good-enough-stagnation} Just because something has been used in the past, does not mean that it should be. [^6] In software development, changes fit into one of two categories: bugs and enhancements. Saying that something "works" ignores exactly half of the equation.
 - **Broadcast excellence.** If you ask me why an organization should use SharePoint, I have at my fingertips [focus-group tested ammunition](http://sharepoint.microsoft.com/en-us/product/benefits/Pages/default.aspx). Ask me why you should use WordPress, and I'm [left to pretty much fend for myself](https://encrypted.google.com/webhp?oei=4HNeTqaVEsb50gGCldE7#sclient=psy&hl=en&newwindow=1&site=webhp&source=hp&q=Why+Wordpress%3F+site%3Awordpress.org&pbx=1&oq=Why+Wordpress%3F+site:wordpress.org&aq=f&aqi=&aql=&gs_sm=e&gs_upl=3748l3748l0l4002l1l1l0l0l0l0l128l128l0.1l1l0&qscrl=1&bav=on.2,or.r_gc.r_pw.&fp=4bf87fb63526ad5b&biw=1123&bih=733). Curators of new technology need to make themselves known, and give those empowered to effect change the tools to do so.
 
-The future's coming. That's for sure. Change is inevitable. Firms looking for a competitive advantage will look past "it has to be expensive and complicated" and start treating open-source software as a viable player in the software space, not a misfit alternative. Before that can happen, the open-source community must step it up and become the serious competitor it wants to be treated as.
+The future's coming. That's for sure. Change is inevitable. Firms looking for a competitive advantage will look past "it has to be expensive and complicated" and start treating open source software as a viable player in the software space, not a misfit alternative. Before that can happen, the open source community must step it up and become the serious competitor it wants to be treated as.
 
 :::note[Update, September 1]
 It's no "focus-group tested ammunition," but in a sort of meta-dogfooding, I took a stab at articulating "[Why WordPress](/2011/09/01/why-wordpress/)." Edits welcome.
@@ -44,7 +44,7 @@ It's no "focus-group tested ammunition," but in a sort of meta-dogfooding, I too
 
 [^3]: *See, e.g.,* [Facebook](http://www.petitiononline.com/ada4305/petition.html), [Gawker](http://thenextweb.com/media/2011/02/08/whats-wrong-with-gawkers-redesign/), [Twitter](http://www.businessweek.com/magazine/content/10_40/b4197036693152.htm).
 
-[^4]: Full disclosure, some may argue that I myself risk falling off the bleeding edge of the technology adoption curve, after all, I text in [beta](https://developer.apple.com/), browse in [canary](http://tools.google.com/dlpage/chromesxs), and publish in [trunk](https://web.archive.org/web/20110827024054/http://wordpress.org/download/svn/).
+[^4]: Full disclosure, some may argue that I risk falling off the bleeding edge of the technology adoption curve, after all, I text in [beta](https://developer.apple.com/), browse in [canary](http://tools.google.com/dlpage/chromesxs), and publish in [trunk](https://web.archive.org/web/20110827024054/http://wordpress.org/download/svn/).
 
 [^5]: *See, for example,* Facebook using PHP, Twitter using Hadoop, and Google supporting Android and Chrome.
 
