@@ -4,7 +4,7 @@ description: Open source is like Yelp for software, with the potential to shift 
 tldr: "Open source has become a Yelp for software: any user can call out a bad experience in public, where every future user will see it. That has the potential to shift the balance of power from software publishers to software consumers, and we should hold government services to the same standard."
 ---
 
-Open source has become somewhat of a Yelp for software, and with it, open source has the potential to shift the balance of power from software publishers to software consumers. Why do we hold the software that our society increasingly depends on to a standard lesser than that to which we hold fast food?
+Open source has become something of a Yelp for software, and with it, open source has the potential to shift the balance of power from software publishers to software consumers. Why do we hold the software that our society increasingly depends on to a standard lesser than that to which we hold fast food?
 
 ## The allegory of the lost carry out order
 
@@ -20,7 +20,7 @@ Whether a restaurant, a software project, or an open data effort, public, consum
 
 1. **Amplify single voices.** Traditionally, there's been a power imbalance in who can communicate with customers. The restaurant has a monopoly, as by definition, all customers must go to them to get the service. Customers traditionally had no means of reaching other customers *en masse*, short of picketing outside. Online forums change that, making a single voice as loud as (and in many cases louder than) the service provider. Readers know that the service provider has an incentive to paint themselves in the best light. The reviewer has no such incentive to demonize the service, and thus readers take that peer perspective into account when weighing the veracity of conflicting claims.
 
-2. **Make private knowledge public.** Restaurants have enjoyed a similar monopoly on information. By definition, they know everything about themselves. *Is the bread fresh or frozen? Does the soup come from a can? Is the pasta cooked in chicken broth? Is the signature dish overpriced?* This type of insider information often comes from being a regular. Today, online forums create somewhat of a hive-mind consumer, allowing otherwise private knowledge to become public, and empowering each consumer to be a first-time regular.
+2. **Make private knowledge public.** Restaurants have enjoyed a similar monopoly on information. By definition, they know everything about themselves. *Is the bread fresh or frozen? Does the soup come from a can? Is the pasta cooked in chicken broth? Is the signature dish overpriced?* This type of insider information often comes from being a regular. Today, online forums create something of a hive-mind consumer, allowing otherwise private knowledge to become public, and empowering each consumer to be a first-time regular.
 
 3. **Connect seemingly isolated experiences.** Service providers similarly enjoy an advantaged perspective. By virtue of being the service provider, they see and interact with each customer. Customers, by and large, only see themselves, and maybe those in their immediate proximity. It's easy to write off a sub-par waiter as having an off night, or being an isolated experience, but online forums let consumers share those poor experiences, exposing patterns and trends. :quote[Where a consumer might see a single bad waiter, the crowd can see chronic poor service and a pattern of inadequate training.]{#bad-waiter-chronic-service}
 
