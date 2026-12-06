@@ -2,6 +2,11 @@
 node_modules
 /tmp
 .github/styles/*
+# The glossary vocabulary is committed (see src/data/acronyms.yml): Vale
+# refuses to run when a named vocabulary is missing.
+!.github/styles/config/
+.github/styles/config/*
+!.github/styles/config/vocabularies/
 # Keep the directory itself: Vale refuses to run (even `vale sync`) when
 # StylesPath doesn't exist, and every style is now a synced package.
 !.github/styles/.gitkeep
