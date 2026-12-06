@@ -1,5 +1,5 @@
 /**
- * The glossary's Vale vocabulary must list exactly the acronyms in
+ * The glossary's Vale vocabulary must list exactly the acronyms (and the parts of hyphenated ones, like DPUB-ARIA) in
  * src/data/acronyms.yml that BenBalter.Acronyms can match (2–5 capitals).
  * Those acronyms get a tooltip on first use, so the vocabulary tells Vale
  * they're defined. Regenerate the file from the YAML when this fails.
@@ -16,7 +16,7 @@ describe('acronym glossary vocabulary', () => {
       acronym: string;
     }[];
     const expected = entries
-      .map((entry) => entry.acronym)
+      .flatMap((entry) => entry.acronym.split('-'))
       .filter((acronym) => /^[A-Z]{2,5}$/.test(acronym))
       .sort();
     const vocab = readFileSync(
