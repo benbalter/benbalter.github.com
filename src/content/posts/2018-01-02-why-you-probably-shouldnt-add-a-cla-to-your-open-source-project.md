@@ -19,7 +19,7 @@ Unlike licenses, however, contributor license agreements, or CLAs, are not stand
 
 I suspect projects often adopt a CLA because they don't consider (or underestimate) its impact on potential contributors and how likely those people are to contribute. Or they deliberately put minimizing legal risk ahead of maximizing the project's potential community. There's not a lot published in support of CLAs, but Julien Ponge, a CS professor, [writes](https://julien.ponge.org/blog/in-defense-of-contributor-license-agreements/):
 
-> Requiring a contributor license agreement is a sign that you intend to sustain your project in the long run with responsible practices regarding intellectual property management. Responsible open source developers aren't afraid of signing contributor license agreements: they understand the legal implications of sharing source code with the rest of the world.
+> Requiring a contributor license agreement is a sign that you intend to sustain your project in the long run with responsible practices regarding intellectual property management. Responsible open source developers aren't afraid of signing contributor license agreements: they simply understand the legal implications of sharing source code with the rest of the world.
 
 I'd push back on the assertion that "responsible" open source developers appreciate CLAs (or that "fear" should be the bar for adoption), as well as the implication that projects should only cater to established developers. Much of open source is about growing communities around code, and a big part of that is inspiring the next generation of software developers, especially those from non-formal backgrounds.
 

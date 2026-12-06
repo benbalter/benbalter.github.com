@@ -12,7 +12,7 @@ Go to any agency site, and chances are you'll find at least one dataset sitting 
 
 There was [an interesting Hacker News comment](https://news.ycombinator.com/item?id=6385623) that caught my eye around the release of [a Bureau of Labor Statistics API](https://www.bls.gov/developers/api_FAQs.htm). User @[nmcfarl](https://news.ycombinator.com/user?id=nmcfarl) wrote:
 
-> An interesting micro-site – it seems very much more aimed at people who know BLS data already, and much less aimed at coders. The FAQ answers the question "What is an API?", but doesn't even have a list of the IDs required to get any data whatsoever out of that API.
+> An interesting micro-site – it seems very much more aimed at people who know BLS data already, and much less aimed at coders. The FAQ answers the question "What is an API?", but doesn't even have a list of the IDs required in order to get any data whatsoever out of that API.
 
 This struck me for two reasons. First, it shows that the data publishers still believe that key stakeholders within government don't yet understand what an API is or why it's worth producing. That's a chilling thought, considering the role open government data can, should, and already does play in shaping our economy and reimagining how citizens interact with their government.
 

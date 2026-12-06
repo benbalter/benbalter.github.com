@@ -6,7 +6,7 @@ tldr: "The sabotage tactics the Office of Strategic Services (the CIA's predeces
 
 The Office of Strategic Services "[Simple Sabotage Field Manual](https://www.gutenberg.org/ebooks/26184)" was declassified and subsequently made its way around the internet. The book, published in 1944 by the predecessor to the CIA, had headings like "Encouraging Destructiveness." Still, it was the section on "General Interference with Organizations and Production" that caught my eye. I don't intend to sabotage any organization in the near future. But I see so many modern knowledge workers unintentionally doing to their organization precisely what the OSS playbook described doing to adversaries in 1944. Here are a few of my favorites[^emphasis-mine] from the list:
 
-> - **Insist on doing everything through "channels."** Never permit short-cuts to be taken to expedite decisions.
+> - **Insist on doing everything through "channels."** Never permit short-cuts to be taken in order to expedite decisions.
 > - **Haggle over precise wordings** of communications, minutes, resolutions.
 > - **Refer back to matters decided upon at the last meeting** and attempt to re-open the question of the advisability of that decision.
 > - **Advocate "caution."** Be "reasonable" and urge your fellow-conferees to be "reasonable" and avoid haste which might result in embarrassments or difficulties later on.
