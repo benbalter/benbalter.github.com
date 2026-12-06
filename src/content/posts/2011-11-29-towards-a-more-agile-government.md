@@ -53,7 +53,7 @@ Despite its long-standing history, waterfall software development comes with sho
 
 Waterfall relies on two key assumptions: (A) That requirements are fully understood by both contractor and contracting agency, and (B) That requirements are unlikely to change.[^47] Yet due to the often-unique nature of government systems, software contractors typically face challenges to which they have never been exposed, rendering predicting of future needs an inherently futile task.[^48]
 
-The traditional procurement model, which leans heavily on waterfall's central tenets, demands specificity in planning, funding, and acquisition, and requires the contractors and COs to attain a certain level of "predictive precision" simply not found in the ever-changing world of technology.[^49] As such, by requiring that all specifications be outlined upfront, the current procurement model encourages agencies to attempt an inevitably unsuccessful endeavor and thereby increases project risk.[^50]
+The traditional procurement model, which leans heavily on waterfall's central tenets, demands specificity in planning, funding, and acquisition, and requires the contractors and COs to attain a certain level of "predictive precision" not found in the ever-changing world of technology.[^49] As such, by requiring that all specifications be outlined upfront, the current procurement model encourages agencies to attempt an inevitably unsuccessful endeavor and thereby increases project risk.[^50]
 
 The unrealistic premises of waterfall procurement create a snowball effect. Because it is impossible for COs to resolve all unknowns at the onset of a procurement, they often err on the side of caution and compound errors by over-documenting requirements and making erroneous assumptions.[^51] This risk is further exacerbated as a result of waterfall's insistence on delaying testing until late in the development cycle, [^52] meaning mistakes often do not become apparent until corrections are cost-prohibitive.[^53] Especially given the size of typical government procurements, "trying to implement everything at once increases the risk of failure on a grand scale if the technology fails to work as expected or if the original idea was misconceived." [^54] To function optimally, waterfall methodologies require both contracting parties to possess perfect information. This is a practical impossibility when federal agencies acquire major IT systems.
 
@@ -107,7 +107,7 @@ In the context of large-scale government projects, agile can deliver systems soo
 
 #### iii. Agile is inherently less costly than waterfall
 
-Agile projects tend to be less costly overall for three primary reasons. First, because COs do not have to spend extensive time pre-award defining project requirements, agile development inherently imposes a lesser administrative burden.[^103] Face-to-face communication may require less investment than extensive documentation, in so far as in-person communications facilitate prompt clarification of any discrepancies or misunderstandings. Second, administrative costs are further reduced as the need to modify the original contract if requirements change is wholly eliminated.[^104] Finally, once the agency has awarded the contract, because agile breaks the project into smaller, more approachable tasks, agile reduces cost and cycle time by better utilizing the contractor's resources.[^105] As a result, agile more consistently delivers projects on or under budget more often than waterfall.
+Agile projects tend to be less costly overall for three primary reasons. First, because COs do not have to spend extensive time pre-award defining project requirements, agile development inherently imposes a lesser administrative burden.[^103] Face-to-face communication may require less investment than extensive documentation, in so far as in-person communications facilitate prompt clarification of any discrepancies or misunderstandings. Second, administrative costs are further reduced as the need to modify the original contract if requirements change is wholly eliminated.[^104] Finally, once the agency has awarded the contract, because agile breaks the project into smaller, more approachable tasks, agile reduces cost and cycle time by better using the contractor's resources.[^105] As a result, agile more consistently delivers projects on or under budget more often than waterfall.
 
 #### iv. Agile is predictable
 
@@ -185,7 +185,7 @@ Solicitations should outline functional rather than technical requirements [^153
 
 #### ii. Agency technical contacts (COTRs) must learn best practices in agile project management
 
-Alongside existing professional development efforts, contracting organization technical representatives must be trained in best practices for executing and managing development projects through an agile framework. This may include formal workshops for employees; the recruitment of experienced, private sector project managers; or simply a push to increase awareness of agile methodology and educational resources already at agencies' disposal.
+Alongside existing professional development efforts, contracting organization technical representatives must be trained in best practices for executing and managing development projects through an agile framework. This may include formal workshops for employees; the recruitment of experienced, private sector project managers; or a push to increase awareness of agile methodology and educational resources already at agencies' disposal.
 
 ### B. Existing Procurement Requirements Demand Extensive Documentation Up Front, Forcing Agencies into Waterfall Frameworks
 
@@ -253,11 +253,11 @@ The federal IT procurement system is outdated. Projects are consistently deliver
 
 [^20]: Martin Fowler, *[The New Methodology](https://web.archive.org/web/20111115225614/http://www.martinfowler.com/articles/newMethodology.HTML)*, Martin Fowler (Dec. 13, 2005), <https://web.archive.org/web/20111115225614/http://www.martinfowler.com/articles/newMethodology.HTML>.
 
-[^21]: For example, an architect draws up blueprints for a house and hands them off to a contractor for construction. Should the future homeowner decide after the fact that he wishes to deviate from his original plan, for example, he prefers the kitchen be five feet wider, such a change would incur substantial time, labor, and material costs as floors are re-laid, pipes re-plumbed, and electrical outlets rewired accordingly.
+[^21]: For example, an architect draws up blueprints for a house and hands them off to a contractor for construction. Should the future homeowner decide after the fact that they wish to deviate from their original plan, for example, they prefer the kitchen be five feet wider, such a change would incur substantial time, labor, and material costs as floors are re-laid, pipes re-plumbed, and electrical outlets rewired accordingly.
 
 [^22]: Initially the application of the traditional methodology to the emerging field was much more straightforward. Room-sized mainframe computers required users to painstakingly code instructions on physical cards, submit them to be processed in batches, and await the result. James O. Coplien & Gertrud Bjørnvig, Lean Architecture: For Agile Software Development, 218 (2010). Today, however, advances in technology and the personal computer have allowed the software development environment to embody an interactive process whereby software engineers can receive immediate feedback as to their software's success or failure. *ID.* at 218–19 (noting that originally high computing costs drove up the cost of mistakes such that "rigid disciplines ruled." Today, mistakes are cheap.).
 
-[^23]: Fowler, *supra* note 20. If a federal agency decides that the navigation menu on its new site should be five pixels larger, to make such a change would simply require modifying one or two values in the website's source code, an insubstantial labor cost in a large government contract.
+[^23]: Fowler, *supra* note 20. If a federal agency decides that the navigation menu on its new site should be five pixels larger, to make such a change would require only modifying one or two values in the website's source code, an insubstantial labor cost in a large government contract.
 
 [^24]: *Id*.
 
@@ -363,7 +363,7 @@ The federal IT procurement system is outdated. Projects are consistently deliver
 
 [^75]: Cheng, *supra* note 46.
 
-[^76]: From the agency's perspective, an agile backlog is simply a wish list of features in priority of business value, wherein the agency lists the functionality it desires from a system and when that can be expected. From the contractor's perspective, the backlog is a todo list, in order of priority, listing the project deliverables and their deadlines.
+[^76]: From the agency's perspective, an agile backlog is a wish list of features in priority of business value, wherein the agency lists the functionality it desires from a system and when that can be expected. From the contractor's perspective, the backlog is a todo list, in order of priority, listing the project deliverables and their deadlines.
 
 [^77]: For a more detailed explanation, *see* Fowler, *supra* note 20.
 

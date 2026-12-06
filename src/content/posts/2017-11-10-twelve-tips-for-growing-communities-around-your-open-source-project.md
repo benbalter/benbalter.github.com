@@ -87,7 +87,7 @@ Automated style enforcement with projects like RuboCop or WPCS keeps code style 
 
 ## 10. Automate community management
 
-One of the biggest improvements to open source community management is [Probot](https://probot.github.io/). Probot is an extensible framework for automating tasks based on your repository's activity. With [dozens of community-maintained apps](https://probot.github.io/apps/), chances are whatever problem you're currently experiencing has already been experienced (and solved) by an open source maintainer.
+Few tools have improved open source community management as much as [Probot](https://probot.github.io/). Probot is an extensible framework for automating tasks based on your repository's activity. With [dozens of community-maintained apps](https://probot.github.io/apps/), chances are whatever problem you're currently experiencing has already been experienced (and solved) by an open source maintainer.
 
 You can use Probot for things like welcoming first-time users, automatically closing stale issues, requesting more information, or even moderating toxic conversations. Better still, if your problem hasn't been solved, Probot makes it easy to write your own app.
 

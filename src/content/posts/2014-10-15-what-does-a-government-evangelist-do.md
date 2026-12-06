@@ -5,13 +5,13 @@ tldr: "The Government Evangelist role at GitHub is about helping government agen
 writtenAtGitHub: true
 ---
 
-Two of the most frequent questions I get, as GitHub's Government Evangelist (other than "is that your real title?", of course), are "what exactly does a Government Evangelist do?", almost always followed by "wait, but why would GitHub do that?". Here's the what and why, along with why it's important to the open source community that roles like that exist, at GitHub and elsewhere:
+Two of the most frequent questions I get, as GitHub's Government Evangelist (other than "is that your real title?"), are "what exactly does a Government Evangelist do?", almost always followed by "wait, but why would GitHub do that?". Here's the what and why, along with why it's important to the open source community that roles like that exist, at GitHub and elsewhere:
 
 ## What is a Government Evangelist
 
 In a sentence, the Government Evangelist role at GitHub is about helping government agencies to ship (open source) software better: to fold the map in half, and bring the West coast a bit closer to the East coast. We encourage agencies to take the first, often scary, step into the world of open source, open data, and open government, and to make sure that once they do, the agency has the resources and support they need to succeed.
 
-:quote[Use the term "open source" in government, especially around those that wear a suit on a daily basis, and you might conjure up images of hippies with tie-dyed laptops passing around source code like they might pass around an illicit substance.]{#tie-dyed-laptops} In many agencies, open source isn't taken seriously, nor is it seen as a potential "enterprise-grade solution". While closed-source software has dedicated sales teams to have a presence at government technology conferences and explain how their product might improve the agency's workflow, open source traditionally doesn't have any such seat at the table. It's not part of the conversation. And [why would it be?](/2014/08/03/why-isnt-all-government-software-open-source/)
+:quote[Use the term "open source" in government, especially around those that wear a suit every day, and you might conjure up images of hippies with tie-dyed laptops passing around source code like they might pass around an illicit substance.]{#tie-dyed-laptops} In many agencies, open source isn't taken seriously, nor is it seen as a potential "enterprise-grade solution". While closed-source software has dedicated sales teams to have a presence at government technology conferences and explain how their product might improve the agency's workflow, open source traditionally doesn't have any such seat at the table. It's not part of the conversation. And [why would it be?](/2014/08/03/why-isnt-all-government-software-open-source/)
 
 ## Why does it matter if GitHub has one
 

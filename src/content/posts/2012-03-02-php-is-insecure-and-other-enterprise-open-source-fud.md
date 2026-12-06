@@ -8,7 +8,7 @@ PHP (and the open-source software it powers) often gets a bad rap in many govern
 
 ## Blame history, popularity, and beginners
 
-Is PHP secure? In a word: **yes**. I'd trace PHP's ill-deserved reputation to three causes (beyond mere proprietary propaganda):
+Is PHP secure? Short answer: **yes**. I'd trace PHP's ill-deserved reputation to three causes (beyond mere proprietary propaganda):
 
 1. **It was.** More than a decade ago, there was a legitimate argument to be made for PHP being insecure. It used to be that PHP shipped with a poorly thought out setting toggled on by default (that any coder worth their weight in Mountain Dew would toggle off) called `register_globals`. The setting allowed poorly written code to be short-circuited by passing certain parameters in the URL. [^1] The default was flipped to off in 2002, deprecated in 2009, and removed in PHP 5.4. End. Of. Story.
 2. **It's ubiquitous.** Combine the traffic of Facebook, Wikipedia, and the White House, and you'll have a good chunk of the Web's traffic, not to mention probably a good chunk of the web's attacks as a result. Saying that makes PHP insecure would logically render Microsoft Windows, the target of most viruses, equally insecure and unusable. It's just a matter of numbers.

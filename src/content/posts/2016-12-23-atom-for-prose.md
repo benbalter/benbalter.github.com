@@ -8,7 +8,7 @@ Inspired by @sroberts' ["How I Atom" post](https://web.archive.org/web/201603101
 
 Atom is a simple, hackable text editor, but what makes Atom so powerful is its extensibility and its ecosystem. [Some 5,000 community-contributed packages](https://atom.io/packages) (and counting) extend Atom's functionality, and you can customize Atom's behavior using just HTML, CSS, and JavaScript.
 
-First and foremost, I'm a developer. While these days I may only occasionally write more than a few lines of code at any given time, over the years, I've grown accustomed to developer tools and developer workflows for all sorts of knowledge work, even if now, the majority of my time in Atom is spent authoring [Markdown](https://guides.github.com/features/mastering-markdown/) and prose. It's natural then, that I use a developer-centric text editor for the majority of my work, even if it's authoring English, and not say, Ruby.
+At heart, I'm a developer. While these days I may only occasionally write more than a few lines of code at any given time, over the years, I've grown accustomed to developer tools and developer workflows for all sorts of knowledge work, even if now, the majority of my time in Atom is spent authoring [Markdown](https://guides.github.com/features/mastering-markdown/) and prose. It's natural then, that I use a developer-centric text editor for the majority of my work, even if it's authoring English, and not say, Ruby.
 
 Spending so much time in Atom, I've taken a great deal of care to shape every facet of my writing environment, and I'd like to share both some of the tweaks I've made, and how I manage them:
 

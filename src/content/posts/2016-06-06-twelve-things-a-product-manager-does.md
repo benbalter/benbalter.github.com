@@ -11,7 +11,7 @@ I've been keeping notes on everything I've done as a product manager over the pa
 
 ## 1. Being the one not allowed to have excuses
 
-First and foremost, as a product manager, you are ultimately responsible for the product's success and held accountable for anything even remotely resembling failure, no matter the true cause. *Marketing material didn't strike the right tone? Technology didn't pan out as expected? Budget priorities shifted? Competitor moved faster? Personalities clashed?* Regardless of where the blame *should* lie, when all's said and done, you're the one people are going to look to. This can be a scary arrangement at first, but it also gives you the political capital to make tough decisions and assume responsibility on behalf of those you depend on. **Above all else, your job is to ensure a successful product.**
+Above all, as a product manager, you are ultimately responsible for the product's success and held accountable for anything even remotely resembling failure, no matter the true cause. *Marketing material didn't strike the right tone? Technology didn't pan out as expected? Budget priorities shifted? Competitor moved faster? Personalities clashed?* Regardless of where the blame *should* lie, when all's said and done, you're the one people are going to look to. This can be a scary arrangement at first, but it also gives you the political capital to make tough decisions and assume responsibility on behalf of those you depend on. **Above all else, your job is to ensure a successful product.**
 
 ## 2. Team captain
 
