@@ -19,7 +19,9 @@
 import type { Root } from 'mdast';
 import { visit } from 'unist-util-visit';
 
-const HEADING_ID = /\s*\{#([\w-]+)\}\s*$/;
+// Any characters but whitespace and the closing brace: old emoji headings left
+// ids like "\uFE0F-contact-preferences" that links still point to.
+const HEADING_ID = /\s*\{#([^\s}]+)\}\s*$/;
 
 export function remarkHeadingIds() {
   return (tree: Root) => {

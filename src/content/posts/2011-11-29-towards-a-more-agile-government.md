@@ -183,7 +183,7 @@ Many COs may not know what agile development is, let alone that it is a potentia
 
 Solicitations should outline functional rather than technical requirements [^153] and should be crafted without the significant lead time often characteristic of government procurement. The statement of work should specify high-level goals or systems, rather than specific features, and these goals should eventually become the framework that defines each subsequent sprint. The contract should also include specific, functional milestones and accompanying deadlines, which may also be married to an award schedule.
 
-#### ii. Agency technical contacts (COTRs) must learn agile project management
+#### ii. Agency technical contacts (COTRs) must learn agile project management {#ii-agency-technical-contacts-cotrs-must-learn-best-practices-in-agile-project-management}
 
 Alongside existing professional development efforts, contracting organization technical representatives must be trained in proven methods for executing and managing development projects through an agile framework. This may include formal workshops for employees; the recruitment of experienced, private sector project managers; or a push to increase awareness of agile methodology and educational resources already at agencies' disposal.
 

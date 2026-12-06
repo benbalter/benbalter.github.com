@@ -54,7 +54,7 @@ In government, modern development frameworks are assumed to be insecure unless t
 
 For government, open source is still something you do, not who you are or how you work. Few agency development teams embrace an open source ethos, and those that do often face hostility from other parts of the organization for doing so. Private sector organizations see themselves as members of a larger open source community, with many developers serving as life-long open source contributors, even as they change roles. For some in government, open source is merely a verb. It's a switch you flip, to toggle the visibility of a line of code beyond the corporate firewall. Otherwise closed-source workflows remain the same, with stakeholders remaining guarded against outside influence and external contributions being vetted by the same process you might vet a press release or blog post.
 
-## 12. Working in the open is a novelty, not the norm
+## 12. Working in the open is a novelty, not the norm {#12-working-in-the-open-is-a-novelty-not-a-best-practice}
 
 Why does your organization publish open source software? Is it because it's the right thing to do? The best way to work? Do you publish open source because it's in vogue? To get free labor? Good press? Who's in charge of the effort? Is working openly an organization-wide initiative? Does it go through your public affairs office? Are other teams skeptical of your efforts? Do your open source efforts have top-down support? Is there anyone to maintain the project once I leave?
 

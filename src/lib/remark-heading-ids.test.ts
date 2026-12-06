@@ -28,6 +28,12 @@ describe('remarkHeadingIds', () => {
     );
   });
 
+  it('keeps ids an emoji heading left behind', async () => {
+    expect(await render('### Contact preferences {#️-contact-preferences}')).toBe(
+      '<h3 id="️-contact-preferences">Contact preferences</h3>',
+    );
+  });
+
   it('leaves other headings to rehype-slug', async () => {
     expect(await render('## Content is king')).toBe('<h2 id="content-is-king">Content is king</h2>');
   });
