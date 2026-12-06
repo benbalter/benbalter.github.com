@@ -20,7 +20,7 @@ Open source hedges this risk by distinguishing generic logic (say posting conten
 
 The reality of today's business environment is that all software is inherently "open source," even if the scope of the sharing is limited to an organization. Assume the software is open, needs to be modular, and will be repurposed, and you will save significant costs in the long run. And when you require the same of outside contractors, you get better, more flexible code, and offset the risk of vendor or technology lock-in.
 
-Justice Brandeis famously wrote that "sunlight is said to be the best of disinfectants." Likewise, the transparency afforded by the open-source ethos produces more reliable software.[^3] Assume your code is going to be open source from the start.
+Justice Brandeis famously wrote that "sunlight is said to be the best of disinfectants." Likewise, the transparency afforded by the open source ethos produces more reliable software.[^3] Assume your code is going to be open source from the start.
 
 [^1]: The same would apply when you're buying software and the contractor is under the impression no one outside the organization will ever see the code, and more importantly, the code could never negatively impact the public's perception of their overall work-product.
 

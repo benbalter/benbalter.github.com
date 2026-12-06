@@ -23,7 +23,7 @@ Every government IT project begins (and ends) with procurement. Non-technical go
 
 At the same time, government agencies have a habit of seeing themselves as unique, individual snowflakes. By virtue of the procurement process, they create such detailed specifications that no existing product can meet their needs, and they must turn to purpose-built solutions. That's the beauty of open source. Rather than taking the existing *modus operandi* (build it from as close to scratch as possible) and applying it to open source, agencies should prefer a land and expand strategy, finding an existing open source platform (Rails, WordPress, whatever) and customizing it to their needs, rather than reinventing the wheel each time. That's the only way shared efficiencies are going to be found across government.
 
-Still, if there's an overwhelming business case to the contrary, government shouldn't use open source for open source's sake. There's a reason that it's a preference, and there's a reason many geeks prefer Gmail to clunkier open-source desktop alternatives. Shared open source platforms should be the strong preference, with custom-built open source, custom-built closed-source, and proprietary platforms as reasoned fallbacks.
+Still, if there's an overwhelming business case to the contrary, government shouldn't use open source for open source's sake. There's a reason that it's a preference, and there's a reason many geeks prefer Gmail to clunkier open source desktop alternatives. Shared open source platforms should be the strong preference, with custom-built open source, custom-built closed-source, and proprietary platforms as reasoned fallbacks.
 
 ## 2. Open source, not source disclosed (*Open source as a design philosophy*)
 

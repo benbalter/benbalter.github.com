@@ -108,6 +108,6 @@ Two related posts:
 
 Be sure to read the [fine print](/fine-print/), both here and elsewhere. Each situation is different. I've provided a high-level, highly simplified, highly generalized overview here for which I'm sure there are countless "well actually"s. If you are making a decision that affects your legal rights, you should really consult a licensed attorney in your state. I don't know the specifics of your particular situation, and am not in a position to provide you with legal advice. `</disclaimer>`
 
-We did a lot at GitHub to make sure you don't need to be (or hire) a lawyer just to participate in the open-source community, but we weren't there yet. If there's a general open source legal question I didn't answer, [please ask](/contact/).
+We did a lot at GitHub to make sure you don't need to be (or hire) a lawyer just to participate in the open source community, but we weren't there yet. If there's a general open source legal question I didn't answer, [please ask](/contact/).
 
 [^1]: In some cases, under what's called the [work for hire doctrine](https://en.wikipedia.org/wiki/Work_for_hire), the developer's employer may be the copyright holder. This is true both of work done by a full-time employee, and often of a contractor given a specific task (unless otherwise specified). Government-created code has [some nuances of its own](/2014/10/08/open-source-licensing-for-government-attorneys/#publishing-open-source-software).

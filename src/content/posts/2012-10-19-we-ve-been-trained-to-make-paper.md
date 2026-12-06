@@ -47,4 +47,4 @@ And it's not that hard. Click "edit" below to see it in action, or the next time
 3. Install [GitHub Desktop](http://desktop.github.com/) and [Mou](https://web.archive.org/web/20121004054610/http://mouapp.com/)
 4. Create a repository and go to work
 
-Granted, some of the tools can be a bit rough around the edges at times, but they're getting better, and like lots of other open-source technologies before it, as we move from paper-first to a web-only distribution, the time is ripe for a more evolved, text-centric, distributed workflow to become mainstream. *Stop making paper, start collaborating.*
+Granted, some of the tools can be a bit rough around the edges at times, but they're getting better, and like lots of other open source technologies before it, as we move from paper-first to a web-only distribution, the time is ripe for a more evolved, text-centric, distributed workflow to become mainstream. *Stop making paper, start collaborating.*

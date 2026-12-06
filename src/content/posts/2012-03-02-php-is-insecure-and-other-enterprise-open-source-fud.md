@@ -4,7 +4,7 @@ description: PHP's bad security reputation in government and enterprise comes fr
 tldr: "PHP's bad security reputation in government and enterprise circles comes largely from FUD, a default setting fixed a decade ago, and confusing popularity with vulnerability. Bad code is bad code in any language, so judge the code, not the language it's written in."
 ---
 
-PHP (and the open-source software it powers) often gets a bad rap in many government and enterprise circles, the brunt of such anecdotal cries as "it's inherently insecure" or "X proprietary product is much safer." The truth is, much of this unfortunate stereotype is the result of carefully crafted [fear, uncertainty, and doubt (FUD)](https://en.wikipedia.org/wiki/Fear,_uncertainty_and_doubt). It's an established disinformation tactic big names in software have used for decades. One of the most notorious examples is the leaked Microsoft "[Halloween Documents](https://en.wikipedia.org/wiki/Halloween_documents)," which outlined the company's strategy to paint open source as more costly or under-supported.
+PHP (and the open source software it powers) often gets a bad rap in many government and enterprise circles, the brunt of such anecdotal cries as "it's inherently insecure" or "X proprietary product is much safer." The truth is, much of this unfortunate stereotype is the result of carefully crafted [fear, uncertainty, and doubt (FUD)](https://en.wikipedia.org/wiki/Fear,_uncertainty_and_doubt). It's an established disinformation tactic big names in software have used for decades. One of the most notorious examples is the leaked Microsoft "[Halloween Documents](https://en.wikipedia.org/wiki/Halloween_documents)," which outlined the company's strategy to paint open source as more costly or under-supported.
 
 ## Blame history, popularity, and beginners
 
@@ -30,7 +30,7 @@ Put another way, unlike many of its commercial counterparts for which obfuscatio
 
 ## Open source often gets patched in hours
 
-Last, because open-source projects like PHP are almost always monitored around the clock by the prying eyes of countless developers scattered around the globe, if a vulnerability does arise, [it's often addressed in hours](https://twitter.com/#!/nacin/status/9753986051604480), and you're not left waiting days or [months as in some commercial products](https://web.archive.org/web/20111217100556/http://www.xconomy.com/boston/2008/03/07/delays-in-software-patch-pushed-security-firm-to-disclose-vmware-flaw/) for a patch from on high.
+Last, because open source projects like PHP are almost always monitored around the clock by the prying eyes of countless developers scattered around the globe, if a vulnerability does arise, [it's often addressed in hours](https://twitter.com/#!/nacin/status/9753986051604480), and you're not left waiting days or [months as in some commercial products](https://web.archive.org/web/20111217100556/http://www.xconomy.com/boston/2008/03/07/delays-in-software-patch-pushed-security-firm-to-disclose-vmware-flaw/) for a patch from on high.
 
 :::objection[Isn't there insecure PHP code out there?]
 No doubt. I've seen it. Does that mean all PHP is insecure? Far from it.

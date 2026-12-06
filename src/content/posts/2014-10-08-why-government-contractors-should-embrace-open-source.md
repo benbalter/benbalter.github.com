@@ -43,7 +43,7 @@ IT contracts fall into two big buckets: software development, and operations and
 
 With open source, there's always a built-in maintenance component. Once open sourced, agencies will require someone with the technical know-how to foster a community around the code, evaluate proposed changes, and answer questions in the support forums, rather than let the project dry up and die on the vine. Whereas an agency may choose not to develop new features, once in the hands of the community, there's a high probability it will be improved upon for a particular use case or that bugs will surface. Most agencies don't have that expertise in-house, and are increasingly turning to industry partners to maintain the day-to-day operations of the project.
 
-Rather than being a one-off engagement, open source lets government contractors establish long-term maintenance and engagement contracts and advise the agency on open-source best practices throughout the lifecycle of the project.
+Rather than being a one-off engagement, open source lets government contractors establish long-term maintenance and engagement contracts and advise the agency on open source best practices throughout the lifecycle of the project.
 
 ## 6. Day-to-day visibility
 
@@ -57,7 +57,7 @@ Open source eliminates that overhead by facilitating the free-flow of informatio
 
 Open source software is developed by teams rarely in the same place at the same time, rarely working on the same thing at the same time, rarely with fully aligned interests, and despite this complexity, consistently delivers higher quality software than its purpose-built and proprietary counterparts. It's the story of Wikipedia versus Encyclopedia Britannica.
 
-Adopting open-source workflows, even if the code itself is never made public, can be a force multiplier for teams, allowing them to shed bureaucratic cruft and adopt leaner, more agile workflows. While it's certainly possible to publish code developed under a waterfall approach, the decentralized nature of open source, absent a centralized planning authority, almost necessitates iterative development.
+Adopting open source workflows, even if the code itself is never made public, can be a force multiplier for teams, allowing them to shed bureaucratic cruft and adopt leaner, more agile workflows. While it's certainly possible to publish code developed under a waterfall approach, the decentralized nature of open source, absent a centralized planning authority, almost necessitates iterative development.
 
 Whether shared with the development team, the agency, or with the public, open source workflows allow government contractors to adopt best-of-breed development practices, and to streamline their own internal communication practices.
 

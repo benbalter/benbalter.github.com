@@ -53,9 +53,9 @@ Especially in the buttoned-up context of corporate and government installs, "blo
 
 ## 2. Make New Friends
 
-In a typical procurement, be it a federal agency, mid-sized corporation, or local municipality, the CMS does not come first. In fact, many stakeholders wouldn't know the site's underlying technology if it weren't for the logo on the login screen. A firm with a strong reputation in the industry is sought, and based largely on their recommendation, the technology – be it proprietary, open-source, or purpose-built – is chosen by evaluating each across a handful of metrics.
+In a typical procurement, be it a federal agency, mid-sized corporation, or local municipality, the CMS does not come first. In fact, many stakeholders wouldn't know the site's underlying technology if it weren't for the logo on the login screen. A firm with a strong reputation in the industry is sought, and based largely on their recommendation, the technology – be it proprietary, open source, or purpose-built – is chosen by evaluating each across a handful of metrics.
 
-We all know the decision points. Performance and scaling, handling of complex data types, managing user roles, and so on. All challenges that WordPress doesn't even flinch at, yet the perception among the uninitiated is still widely that between open-source alternatives, WordPress is the least-accomplished in the bunch. Whether it's reaching out and inviting nearby firms to your next meetup, giving a WordPress talk at a non-WordPress conference, or just being an exemplar in your local development community, we need to show the tie-wearing few in the conference room that you don't have to be boring, overly complex, or unnecessarily expensive to get the job done right.
+We all know the decision points. Performance and scaling, handling of complex data types, managing user roles, and so on. All challenges that WordPress doesn't even flinch at, yet the perception among the uninitiated is still widely that between open source alternatives, WordPress is the least-accomplished in the bunch. Whether it's reaching out and inviting nearby firms to your next meetup, giving a WordPress talk at a non-WordPress conference, or just being an exemplar in your local development community, we need to show the tie-wearing few in the conference room that you don't have to be boring, overly complex, or unnecessarily expensive to get the job done right.
 
 ## 3. But Wait, There's More…
 
@@ -71,7 +71,7 @@ NASA's space-race supercharging of the aerospace industry brought consumers ever
 
 ## Frenemies
 
-It's important to note, though, it's not a zero-sum game. Drupal doesn't compete with WordPress like McDonald's does with Burger King or Coke with Pepsi. Government support for open-source software is a good thing, regardless of what form it takes. True, an infusion of publicly funded effort into the WordPress codebase would invariably advance the software just as government funded research advances hard sciences, but, in the end, everybody wins here.
+It's important to note, though, it's not a zero-sum game. Drupal doesn't compete with WordPress like McDonald's does with Burger King or Coke with Pepsi. Government support for open source software is a good thing, regardless of what form it takes. True, an infusion of publicly funded effort into the WordPress codebase would invariably advance the software just as government funded research advances hard sciences, but, in the end, everybody wins here.
 
 WordPress and government just make sense. As public institutions both large and small face growing budget concerns and begin to shift many of their services to the web, a platform like WordPress built with engagement, collaboration, and dialogue is the ideal fit, not to mention, incredibly persuasive when compared to expensive, proprietary, or purpose-built alternatives.
 
