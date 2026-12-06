@@ -9,6 +9,9 @@
  * rehype-slug leaves headings that already have an id alone. Rewording an old
  * heading can then keep the anchor that outside links already point to.
  *
+ * In MDX, braces start a JavaScript expression, so escape the first one:
+ * `## Heading \{#id}`.
+ *
  * Runs first among the remark plugins, before the typographic transforms
  * touch the heading text.
  */
