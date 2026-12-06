@@ -66,7 +66,7 @@ There's a stubborn chat antipattern, where all chat conversations sparked by a q
 It defeats the purpose of chat: asynchronicity. Just ask the question. They'll know you have something to say, by virtue of the fact that you just said it, and can respond on their schedule, not yours.
 :::
 
-In practice, most chat programs let you mention a user by name at the start of a message to trigger a notification on their end. :quote[Push them the question, not just the notification.]{#push-the-question} But you can take that a step further: There's a good chance someone else in the room just saw your question, and is able to answer it immediately (because you've exposed the question to the entire team, not an individual). That's the beauty of a distributed workflow.
+In practice, most chat programs let you mention a user by name at the start of a message to trigger a notification on their end. :quote[Push them the question, not just the notification.]{#push-the-question} But you can take that a step further: There's a good chance someone else in the room just saw your question, and can answer it immediately (because you've exposed the question to the entire team, not an individual). That's the beauty of a distributed workflow.
 
 ## 7. Overcompensate for tone
 

@@ -5,7 +5,7 @@ description: "AI-augmented program management grows out of async-first, engineer
 tldr: "AI doesn't change the philosophy behind program management so much as run it faster: less time processing information, more time on judgment. The hard parts stay human. Pick the task that consumes the most time but requires the least judgment (status report assembly, meeting note cleanup, stakeholder update drafts) and hand it to an AI."
 ---
 
-When I first wrote about [the nine things a program manager does](/2021/03/26/nine-things-a-technical-program-manager-does/), I didn't dwell on what the job actually feels like first thing on a Monday. The hardest part was always the scramble: a dozen threads that moved over the weekend, a risk or two that quietly materialized, and a critical deliverable whose scope someone changed in a comment buried three levels deep. All of it has to be synthesized into a coherent picture before the leadership sync, and the clock doesn't care how many tabs are open.
+When I first wrote about [the nine things a program manager does](/2021/03/26/nine-things-a-technical-program-manager-does/), I didn't dwell on what the job actually feels like first thing on a Monday. It was always a scramble: a dozen threads that moved over the weekend, a risk or two that quietly materialized, and a critical deliverable whose scope someone changed in a comment buried three levels deep. All of it has to be synthesized into a coherent picture before the leadership sync, and the clock doesn't care how many tabs are open.
 
 That scramble hasn't gone away. But increasingly, I'm not doing it alone.
 

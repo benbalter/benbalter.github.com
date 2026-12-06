@@ -36,7 +36,7 @@ It's the realization that when you use open-source software, you're not a custom
 
 For open source in government to work, it's got to move beyond procuring community contributed open-source projects on the one hand, and releasing open-source code developed in house distinctly on the other. It's about feeling a sense of belonging. It's about the agency taking on a sense of ownership in the broader project. It's about participation. [^4]
 
-CFPB gets it in a big way, and the fact that this is memorialized in writing is a major step in the right direction. They've got the basic mechanics down (procure open-source projects, publish open-source code), but the missing secret sauce that would really drive the policy home? Participate in the open-source community as a matter of policy.
+CFPB gets it in a big way, and the fact that this is memorialized in writing is a major step in the right direction. They've got the basic mechanics down (procure open-source projects, publish open-source code), but the missing ingredient that would really drive the policy home? Participate in the open-source community as a matter of policy.
 
 +1 CFPB, +1. *Welcome to the community.*
 

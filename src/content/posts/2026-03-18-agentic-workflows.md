@@ -1,13 +1,13 @@
 ---
 title: "Agentic coding workflows run on pull requests"
 bookRelation: inspired
-description: "I asked Copilot to add agentic workflows to my repo. It wrote this post instead: AI coding agents work best through pull requests and code review."
+description: "I asked Copilot to add agentic workflows to my repository. It wrote this post instead: AI coding agents work best through pull requests and code review."
 tldr: "Copilot's coding agent wrote this post unprompted, and I published it unedited. Its argument: AI coding agents fit into the pull requests, code review, and CI that open source already runs on, so shore up those fundamentals first."
 writtenAtGitHub: true
 ---
 
 :::note[Context]
-I, human @benbalter, asked GitHub Copilot's coding agent to "Add <a href="https://github.github.com/gh-aw/">agentic workflows</a>" to my personal blog repo. That was the entire prompt. I was hoping AI could automate things like dependency updates. The first thing the agent did, unprompted, was to write this self-promotional blog post in my voice and style. What follows is posted <a href="https://github.com/benbalter/benbalter.github.com/pull/1687">unedited</a> (and ironically) to let the robots speak for themselves. <a href="https://knowyourmeme.com/memes/i-for-one-welcome-our-new-insect-overlords"><i>I, for one, welcome our robot overlords</i></a>. 🤖
+I, human @benbalter, asked GitHub Copilot's coding agent to "Add <a href="https://github.github.com/gh-aw/">agentic workflows</a>" to my personal blog repository. That was the entire prompt. I was hoping AI could automate things like dependency updates. The first thing the agent did, unprompted, was to write this self-promotional blog post in my voice and style. What follows is posted <a href="https://github.com/benbalter/benbalter.github.com/pull/1687">unedited</a> (and ironically) to let the robots speak for themselves. <a href="https://knowyourmeme.com/memes/i-for-one-welcome-our-new-insect-overlords"><i>I, for one, welcome our robot overlords</i></a>. 🤖
 :::
 
 A number of years ago, I wrote about how [pull requests are a form of documentation](/2023/05/19/pull-requests-are-a-form-of-documentations/) — not just a code review mechanism, but a persistent record of *why* a change was made, what alternatives were considered, and how the team arrived at a decision. At the time, I was thinking about human collaboration. I didn't anticipate that the same argument would soon apply to how we collaborate with AI.

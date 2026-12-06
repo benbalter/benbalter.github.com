@@ -16,7 +16,7 @@ The rapid pace of innovation has left many stakeholders and decision makers unsu
 
 - **From a practical standpoint**, all other things remaining constant, a firm's move to the cloud, for example, [brings into question the security of the sysadmin](https://web.archive.org/web/20110109092244/http://searchnetworking.techtarget.com/news/1381193/IT-job-security-fears-over-cloud-computing-Network-jobs-still-vital) that has spent years building a fiefdom of server farms.
 - **From a skills standpoint**, there's a whole generation out there that grew up on the internet, and many of those in a position to make purchasing decisions or recommendations are not part of it. A young upstart consultant coming in and showing up the veteran can potentially be a recurring (and realistic) nightmare for many baby boomers.
-- **From a professional standpoint**, at its most basic level, risk is taken by individuals (who propose a new system, procedure, etc.), which in many organizations may have an incentive to adopt a "don't rock the boat" mentality for their own career's sake, rather than [risk being wrong](https://en.wikipedia.org/wiki/Betamax).
+- **From a professional standpoint**, at its most basic level, risk is taken by individuals (who propose a new system, procedure, etc.), which in many organizations may have an incentive to play it safe for their own career's sake, rather than [risk being wrong](https://en.wikipedia.org/wiki/Betamax).
 
 ## Calculated risk doesn't explain the resistance
 

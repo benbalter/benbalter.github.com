@@ -26,7 +26,7 @@ An innovator's primary goal is the exact opposite. An innovator thrives on susta
 
 You could have the boldest idea, perfectly executed, and fully within the letter of the law, but if any one of the ten to fifteen layers of an agency's immune system so much as sniffs an antigen it doesn't recognize, the effort's dead in the water. :quote[Whether the threat's real or perceived, it's perpetual pollen season and the bureaucracy has chronic allergies.]{#perpetual-pollen-season}
 
-How do you solve for the vocal naysayer minority? What's the Claritin or Zyrtec of bureaucracy? Culture. Culture isn't getting a coworker a card for her birthday, or an office-wide March Madness tournament. Culture is the cross-department set of unspoken assumptions that frame any conversation within an organization. Culture defines what's possible, and in the case of government, it is a powerful exclusionary force.
+How do you solve for the vocal naysayer minority? What's the Claritin or Zyrtec of bureaucracy? Culture. Culture isn't getting a coworker a card for their birthday, or an office-wide March Madness tournament. Culture is the cross-department set of unspoken assumptions that frame any conversation within an organization. Culture defines what's possible, and in the case of government, it is a powerful exclusionary force.
 
 ## What if the biggest fight you faced was outside your organization, not inside?
 

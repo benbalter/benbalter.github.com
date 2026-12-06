@@ -10,7 +10,7 @@ Sadly, this is all too often the face of professional services in the technology
 
 <!-- more -->
 
-Yet that's exactly what we do in technology. Traditional software engineers define themselves as a "PHP Developer" or a "Rails Developer" or a "Java Developer". The solution defines who they are. The past defines the future. That'd be like an architect that only builds round buildings or a handyman that shows up for a job with only a hammer in his toolbox. No matter what you ask for, [the answer's always going to be the same](https://xkcd.com/801/). "[That thing I did yesterday]."
+Yet that's exactly what we do in technology. Traditional software engineers define themselves as a "PHP Developer" or a "Rails Developer" or a "Java Developer". The solution defines who they are. The past defines the future. That'd be like an architect that only builds round buildings or a handyman that shows up for a job with only a hammer in their toolbox. No matter what you ask for, [the answer's always going to be the same](https://xkcd.com/801/). "[That thing I did yesterday]."
 
 Technology problems come in many yet unseen shapes and sizes, though, and often the best solution isn't the same one you used on the last problem, or better yet, hasn't even been invented yet. [Hackers](/2013/02/04/what-is-a-hacker/), on the other hand, at least from my experience, often define themselves as a "developer" who *has used* a given language. There's already the possibility there of learning another if the job calls for it. It's a sense of solving the problems at all costs. It's a sense of avoiding self vendor lock-in. It's a passion for technology, not *a technology*.
 

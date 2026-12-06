@@ -21,7 +21,7 @@ Much like Ben Stiller and Owen Wilson's characters in the movie Zoolander, the d
 
 Today, and even more so tomorrow, information will not be "carried on" a phone, but rather, that phone will merely be the vehicle used to access information stored elsewhere, information that would otherwise carry the highest expectation of privacy. Put another way, the device holds, both literally and metaphorically, the address, keys, and means to access one's digital home, a breach of privacy that would not be tolerated if it occurred in a more tangible sense.
 
-In a world where in reality, nearly every email I have ever sent or received can be accessed by opening a folder on my phone virtually indistinguishable [^2] from any neighboring folder that contains locally stored information, the majority's interpretation grants the state access to nearly everything one says or does on a daily basis. Put another way, how much information do you think *won't* be accessible from your phone in 5 years? 10 years? 20? Just scroll through your home screen.[^3]
+In a world where in reality, nearly every email I have ever sent or received can be accessed by opening a folder on my phone virtually indistinguishable [^2] from any neighboring folder that contains locally stored information, the majority's interpretation grants the state access to nearly everything one says or does every day. Put another way, how much information do you think *won't* be accessible from your phone in 5 years? 10 years? 20? Just scroll through your home screen.[^3]
 
 ## The majority was thinking about storage, not servers
 
