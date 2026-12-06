@@ -111,7 +111,7 @@ Agile projects tend to be less costly overall for three primary reasons. First, 
 
 #### iv. Agile is predictable
 
-While at first glance agile may seem less predictable, decreasing the amount of speculation involved in decision making inherently increases the predictability of the final outcome.[^106] Unlike waterfall's hands-off approach, small increments of constant feedback provide a safety net of predictability upon which the contracting agency can base its decisions.[^107]
+While at first glance agile may seem less predictable, decreasing the amount of speculation involved in decision making inherently increases the predictability of the outcome.[^106] Unlike waterfall's hands-off approach, small increments of constant feedback provide a safety net of predictability upon which the contracting agency can base its decisions.[^107]
 
 ### C. Despite its Advantages, Agile Methodologies Present Contracting Officers With Several Key Challenges
 

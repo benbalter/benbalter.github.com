@@ -8,7 +8,7 @@ tldr: "When nobody else will see your code, you cut corners. Writing as if it we
 
 :quote[There are two kinds of software: kludgy software and open source.]{#kludgy-software-and-open-source} Think about it logically. When you (or your organization) are the only one who's ever going to see something, you're a lot more likely to "just make it work." After all, who would ever know? [^1]
 
-That logic may work for sweeping literal dirt under the rug, but it doesn't apply to writing code. Whereas a rug will always serve to cover the floor, applications evolve over time and code is often constantly reused and repurposed as customers' needs change. It's impossible to predict today where your code is going to be a year from now and it's in your best interest to plan accordingly.
+That logic may work for sweeping literal dirt under the rug, but it doesn't apply to writing code. Whereas a rug will always serve to cover the floor, applications evolve and code is often constantly reused and repurposed as customers' needs change. It's impossible to predict today where your code is going to be a year from now and it's in your best interest to plan accordingly.
 
 Open source hedges this risk by distinguishing generic logic (say posting content online) from application-specific customization (say the use-case-specific presentation of that content). Yet when you're writing with the intention of producing proprietary or one-off code, you do everything in one pass. The true challenge arises when the same problem emerges again in another department, another business unit, or more generally in an even slightly different context. You're reinventing the wheel. You're "open sourcing" (even if within your organization). Instead, always assume your software is going to be open source, even if you know it's never going to be.
 
@@ -26,4 +26,4 @@ Justice Brandeis famously wrote that "sunlight is said to be the best of disinfe
 
 [^2]: [twitter.com/BenBalter/status/209356982983999488](https://twitter.com/BenBalter/status/209356982983999488)
 
-[^3]: [coverity.com/library/pdf/coverity-scan-2011-open-source-integrity-report.pdf](http://www.coverity.com/library/pdf/coverity-scan-2011-open-source-integrity-report.pdf)
+[^3]: [`coverity.com/library/pdf/coverity-scan-2011-open-source-integrity-report.pdf`](http://www.coverity.com/library/pdf/coverity-scan-2011-open-source-integrity-report.pdf)

@@ -63,7 +63,7 @@ In practice, that means email and private DMs are typically reserved only for th
 There's a stubborn chat antipattern, where all chat conversations sparked by a question must begin by the asker either starting with an open "Hi" and waiting for a response before asking, or asking if they could ask a question ("Hey, do you have a sec?").
 
 :::objection[Isn't it more polite to say "Hi" and wait for a response first?]
-It defeats the purpose of chat: asynchronicity. Just ask the question. They'll know you have something to say, by virtue of the fact that you just said it, and can respond on their schedule, not yours.
+It defeats the purpose of chat: asynchronicity. Just ask. They'll know you have something to say, by virtue of the fact that you just said it, and can respond on their schedule, not yours.
 :::
 
 In practice, most chat programs let you mention a user by name at the start of a message to trigger a notification on their end. :quote[Push them the question, not just the notification.]{#push-the-question} But you can take that a step further: There's a good chance someone else in the room just saw your question, and can answer it immediately (because you've exposed the question to the entire team, not an individual). That's the beauty of a distributed workflow.
@@ -80,4 +80,4 @@ If you reference something (a prior discussion, a document, a specific comment o
 
 Has your organization’s workflow changed much since the Cold War? Since the advent of the internet? If you swapped out your laptop for a typewriter and email for inter-office couriers would the way you work be all that fundamentally different? From video conferencing to a remote workforce to real-time chat, the tools available to organizations have radically shifted. Shouldn’t your culture change as a result of that shift, at least a little?
 
-Tools are just that. Tools. Regardless of what tools you use or what industry you're in, the culture you create around those tools can mean the difference between success and failure (or productivity and a disdain for remote work). These cultural "rules" have allowed GitHub to scale our remote culture to well over a thousand remote employees, but each organization's culture is different. As you adopt these norms to become your own, think critically about the culture you're creating and how it must adapt as your tools and workflows evolve over time.
+Tools are just that. Tools. Regardless of what tools you use or what industry you're in, the culture you create around those tools can mean the difference between success and failure (or productivity and a disdain for remote work). These cultural "rules" have allowed GitHub to scale our remote culture to well over a thousand remote employees, but each organization's culture is different. As you adopt these norms to become your own, think critically about the culture you're creating and how it must adapt as your tools and workflows evolve.

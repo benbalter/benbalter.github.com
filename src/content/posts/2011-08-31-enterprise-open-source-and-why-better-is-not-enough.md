@@ -20,7 +20,7 @@ The rapid pace of innovation has left many stakeholders and decision makers unsu
 
 ## Calculated risk doesn't explain the resistance
 
-If technological innovation were only a matter of calculated risk and switching costs, one would expect firms to be *equally* as unlikely to upgrade an existing technology as they would be to switch to a new one. Mathematically, upgrading in-house servers to the next version of Microsoft Exchange may [far outweigh](https://web.archive.org/web/20110830152620/http://www.google.com/apps/intl/en/business/messaging_value.html) a move to the cloud. Yet, large firms have been [slow to make the change](http://googleenterprise.blogspot.com/2009/07/paving-road-to-apps-adoption-in-large.html).
+If technological innovation were only a matter of calculated risk and switching costs, one would expect firms to be *just* as unlikely to upgrade an existing technology as they would be to switch to a new one. Mathematically, upgrading in-house servers to the next version of Microsoft Exchange may [far outweigh](https://web.archive.org/web/20110830152620/http://www.google.com/apps/intl/en/business/messaging_value.html) a move to the cloud. Yet, large firms have been [slow to make the change](http://googleenterprise.blogspot.com/2009/07/paving-road-to-apps-adoption-in-large.html).
 
 There's a whole world out there of distributed, open innovation that, with the exception of a few startups, [^5] has been widely ignored by IT departments, and as Yochai Benkler argues in *[The Wealth of Networks](https://www.amazon.com/Wealth-Networks-Production-Transforms-Markets/dp/0300110561?tag=benbalter07-20),* if history suggests anything, it is that the proprietary model is on its way to the endangered species list.
 
@@ -44,7 +44,7 @@ It's no "focus-group tested ammunition," but in a sort of meta-dogfooding, I too
 
 [^3]: *See, e.g.,* [Facebook](http://www.petitiononline.com/ada4305/petition.html), [Gawker](http://thenextweb.com/media/2011/02/08/whats-wrong-with-gawkers-redesign/), [Twitter](http://www.businessweek.com/magazine/content/10_40/b4197036693152.htm).
 
-[^4]: Full disclosure, some may argue that I myself risk falling off the bleeding edge of the technology adoption curve, after all, I text in [beta](https://developer.apple.com/), browse in [canary](http://tools.google.com/dlpage/chromesxs), and publish in [trunk](https://web.archive.org/web/20110827024054/http://wordpress.org/download/svn/).
+[^4]: Full disclosure, some may argue that I risk falling off the bleeding edge of the technology adoption curve, after all, I text in [beta](https://developer.apple.com/), browse in [canary](http://tools.google.com/dlpage/chromesxs), and publish in [trunk](https://web.archive.org/web/20110827024054/http://wordpress.org/download/svn/).
 
 [^5]: *See, for example,* Facebook using PHP, Twitter using Hadoop, and Google supporting Android and Chrome.
 
