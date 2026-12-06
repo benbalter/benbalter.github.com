@@ -51,6 +51,9 @@
 - acronym: SRE
   meaning: Site Reliability Engineer
 
+- acronym: CIO
+  meaning: Chief Information Officer
+  tooltip: 'Chief Information Officer: the executive responsible for an organization’s information technology'
 # Engineering & workflow
 - acronym: PR
   meaning: Pull request
@@ -76,6 +79,29 @@
   meaning: a tool that automatically flags errors, style issues, and risky patterns in code
   tooltip: A tool that automatically flags errors, style problems, and bad patterns, usually in code, here in prose too
 
+- acronym: CMS
+  meaning: Content Management System
+  tooltip: 'Content Management System: software for publishing and managing a site’s content, like WordPress'
+- acronym: CLA
+  meaning: Contributor License Agreement
+  tooltip: 'Contributor License Agreement: a legal agreement in which a contributor grants a project rights to their contribution'
+- acronym: QA
+  meaning: Quality Assurance
+- acronym: GPL
+  meaning: GNU General Public License
+  tooltip: 'GNU General Public License: a copyleft open source license that requires derivative works to use the same license'
+- acronym: RPC
+  meaning: Remote Procedure Call
+  tooltip: 'Remote Procedure Call: one program calling a function that runs on another computer'
+- acronym: SOAP
+  meaning: Simple Object Access Protocol
+  tooltip: 'Simple Object Access Protocol: an XML-based protocol for web services'
+- acronym: KML
+  meaning: Keyhole Markup Language
+  tooltip: 'Keyhole Markup Language: an XML format for geographic data, used by Google Earth'
+- acronym: IIS
+  meaning: Internet Information Services
+  tooltip: 'Internet Information Services: Microsoft’s web server'
 # Security & identity
 - acronym: SSH
   meaning: Secure Shell
@@ -125,6 +151,41 @@
   meaning: Digital Millennium Copyright Act
   tooltip: 'Digital Millennium Copyright Act: the US copyright law behind takedown and counter-notice requests'
 
+- acronym: FOIA
+  meaning: Freedom of Information Act
+  tooltip: 'Freedom of Information Act: the law that lets the public request records from federal agencies'
+- acronym: FISMA
+  meaning: Federal Information Security Management Act
+  tooltip: 'Federal Information Security Management Act: the law that sets security requirements for federal information systems'
+- acronym: FCC
+  meaning: Federal Communications Commission
+- acronym: CFPB
+  meaning: Consumer Financial Protection Bureau
+- acronym: FAR
+  meaning: Federal Acquisition Regulation
+  tooltip: 'Federal Acquisition Regulation: the rules that govern how federal agencies buy goods and services'
+- acronym: PRA
+  meaning: Paperwork Reduction Act
+  tooltip: 'Paperwork Reduction Act: the law that requires OMB approval before agencies collect information from the public'
+- acronym: RFP
+  meaning: Request for Proposals
+  tooltip: 'Request for Proposals: a solicitation asking vendors to propose how they would do the work and at what price'
+- acronym: RFQ
+  meaning: Request for Quotations
+  tooltip: 'Request for Quotations: a solicitation asking vendors for a price on a defined product or service'
+- acronym: ATO
+  meaning: Authority to Operate
+  tooltip: 'Authority to Operate: formal approval that a federal IT system meets security requirements and can go live'
+- acronym: DHS
+  meaning: Department of Homeland Security
+- acronym: HHS
+  meaning: Department of Health and Human Services
+- acronym: USDS
+  meaning: United States Digital Service
+  tooltip: 'United States Digital Service: the White House team that brings technologists in to fix government services'
+- acronym: PIF
+  meaning: Presidential Innovation Fellows
+  tooltip: 'Presidential Innovation Fellows: a program that brings private-sector technologists into government for a term of service'
 # AI
 - acronym: LLM
   meaning: Large Language Model
@@ -194,3 +255,6 @@
   tooltip: The single person holding decision authority during an active incident, coordinating responders, calling the shots, and owning communication until it's resolved
 - acronym: PTO
   meaning: Paid Time Off
+- acronym: YMMV
+  meaning: Your Mileage May Vary
+  tooltip: 'Your Mileage May Vary: results differ from person to person'
