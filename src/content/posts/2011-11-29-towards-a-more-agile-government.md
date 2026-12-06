@@ -35,7 +35,7 @@ Agile development adopts an incremental approach to software development, but it
 
 ### C. Modern Trends in Both Governance and Technology Push Federal Procurement Towards Agility
 
-Today's government IT landscape reflects a purposeful march toward privatization.[^33] Growing budget deficits in recent decades have rendered the Government anxious to deliver smarter, more cost-effective services to its citizens.[^34] In addition to advances in hardware and technology, the Government's approach to building complex, national systems has also evolved from the stand-alone computer systems of the 1960s, to the networked stovepipes of the 1970s and 1980s, to the glued-together middleware systems of the 1990s, and finally to the present day disaggregated, service-oriented architecture model.[^35] In a setting like today's, mission-critical applications are distributed across multiple, loosely-coupled systems that communicate freely with one another, [^36] allowing for rapid development and repurposing of investments.[^37] Despite advancing industry approaches to large IT projects, by forcing all requirements to be outlined upfront, federal procurement regulations continue to lock agencies into large, single-pass procurements.[^38]
+Today's government IT landscape reflects a purposeful march toward privatization.[^33] Growing budget deficits in recent decades have rendered the Government anxious to deliver smarter, more cost-effective services to its citizens.[^34] In addition to advances in hardware and technology, the Government's approach to building complex, national systems has also evolved from the stand-alone computer systems of the 1960s, to the networked stovepipes of the 1970s and 1980s, to the glued-together middleware systems of the 1990s, and finally to the present day disaggregated, service-oriented architecture model.[^35] In a setting like today's, essential applications are distributed across multiple, loosely-coupled systems that communicate freely with one another, [^36] allowing for rapid development and repurposing of investments.[^37] Despite advancing industry approaches to large IT projects, by forcing all requirements to be outlined upfront, federal procurement regulations continue to lock agencies into large, single-pass procurements.[^38]
 
 ## II. Despite its Advantages and Long-Standing History, the Rigidity of Traditional Software Development Bears Risks Disproportionate to its Returns
 
@@ -79,7 +79,7 @@ At its most fundamental level, agility is the ability to quickly and effectively
 
 [<img src="https://ben.balter.com/wp-content/uploads/2011/09/Agile-and-Waterfall-Development-Cycles-Compared.jpg" alt="Comparison of Waterfall to Agile Software Development Timelines" class="" />](/wp-content/uploads/2011/09/Agile-and-Waterfall-Development-Cycles-Compared.jpg)
 
-<p class="text-center"><em>Figure 1 - Agile and Waterfall Development Cycles Compared</em></p>
+<p class="text-center"><em>Figure 1: Agile and Waterfall Development Cycles Compared</em></p>
 
 Agile development can be thought of as the amalgamation of many short waterfall development cycles.[^75] An agile project consists of multiple coding sprints, commonly known as iterations, in which tasks are chosen from an ongoing feature backlog [^76] and become realized early on through rapid prototyping and testing.[^77] "An iteration produces a small, tested, integrated increment of business value that is validated by customers and used as feedback for the next iteration. Iterations occur at short, regular intervals and they involve everyone: from architects to testers to the help desk staff." [^78] Agile methodologies see the process as dynamic, evolving, and organic, rather than static, predefined, and mechanistic.[^79] Agile breaks a system into smaller, more fungible chunks of immediate value to the user, rather than attempting a software development project as a single, undivided task.[^80]
 
@@ -171,21 +171,21 @@ By forcing requirements to be outlined at the onset of the process, the procurem
 
 ## V. Significant Reform is Necessary to Allow Federal IT Procurement to Take Advantage of Industry Advances that Have Far Outpaced Laws Intended to Govern Them
 
-For the Federal Government to become more agile, three distinct but parallel initiatives are necessary. First, COs and technical representatives must be educated as to the best practices for implementing agile in government contracting. Second, statutory requirements encouraging agencies into waterfall frameworks by demanding extensive requirements documentation pre-award should be avoided through alternative contracting vehicles. Finally, even if permitted by law, proponents must garner significant top-down support from within their agencies for agile practices to be accepted.
+For the Federal Government to become more agile, three distinct but parallel initiatives are necessary. First, COs and technical representatives must be educated in proven methods for implementing agile in government contracting. Second, statutory requirements encouraging agencies into waterfall frameworks by demanding extensive requirements documentation pre-award should be avoided through alternative contracting vehicles. Finally, even if permitted by law, proponents must garner significant top-down support from within their agencies for agile practices to be accepted.
 
 ### A. COs and COTRs Require Education Before Agile Can be Introduced to the Federal Contracting Environment
 
-Before federal IT procurement can embrace agile methodologies, best-practices education is required on two levels. First, COs must learn best practices for agile contracting. Second, technical officers within the agency must learn best practices for agile project management in the government sector.
+Before federal IT procurement can embrace agile methodologies, best-practices education is required on two levels. First, COs must learn proven approaches to agile contracting. Second, technical officers within the agency must learn proven approaches to agile project management in the government sector.
 
 #### i. COs must learn best-practices in agile contracting
 
-Many COs may not know what agile development is, let alone that it is a potential contracting vehicle and how best to implement it. The White House Office of Science and Technology Policy (OSTP) should oversee the joint efforts of the General Services Administration (GSA), the White House OMB, [^151] and the Office of Federal Procurement Policy (OFPP) to educate COs as to agile contracting best practices.[^152]
+Many COs may not know what agile development is, let alone that it is a potential contracting vehicle and how best to implement it. The White House Office of Science and Technology Policy (OSTP) should oversee the joint efforts of the General Services Administration (GSA), the White House OMB, [^151] and the Office of Federal Procurement Policy (OFPP) to educate COs as to agile contracting methods.[^152]
 
 Solicitations should outline functional rather than technical requirements [^153] and should be crafted without the significant lead time often characteristic of government procurement. The statement of work should specify high-level goals or systems, rather than specific features, and these goals should eventually become the framework that defines each subsequent sprint. The contract should also include specific, functional milestones and accompanying deadlines, which may also be married to an award schedule.
 
-#### ii. Agency technical contacts (COTRs) must learn best practices in agile project management
+#### ii. Agency technical contacts (COTRs) must learn agile project management
 
-Alongside existing professional development efforts, contracting organization technical representatives must be trained in best practices for executing and managing development projects through an agile framework. This may include formal workshops for employees; the recruitment of experienced, private sector project managers; or a push to increase awareness of agile methodology and educational resources already at agencies' disposal.
+Alongside existing professional development efforts, contracting organization technical representatives must be trained in proven methods for executing and managing development projects through an agile framework. This may include formal workshops for employees; the recruitment of experienced, private sector project managers; or a push to increase awareness of agile methodology and educational resources already at agencies' disposal.
 
 ### B. Existing Procurement Requirements Demand Extensive Documentation Up Front, Forcing Agencies into Waterfall Frameworks
 
@@ -511,7 +511,7 @@ The federal IT procurement system is outdated. Projects are consistently deliver
 
 [^150]: FAR 39.103.
 
-[^151]: Strengthening IT program management by exposing best practices and aligning IT procurement with innovation is a central tenet of the White House's plan to reform federal IT. Kundra, *supra* note 13, at 17 (noting "the acquisition process can require program managers to specify the Government's requirements up front, which can be years in advance of program initiation … We need to make real change happen … by educating the entire team managing IT projects about the tools available to streamline the acquisition process.").
+[^151]: Strengthening IT program management by sharing what works and aligning IT procurement with innovation is a central tenet of the White House's plan to reform federal IT. Kundra, *supra* note 13, at 17 (noting "the acquisition process can require program managers to specify the Government's requirements up front, which can be years in advance of program initiation … We need to make real change happen … by educating the entire team managing IT projects about the tools available to streamline the acquisition process.").
 
 [^152]: Ideally instructors would create a scalable model outlining the various issues contracting agencies must broach before pursuing an agile project, such as how to ensure robust competition, how broad or specific the statements of work should be, whether to award to a single vendor or multiple vendors, and when to use fixed-price contracts or rely instead on other contracting vehicles. *See generally* Kundra, *supra* note 13.
 

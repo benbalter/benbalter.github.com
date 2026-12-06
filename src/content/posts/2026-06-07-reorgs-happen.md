@@ -45,7 +45,7 @@ When the announcement drops (usually on a Monday; I have the data):
 
 ## How to make the most of one
 
-Navigating a reorg is table stakes. The real opportunity is that reorgs are one of the few moments when an organization's defaults become negotiable:
+Navigating a reorg is the minimum. The real opportunity is that reorgs are one of the few moments when an organization's defaults become negotiable:
 
 - **Reorgs reset narratives.** Pigeonholed into a role you've outgrown? Your new manager has no priors. The story of who you are professionally gets re-told every reorg. Make sure you're the one telling it.
 - **Renegotiate your scope.** Team charters get rewritten in the first few weeks after a shuffle, and nature abhors a vacuum. Show up with a proposal for what your role should be, and more often than not, you'll get it. Clarity is a gift to a leader who's drowning in ambiguity.

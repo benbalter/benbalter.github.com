@@ -4,7 +4,7 @@ description: Government's biggest IT challenge isn't technology, it's culture. A
 tldr: "Agile struggles in government because of culture, not technology. Reward smart risks, train the people you already have, and back it with real pressure from the top, or waterfall wins by default."
 ---
 
-With the talks surrounding the fiscal cliff, never before has it been so vital that the federal government do more with less. Across the District, government agencies are tightening their belts considerably, but the challenge is not just about trimming budgets or spending less. In many cases, the problem is a matter of spending smarter.
+With the talks surrounding the fiscal cliff, never before has it been so vital that the federal government get more done on smaller budgets. Across the District, government agencies are tightening their belts considerably, but the challenge is not just about trimming budgets or spending less. In many cases, the problem is a matter of spending smarter.
 
 Federal IT infrastructure is beginning to show its age, losing its ability to serve federal employees and, through them, the American public. Federal approaches to IT procurement and management are increasingly proving just as anachronistic. Traditional heavyweight philosophies known most commonly as waterfall development move too slowly for today's quickly changing federal IT landscape. By the time projects reach completion, all too often, the underlying technology has evolved or the customer's needs have fundamentally changed. As a result, what is delivered often does not even resemble what is ultimately needed. If we wish to create the efficient government of the 21st century, we must jettison traditional approaches to IT project management and adopt a more agile philosophy.
 

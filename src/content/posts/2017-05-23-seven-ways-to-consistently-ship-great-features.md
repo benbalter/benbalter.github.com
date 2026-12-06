@@ -29,9 +29,9 @@ After it ships, they're going through Hacker News, Twitter, support tickets, and
 
 If two features touch the same part of the codebase or can be conceptually related, it's tempting to think of them as one meta-feature and ship them at the same time. Great developers don't bundle features or increase batch size, but instead, strive to ship the smallest delta possible between the current user experience and the desired user experience.
 
-Imagine you're just sitting down for a cross-country flight and the pilot gets on the PA to explain how excited they are because the engine's been redesigned from the ground up, and this is the first time it's being flown with passengers. You'd be unlikely to stay in your seat. But it's easy to imagine how an engineer seeking to replace one gasket might realize that the new gasket allows you to slightly optimize the manifold, which means you can reconfigure the assembly… before you know it, one gasket has led to a new engine. Most passengers would prefer that the engineer replaced the gasket and left it at that, before moving on to the next thing in a subsequent iteration.
+Imagine you're just sitting down for a cross-country flight and the pilot gets on the PA to explain how excited they are because the engine is brand new, and this is the first time it's being flown with passengers. You'd be unlikely to stay in your seat. But it's easy to imagine how an engineer seeking to replace one gasket might realize that the new gasket allows you to slightly optimize the manifold, which means you can reconfigure the assembly… before you know it, one gasket has led to a new engine. Most passengers would prefer that the engineer replaced the gasket and left it at that, before moving on to the next thing in a subsequent iteration.
 
-:quote[Fewer moving parts means fewer untested lines of code and fewer things that can break.]{#fewer-moving-parts} Avoid "flip a giant switch" ships. **If you can ship something smaller than you currently are, you should.**
+:quote[Smaller changes mean fewer untested lines of code and fewer things that can break.]{#fewer-moving-parts} Avoid "flip a giant switch" ships. **If you can ship something smaller than you currently are, you should.**
 
 ## 5. "Next iteration" doesn't mean "never"
 
@@ -49,6 +49,6 @@ For any sufficiently complex feature, you will face a choice between what's best
 
 Practically, that means you should back into the code from the constraints of the desired user experience, not the other way around, and generally, [absorb complexity on behalf of users](/2016/08/22/ten-ways-to-make-a-product-great/#absorb-complexity-on-behalf-of-users). You know you've done your job when to users it appears to be a simple problem to solve, but in reality, you labored over the implementation.
 
-This list is far from exhaustive. I've written before about [rules for communicating at GitHub](/2014/11/06/rules-of-communicating-at-github/), [habits common to effective GitHubbers](/2016/09/13/seven-habits-of-highly-effective-githubbers/), and [philosophies that make great products](/2016/08/22/ten-ways-to-make-a-product-great/), which remain true for developers and non-developers alike. None of the above matters unless you get it out the door. Great developers :ship:.
+This list is far from exhaustive. I've written before about [rules for communicating at GitHub](/2014/11/06/rules-of-communicating-at-github/), [habits common to effective GitHubbers](/2016/09/13/seven-habits-of-highly-effective-githubbers/), and [philosophies that make great products](/2016/08/22/ten-ways-to-make-a-product-great/), which remain true for developers and non-developers alike. None of the above matters unless you ship it. Great developers :ship:.
 
 This post is on my [reading list for working at GitHub](/2021/02/01/what-to-read-before-starting-or-interviewing-at-github/), if you're about to start there or interview.

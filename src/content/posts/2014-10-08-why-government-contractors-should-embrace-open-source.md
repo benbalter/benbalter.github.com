@@ -7,9 +7,9 @@ writtenAtGitHub: true
 
 Government contractors have traditionally been slow to embrace open source software. There's [a handful of reasons](/2014/08/03/why-isnt-all-government-software-open-source/) why that's the case, but it doesn't have to be that way. Here's why government contractors are embracing open source with increasing frequency:
 
-## 1. Industry-standard best practices
+## 1. Industry-standard practices
 
-You'd be hard-pressed to find a startup worth its angel investment today that isn't built on open source software. Heck, even enterprise giants like [Microsoft](https://github.com/Microsoft) and [Adobe](https://adobe.github.io/) are embracing open source workflows. As agencies are increasingly looking to shed the outdated IT stereotype and embrace modern software development practices, offering open source solutions is an express lane to industry-standard best practices.
+You'd be hard-pressed to find a startup worth its angel investment today that isn't built on open source software. Heck, even enterprise giants like [Microsoft](https://github.com/Microsoft) and [Adobe](https://adobe.github.io/) are embracing open source workflows. As agencies are increasingly looking to shed the outdated IT stereotype and embrace modern software development practices, offering open source solutions is an express lane to industry-standard practices.
 
 Even a casual observer of the industry can see the direction things are heading. Government contractors that have a history of participating in the open source community and who brag about their open source prowess in responding to government RFPs can gain a unique first-mover advantage and would be uniquely attractive to government agencies.
 
@@ -19,7 +19,7 @@ As we say in open source software, the easy problems have already been solved. H
 
 In the government space, the decision becomes even more clear. The types of challenges government agencies face are not unique to the particular agency. A press release is a press release. A FOIA request is a FOIA request. :quote[Unlike, say, Coke and Pepsi, where one's advantage hurts the other's bottom line, everyone wins when the Department of Commerce open sources a Drupal module.]{#everyone-wins-drupal-module} The Department of Energy benefits because it doesn't have to make the same upfront investment. Taxpayers benefit because their tax dollars go further. And the Department of Commerce will likely come out ahead over time, splitting future development costs as other agencies contribute improvements to the shared code.
 
-In an environment where agencies are receiving increasing pressure to do more with less, government contractors that embrace open source can deliver agencies the same solution, for a fraction of the cost they would otherwise, extracting larger profit margins, or passing the cost savings on to taxpayers.
+In an environment where agencies are receiving increasing pressure to stretch their budgets, government contractors that embrace open source can deliver agencies the same solution, for a fraction of the cost they would otherwise, extracting larger profit margins, or passing the cost savings on to taxpayers.
 
 ## 3. Free advertising
 
@@ -43,7 +43,7 @@ IT contracts fall into two big buckets: software development, and operations and
 
 With open source, there's always a built-in maintenance component. Once open sourced, agencies will require someone with the technical know-how to foster a community around the code, evaluate proposed changes, and answer questions in the support forums, rather than let the project dry up and die on the vine. Whereas an agency may choose not to develop new features, once in the hands of the community, there's a high probability it will be improved upon for a particular use case or that bugs will surface. Most agencies don't have that expertise in-house, and are increasingly turning to industry partners to maintain the day-to-day operations of the project.
 
-Rather than being a one-off engagement, open source lets government contractors establish long-term maintenance and engagement contracts and advise the agency on open source best practices throughout the lifecycle of the project.
+Rather than being a one-off engagement, open source lets government contractors establish long-term maintenance and engagement contracts and advise the agency on running open source well throughout the lifecycle of the project.
 
 ## 6. Day-to-day visibility
 

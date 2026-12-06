@@ -46,7 +46,7 @@ Even if the agency manages to open source the code, the open source community fo
 
 ### Transparency as a liability
 
-Open sourcing code exposes the agency to the potential for criticism from millions of highly technical, critical eyes, with little perceived upside from the agency's perspective. The non-technical agency team may not have the ability to evaluate the craftsmanship of the code internally, and it's often preferable to sweep things under the rug, rather than potentially air their dirty laundry to some of the internet's most skilled trolls. And the benefits advocates promise often don't materialize to counterbalance that risk. Code built so narrowly for government that nobody outside can use it attracts no outside contributors, and a poorly managed project scares them away.
+Open sourcing code exposes the agency to the potential for criticism from millions of highly technical, critical eyes, with little perceived upside from the agency's perspective. The non-technical agency team may not have the ability to evaluate the craftsmanship of the code internally, and it's often preferable to hide problems, rather than potentially air their dirty laundry to some of the internet's most skilled trolls. And the benefits advocates promise often don't materialize to counterbalance that risk. Code built so narrowly for government that nobody outside can use it attracts no outside contributors, and a poorly managed project scares them away.
 
 Meanwhile, unreleased source code poses absolutely zero liability in the current political climate. Which one would you choose?
 

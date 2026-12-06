@@ -1,7 +1,7 @@
 ---
 title: Open source is (not) insecure
 description: Open source software isn't inherently less secure than proprietary alternatives. That myth stems from fear, uncertainty, and doubt (FUD).
-tldr: "The idea that open source software is inherently less secure than its closed source or proprietary counterparts is untrue and stems from fear, uncertainty, and doubt (FUD). Decide whether to open source code based on industry best practices, not fear."
+tldr: "The idea that open source software is inherently less secure than its closed source or proprietary counterparts is untrue and stems from fear, uncertainty, and doubt (FUD). Decide whether to open source code based on industry standards, not fear."
 ---
 
 Spend any time in the enterprise IT world, and you'll quickly be led to believe that open source software is insecure, and only what you use when you can't afford "real" software. Both are false. This is a form of [FUD (fear, uncertainty, doubt)](https://en.wikipedia.org/wiki/Fear,_uncertainty_and_doubt), which has been historically encouraged [by those who sell open source's proprietary alternatives](https://en.wikipedia.org/wiki/Halloween_documents). When talking about the security of open source, there are two parallel conversations. Open source as a platform, and open source as a workflow.
@@ -42,8 +42,8 @@ This is predicated, almost exclusively on the [(disproven to death) strategy of 
 
 ### We (won't) reveal our secrets
 
-Open or closed, industry-standard best practices dictate you shouldn't have secrets in your code. Passwords, tokens, server names, anything remotely secret (heck, anything that changes between development, staging, and production) belongs in the database, an environment variable, or a VCS-ignored configuration file, not distributed with the software itself.
+Open or closed, industry standards dictate you shouldn't have secrets in your code. Passwords, tokens, server names, anything remotely secret (heck, anything that changes between development, staging, and production) belongs in the database, an environment variable, or a VCS-ignored configuration file, not distributed with the software itself.
 
-For one, you've potentially got outside contractors or others in your code, which shouldn't be an access control mechanism in itself. For another, best practices once again dictate that such configurations aren't shared between environments, and are rolled often, something much harder if it requires a code change and deploy. Open sourcing your code forces you to keep application logic and system-specific configuration, secret or otherwise, separate.
+For one, you've potentially got outside contractors or others in your code, which shouldn't be an access control mechanism in itself. For another, standard practice once again dictates that such configurations aren't shared between environments, and are rolled often, something much harder if it requires a code change and deploy. Open sourcing your code forces you to keep application logic and system-specific configuration, secret or otherwise, separate.
 
-Can open source be insecure? Sure. Is there insecure open source software? Sure again. But the idea that a language, platform, or workflow, based solely on its philosophy, is somehow inherently less secure is absurd. Done right, I'd argue open source is often more secure than closed source or proprietary alternatives. Either way, not all software must be closed source and the decision of whether a particular piece of software should be open or closed should be defined by industry-best practices, not by fear.
+Can open source be insecure? Sure. Is there insecure open source software? Sure again. But the idea that a language, platform, or workflow, based solely on its philosophy, is somehow inherently less secure is absurd. Done right, I'd argue open source is often more secure than closed source or proprietary alternatives. Either way, not all software must be closed source and the decision of whether a particular piece of software should be open or closed should be defined by industry standards, not by fear.

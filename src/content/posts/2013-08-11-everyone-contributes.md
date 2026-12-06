@@ -20,7 +20,7 @@ Each of these potential contributors has a unique set of needs, but more importa
 
 Think through their needs. A potential user, with a fresh set of eyes, is uniquely positioned to answer the question "does this thing do what it says it does?", while a regular core contributor may be well suited to recruit other, not-yet-engaged developers. The possibilities are both endless and unique to your project, but to name a few:
 
-- Kick the tires, *does it work?*
+- Try it out, *does it work?*
 - Answer the question: "what features would you *love* to see?"
 - Flesh out documentation, note where documentation is lacking
 - Community evangelism, speak, teach, and spread your love for the project

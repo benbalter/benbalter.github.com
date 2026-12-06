@@ -22,7 +22,7 @@ I gave a brief [lightning talk at April's WordPress DC Meetup](https://www.meetu
 
 - PHP – Wrapped with "`<?php`" and "`?>`"
 
-  - Variable - Text, a number, true/false, or a group of variable; identified by "`$`"
+  - Variable: Text, a number, true/false, or a group of variable; identified by "`$`"
   - `If` Statement – performs an action *if* a statement is true
   - `While` Loop – performs an action *while* a statement is true
   - `For` / `Foreach` – combines elements of `while` and `if`

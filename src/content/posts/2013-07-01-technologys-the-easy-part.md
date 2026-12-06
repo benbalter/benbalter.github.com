@@ -4,7 +4,7 @@ description: In government IT, technology is never the hard part. Culture is. St
 tldr: "In government IT, the technology is never the hard part. Culture is. We need to stop building new tools and start creating the ecosystem to sustain the ones we already have."
 ---
 
-After years of living at the bleeding edge of government IT, I haven't seen a single challenge that forces you to ask "is this even technologically possible?" Sure, maybe the code hasn't been written yet, but you know that once it is, it will ultimately do that thing you want it to do. The technology's the easy part.
+After years of working at the frontier of government IT, I haven't seen a single challenge that forces you to ask "is this even technologically possible?" Sure, maybe the code hasn't been written yet, but you know that once it is, it will ultimately do that thing you want it to do. The technology's the easy part.
 
 It's the culture that we've got to worry about. Will the solution be adopted by the agency? Will existing habits subvert the cool thing you just made? Will the dream live on once you're at your next gig? :quote[If you ignore culture, even the most elegant of technological solutions can be relegated to a dusty shelf as nothing more than the right solution to the wrong problem.]{#culture-dusty-shelf}
 
@@ -28,7 +28,7 @@ We should be co-opting proven tools already in the hands of public servants and 
 
 ## Baby steps
 
-Complex, bleeding edge tools aren't the solution to making government more open. Even our [flagship efforts](https://www.healthcare.gov) expose that well-established solutions are unfortunately light years ahead of the anachronism that is DC and just baffle those the government trusts to implement them.[^2] Instead, it's about baby steps. It's about starting with a small, real-world proof of concept at each agency (heck, maybe even each bureau). Then gradually show the people who may not realize it that they are, in fact, empowered to fundamentally reimagine the relationship between citizens and government.
+Complex, brand-new tools aren't the solution to making government more open. Even our [flagship efforts](https://www.healthcare.gov) expose that well-established solutions are unfortunately light years ahead of the anachronism that is DC and just baffle those the government trusts to implement them.[^2] Instead, it's about baby steps. It's about starting with a small, real-world proof of concept at each agency (heck, maybe even each bureau). Then gradually show the people who may not realize it that they are, in fact, empowered to fundamentally reimagine the relationship between citizens and government.
 
 <!--lint ignore retext-indefinite-article-->
 
