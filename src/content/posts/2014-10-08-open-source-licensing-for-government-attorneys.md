@@ -64,7 +64,7 @@ When faced with copyleft restrictions, an agency should release code under the l
 
 - The work of contributors does not trigger gift authority or Anti-Deficiency Act obligations, unless the work is performed specifically for the agency. Under a traditional open source workflow, project contributors publish their code publicly and license their work to the world. See accepting contributions from the public below.
 
-- The software must still go through the agency's traditional approval process, such as security or privacy reviews, just as the agency would do before operationalizing a piece of commercial software.
+- The software must still go through the agency's traditional approval process, such as security or privacy reviews, just as the agency would do before adopting a piece of commercial software.
 
 ## Publishing open source software
 

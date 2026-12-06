@@ -20,13 +20,13 @@ It's not malicious, but, given the demographics of government IT, new ideas like
 
 At each agency the most valuable tool against that FUD (fear, uncertainty, and doubt) is not to ask "may I?", but rather, to get directly to the ground truth of what exactly needs to be done to get relevant stakeholders to "yes" (and who exactly those stakeholders are). *Using X service is going to violate agency policy? Do you have a copy of that policy I can read? Can you give me a checklist of everything we need to do to be in compliance with that policy? When was it last updated? Who can we talk to about getting that policy changed?*
 
-## Incentivizing the risk-averse
+## Rewarding the risk-averse
 
 Government is often accused of harboring a CYA culture. Trying what's perceived as new and risky (whether it is or not) may get you in trouble, but absent the profit motive regularly found in the private sector, there's little incentive to offset that risk or do anything other than what's already been done. Put differently, a bureaucracy's primary goal is to ensure its own survival, and through that lens, individual changes are categorically perceived as a threat. As a result, you see two things:
 
 1. [Bureaucrats with the agency's immune system](/2014/03/21/want-to-innovate-in-government-focus-on-culture/#bureaucracy-is-an-organism) have an incentive to create additional hoops for your shiny new app to jump through. After all, there's no harm (we don't have a cost/benefit or return on investment analysis to rely on), and if that hoop isn't jumped through, it can come back to haunt me if things go south.
 
-2. There's a strong pack mentality. If you can point to someone else that's done it, someone you want to be like, that's often your best argument. The White House and CIA use X? I guess it's good enough for us then. High visibility, quick wins redefine what it means to be *status quo,* and by definition, what it means to be risk-averse.
+2. There's a strong pack mentality. If you can point to someone else that's done it, someone you want to be like, that's often your best argument. The White House and CIA use X? I guess it's good enough for us then. Small, highly visible successes redefine what it means to be *status quo,* and by definition, what it means to be risk-averse.
 
 The next time you advocate for change within government, remember that approval isn't about sacrificing enough paperwork to the bureaucratic powers that be (it will never be enough). It's about showing the agency's gatekeepers the value of the new, especially for their own role within the organization, and the risk of the old, especially if what they see as new isn't really all that new.
 

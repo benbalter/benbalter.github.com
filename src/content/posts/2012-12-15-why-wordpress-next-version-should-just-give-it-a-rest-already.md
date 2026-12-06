@@ -35,7 +35,7 @@ Access to content is half the equation. Allow programmatic management of WordPre
 
 1. Use the existing `admin-ajax` infrastructure to consistently expose administrative functions in a programmatic way. For example, POSTing to `admin-ajax.php?action=create` should allow me to create a new post, just as `admin-ajax.php?action=update&p=123` or `?action=delete&p=1234` should do the same. Again, the basic plumbing's already there, it's just a matter of abstracting it out and aligning with modern conventions.
 
-2. Pick a few high-priority pieces of backend functionality to prototype, such as listing posts or editing an existing post, and rather than reloading the entire administrative interface every time I click something, dogfood the services exposed in #1 to update the content dynamically. Put another way, turn the WordPress backend into a full-fledged client-side content administration application, rather than merely part of a blog. Again, nothing radical here. Gmail does this with mail, Twitter does this with Tweets. It's time for WordPress to start doing this with posts.
+2. Pick a few high-priority pieces of backend functionality to prototype, such as listing posts or editing an existing post, and rather than reloading the entire administrative interface every time I click something, use the services exposed in #1 to update the content dynamically. Put another way, turn the WordPress backend into a full-fledged client-side content administration application, rather than merely part of a blog. Again, nothing radical here. Gmail does this with mail, Twitter does this with Tweets. It's time for WordPress to start doing this with posts.
 
 ## Run
 
@@ -43,7 +43,7 @@ We may not get there tomorrow, but I know that with a bit of nuance, WordPress c
 
 1. Transparently map the already-exposed permalink endpoints (for example, `2012/12/15/post.json`) to their backend counterparts. This may require a bit of rewriting of the WordPress routing system (to understand [HTTP verbs](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) other than GET). At this point, WordPress would expose a fully RESTful API for any content it knows about, but could do so with the traditional WordPress finesse.
 
-2. Add [Backbone](http://backbonejs.org/) to the default theme (it's already used on the backend), and begin to dogfood content on the frontend as well as the backend so that clicking a post or page retrieves the content, rather than reloading the entire site. There's an opportunity to really rethink templating here. Perhaps `wp_get_ajax_template` or something converts a WordPress template to an underscore template. Perhaps WordPress compiles everything into JST for me.
+2. Add [Backbone](http://backbonejs.org/) to the default theme (it's already used on the backend), and begin to use those services for content on the frontend as well as the backend so that clicking a post or page retrieves the content, rather than reloading the entire site. There's an opportunity to really rethink templating here. Perhaps `wp_get_ajax_template` or something converts a WordPress template to an underscore template. Perhaps WordPress compiles everything into JST for me.
 
 As community members sit down to sketch out what the next version of WordPress looks like, I sincerely hope they can at least think about implementing some of the frontend functionality early on, and maybe even make a prototypical wp-admin 2.0 something of a priority.
 

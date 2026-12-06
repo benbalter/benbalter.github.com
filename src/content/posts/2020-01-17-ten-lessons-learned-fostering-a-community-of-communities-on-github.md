@@ -7,7 +7,7 @@ writtenAtGitHub: true
 
 In 2016, twelve GitHubbers met in a small conference room in Toronto. GitHub's Community and Safety team had just been formed a few months prior, and Hubbers from across the company (engineering, product, legal, support, and social impact) huddled together over poutine to discuss how we could ensure our platform could avoid the toxic fate that was beginning to befall other social networks at the time.
 
-[Extreme Post It Notes](https://www.amazon.com/Post-Extreme-Resistant-Engineered-Conditions/dp/B0797HV8JW?tag=benbalter07-20) in hand, we developed a framework for empowering open source maintainers to grow strong, semi-independent communities around shared problems, and laid out an ambitious three-year product roadmap to get there. Looking back at the experience, I wanted to share some of the lessons learned implementing that roadmap these past three years, in case they are helpful for others who are just starting to establish or want to level up the trust and safety efforts of their own platform:
+[Extreme Post It Notes](https://www.amazon.com/Post-Extreme-Resistant-Engineered-Conditions/dp/B0797HV8JW?tag=benbalter07-20) in hand, we developed a framework for empowering open source maintainers to grow strong, semi-independent communities around shared problems, and laid out an ambitious three-year product roadmap to get there. Looking back at the experience, I wanted to share some of the lessons learned implementing that roadmap these past three years, in case they are helpful for others who are just starting to establish or want to grow the trust and safety efforts of their own platform:
 
 ## 1. Online communities are offline communities, just online
 

@@ -31,18 +31,18 @@ Terms of service agreements are often called clickwrap or browserwrap agreements
 1. A staffer decides a service will further the agency's mission
 2. The staffer checks [GSA's list of pre-negotiated TOS amendments](https://web.archive.org/web/20150109132845/https://www.digitalgov.gov/resources/negotiated-terms-of-service-agreements/)
 3. If the service has pre-negotiated a TOS amendment, the staffer submits the document to their agency's general counsel for review
-4. If the service has not yet negotiated an agreement with the government, they reach out to the service directly to negotiate a custom amendment
+4. If the service has not yet negotiated an agreement with the government, they contact the service directly to negotiate a custom amendment
 5. If all goes well, the agency can use the service (and can create as many accounts as they'd like)
 
 ## A (slightly) smarter approach
 
-If an agency reaches out to your service, chances are, you'll be asked to negotiate a one-off amendment that only governs the relationship between you and that particular agency, not the government as a whole. As a result, each time a new agency wants to use your service (there are thousands of them), you'll have to negotiate, print, sign, fax (yes fax), and countersign an amendment, a process that can take weeks to months each time.
+If an agency contacts your service, chances are, you'll be asked to negotiate a one-off amendment that only governs the relationship between you and that particular agency, not the government as a whole. As a result, each time a new agency wants to use your service (there are thousands of them), you'll have to negotiate, print, sign, fax (yes fax), and countersign an amendment, a process that can take weeks to months each time.
 
 Instead, there are two things you can do to streamline the process:
 
 1. Start the discussion by using [GSA Standard TOS Amendment Template](https://s3.amazonaws.com/digitalgov/_legacy-img/2014/01/model-amendment-to-tos-for-g.doc). This boilerplate amendment brings many common TOS clauses to a place where the government can agree to them, and will provide a common framework between agencies, facilitating reuse.
 
-2. Once an amendment is negotiated with a single agency, [reach out to GSA](https://web.archive.org/web/20150118022301/https://www.digitalgov.gov/resources/federal-compatible-terms-of-service-agreements/) to get the signed amendment added to their list of social media providers. Beyond the practicalities of a standard starting point to each negotiation, being listed will provide you with greater visibility among government staffers.
+2. Once an amendment is negotiated with a single agency, [contact GSA](https://web.archive.org/web/20150118022301/https://www.digitalgov.gov/resources/federal-compatible-terms-of-service-agreements/) to get the signed amendment added to their list of social media providers. Beyond the practicalities of a standard starting point to each negotiation, being listed will provide you with greater visibility among government staffers.
 
 ## An even smarter approach
 

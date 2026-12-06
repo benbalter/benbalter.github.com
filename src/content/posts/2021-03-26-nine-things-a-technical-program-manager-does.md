@@ -21,7 +21,7 @@ The role overlaps with Product Management, but where cross-functional and cross-
 
 ## 2. Capture and track the work that needs to be done
 
-Planning and tracking are a core competency of program (and project) management. What's the universe of work that needs to get done for the program to be successful? When do we need to do the work by? In what order should we do it? Who's responsible for each deliverable? Are there any external dependencies? Do we have everything we need? Once you have that work captured, it's the responsibility of the TPM to track each work stream's progress, to ensure the real-world work accurately reflects what's planned and vice versa, and to track and communicate each deliverable's status.
+Planning and tracking are a core skill of program (and project) management. What's the universe of work that needs to get done for the program to be successful? When do we need to do the work by? In what order should we do it? Who's responsible for each deliverable? Are there any external dependencies? Do we have everything we need? Once you have that work captured, it's the responsibility of the TPM to track each work stream's progress, to ensure the real-world work accurately reflects what's planned and vice versa, and to track and communicate each deliverable's status.
 
 ## 3. Identify, analyze, and mitigate program risk
 
@@ -33,7 +33,7 @@ A program manager is responsible for the program's successful execution. That me
 
 **If a TPM has one direct deliverable, it's to [ensure that there are no surprises](/2026/10/29/the-rule-of-no-surprises/).** That means providing day-to-day and week-to-week, both passive and active situational awareness to leadership and to those directly and indirectly responsible for program deliverables. :quote[TPMs should make program execution seem boring, or at the very least predictable.]{#make-execution-boring}
 
-One unique aspect about being a TPM is that you're directly responsible for program execution, not outcome. That means that you're uniquely incentivized to report the no-BS truth on the ground, regardless of how good or bad it might be. Functional leads may shy away from bringing light to a problem area or unmitigated risk for fear of appearances of disappointment, but increasing visibility regardless of status is one of the easiest ways TPMs can bring value to a program.
+One unique aspect about being a TPM is that you're directly responsible for program execution, not outcome. That means that you're uniquely free to report the no-BS truth on the ground, regardless of how good or bad it might be. Functional leads may shy away from bringing light to a problem area or unmitigated risk for fear of appearances of disappointment, but increasing visibility regardless of status is one of the easiest ways TPMs can bring value to a program.
 
 ## 5. Relationship management
 

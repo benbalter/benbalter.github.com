@@ -10,7 +10,7 @@ Despite increasing public support (as well as a number of executive mandates), p
 
 Good, clean data can be surprisingly hard to come by, especially when working with government systems that have been coupled together over decades. Data standards and conventions change, mechanisms of data collection evolve, and the data itself may be interpreted differently as new policies are introduced. As a result consistent practices, like naming conventions or data formats, often go overlooked. Where practical, take steps to normalize the data prior to release, rather than pushing the responsibility off to be inefficiently repeated by each application individually.
 
-## 2. Eat your own dog food
+## 2. Use your own data
 
 When organizations consume the products they create, they empirically deliver better, more reliable, and more innovative products. You'd never seek to buy a car from a dealer that's never driven one, yet we often expect the public to build applications based on APIs (Application Programming Interfaces, how computers talk to one another) published by organizations that have never had to consume their own data. Rather than solving the same problem twice, start by exposing all relevant data through public APIs and then work backward to build internal applications that rely on those externally facing data feeds.
 
@@ -38,9 +38,9 @@ Often, the most overlooked aspect of exposing data is documentation. Describe th
 
 Although APIs may just be beginning to take hold in government, a set of conventions has quietly evolved in the private sector over the past several years. What may seem like small technicalities, such as a truly RESTful API or using proper HTTP methods like GET, POST, PUT, and DELETE, for example, can mean the difference between useful and useless.
 
-## 9. Bake in analytics
+## 9. Build in analytics
 
-:quote[To garner support for future efforts, nothing beats raw numbers.]{#nothing-beats-raw-numbers} From day one, bake in analytics on both the application level (what applications are querying the API?), and across APIs on the dataset levels (what APIs are being used?). This will help establish data-driven priorities, such as what type of data may be a good candidate for future APIs.
+:quote[To garner support for future efforts, nothing beats raw numbers.]{#nothing-beats-raw-numbers} From day one, build in analytics on both the application level (what applications are querying the API?), and across APIs on the dataset levels (what APIs are being used?). This will help establish data-driven priorities, such as what type of data may be a good candidate for future APIs.
 
 ## 10. Location, location, location
 

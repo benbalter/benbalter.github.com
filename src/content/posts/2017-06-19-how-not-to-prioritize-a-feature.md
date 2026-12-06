@@ -10,7 +10,7 @@ Sometimes, great ideas, customer needs, product priorities, and engineering reso
 
 In less formal organizations (open source projects included), the most significant barrier to entry is finding someone with the skills necessary to solve an identified problem. Open source issue trackers are replete with "this is a great idea if anyone is willing to submit a pull request"-type issues. The same applies to non-developer stakeholders and closed-source projects, with lawyers, support reps, and marketers shopping around ideas internally to find someone willing to implement them.
 
-Maybe the idea comes from a developer who's experienced the problem themselves. Perhaps the external issue or internal ask makes its way in front of a sympathetic engineer willing to dedicate a few cycles. Granted, there will always be obvious, quick wins, but in most cases, "someone is willing to do this" should not necessarily translate to "we should do this."
+Maybe the idea comes from a developer who's experienced the problem themselves. Perhaps the external issue or internal ask makes its way in front of a sympathetic engineer willing to dedicate a few cycles. Granted, there will always be obvious, easy fixes, but in most cases, "someone is willing to do this" should not necessarily translate to "we should do this."
 
 ## Sales says a big customer is asking for it
 
@@ -26,7 +26,7 @@ Unless you're building a product for developers, it's unlikely that your friends
 
 ## It's easy to do it
 
-There will always be a certain number of trivial, obvious, quick wins to implement and serve as "quality of life" improvements for users. When you're looking at adding a toggle to turn off a feature or supporting a one-off workflow, it can be tempting to click merge, especially when the depth of discussion becomes disproportionate to the technical lift.
+There will always be a certain number of trivial, obvious, easy fixes to implement and serve as "quality of life" improvements for users. When you're looking at adding a toggle to turn off a feature or supporting a one-off workflow, it can be tempting to click merge, especially when the depth of discussion becomes disproportionate to the technical lift.
 
 Just because something's easy to implement doesn't mean that you necessarily should. For one, every feature you add creates an implicit and perpetual contract with your users, a contract that obligates you to maintain, support, and build around that feature in every subsequent release. For another, [a well-curated project is a feature in itself](/2016/07/21/removing-a-feature-is-a-feature/). Sometimes, taking the time to implement the technically more complex solution will ultimately be better for users and maintainers.
 

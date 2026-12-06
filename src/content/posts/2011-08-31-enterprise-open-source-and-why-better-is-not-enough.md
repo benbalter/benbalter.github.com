@@ -8,7 +8,7 @@ tldr: "Open source won't win the enterprise by being better alone. The community
 
 I've never heard any individual, upon being asked what they thought of a recent automobile purchase respond, "well, it's got this weird 'new car' smell, so it's going to take some getting used to." [^2] Yet for many, such is the typical reaction to experiencing a new technology. [^3]
 
-What is it about technological progress that sends many running for their digital security blankets? [^4] For some reason, much of the resistance appears to be [uninformed doubt](https://web.archive.org/web/20110802165509/http://opensource.sys-con.com/node/692407) (*For example*, "It's different"), rather than calculated avoidance (*For example*, "It's less secure because you can't prevent X"). To be fair, the business world, and even more so CIOs, see avoiding uncertainty and minimizing risk as a core competency, but I don't think that's the whole story.
+What is it about technological progress that sends many running for their digital security blankets? [^4] For some reason, much of the resistance appears to be [uninformed doubt](https://web.archive.org/web/20110802165509/http://opensource.sys-con.com/node/692407) (*For example*, "It's different"), rather than calculated avoidance (*For example*, "It's less secure because you can't prevent X"). To be fair, the business world, and even more so CIOs, see avoiding uncertainty and minimizing risk as their main job, but I don't think that's the whole story.
 
 ## New technology is a personal risk
 
@@ -35,7 +35,7 @@ So what's the answer? How can open source fanatics and other early adopters resc
 The future's coming. That's for sure. Change is inevitable. Firms looking for a competitive advantage will look past "it has to be expensive and complicated" and start treating open source software as a viable player in the software space, not a misfit alternative. Before that can happen, the open source community must step it up and become the serious competitor it wants to be treated as.
 
 :::note[Update, September 1]
-It's no "focus-group tested ammunition," but in a sort of meta-dogfooding, I took a stab at articulating "[Why WordPress](/2011/09/01/why-wordpress/)." Edits welcome.
+It's no "focus-group tested ammunition," but practicing what I preach, I took a stab at articulating "[Why WordPress](/2011/09/01/why-wordpress/)." Edits welcome.
 :::
 
 [^1]: Penenberg, Adam L. (2009–09–25). [ViralLoop: From Facebook to Twitter](https://www.amazon.com/Viral-Loop-Facebook-Businesses-Themselves/dp/1401323499?tag=benbalter07-20), How Today (p. 220). Hyperion. Kindle Edition.
