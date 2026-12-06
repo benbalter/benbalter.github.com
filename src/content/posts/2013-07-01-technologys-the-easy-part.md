@@ -14,7 +14,7 @@ Great technologies already exist. Lots of them in fact. Yet public servants stil
 
 We're geeks. We're good at building things. Heck, it's fun, and it's what we do best. But it's time to realize that :quote[we're merely playing whack-a-mole with a system that doesn't want our help.]{#whack-a-mole-system} We keep building increasingly larger mallets thinking that if it were just *that much easier* to knock the mole back down, maybe we'll hit that tipping point and it'll finally stay there. Spoiler alert: it never will.
 
-## Dat Elegant solution
+## Dat elegant solution {#dat-elegant-solution}
 
 There was a [recent exchange on the Twitters](https://twitter.com/dan_munz/status/351065902642503681) with some members of the open government community whom I respect greatly about [a recent proposal](https://github.com/dat-ecosystem/dat/blob/master/README.md) that I'm afraid is a bit ahead of its time. The need for a distributed version control system to handle real time and large-scale government data would be a great problem to have. It'd be great because it'd mean that the supply side was already there and demanding it. Unfortunately, it's not, at least not yet, and no amount of [OT](https://en.wikipedia.org/wiki/Operational_transformation) can overcome the challenges we currently face.
 

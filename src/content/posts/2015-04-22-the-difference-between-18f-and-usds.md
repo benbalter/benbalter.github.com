@@ -14,7 +14,7 @@ The story of 18F and USDS (and their divergence) begins about three years ago wi
 
 The PIF program was a success, and soon after a group called **[18F](https://web.archive.org/web/20150414021855/https://18f.gsa.gov/)** was created within the General Services Administration (GSA) not only to house the PIFs, both physically and bureaucratically,[^2] but also to continue and augment their efforts. The goal was to centralize forward-thinking technologists in government under one administrative umbrella, and to provide a vehicle for change that wasn't tied so closely to the administration and the highly political world in which it operates every day.[^3] In practice, 18F attracts the same type of outside-the-Beltway talent that the PIF program was designed to attract, and embodies a similar open source–first mentality. But unlike the PIF program where many fellows took sabbaticals from their private-sector jobs, members of 18F traditionally jump ship and are in federal government for the long-haul, signing up for longer terms than PIFs do.[^4]
 
-## 18F: Here's the best way to build software (and you can too!)
+## 18F: here's the best way to build software (and you can too!) {#18f-heres-the-best-way-to-build-software-and-you-can-too}
 
 18F is an odd duck, at least when compared to how bureaucratic entities normally interact with one another. There's a bit of nuance in how 18F maintains engagements with "partner" agencies (just as a private sector firm might have "clients"),[^5] rather than embedding technologists in the agency itself (like the PIF program did), but the play's essentially the same.
 

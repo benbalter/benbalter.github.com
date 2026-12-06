@@ -16,7 +16,7 @@ As a product manager, even when customers come to you with desired solutions (or
 
 Worse yet, you may be implementing an intellectually engaging solution in search of a problem. If you're building a product for your users, everything you do should stem from a user need.
 
-## Why over What
+## Why over what {#why-over-what}
 
 Another way to put problems before solutions: spend more time talking about the "why" than the "what," or at least translate between the two.
 

@@ -19,33 +19,33 @@ Compounding the problem, end users fail entirely to use nearly forty-five percen
 
 To better embrace innovation and respond to changing organizational needs, the Government must embrace a two-pronged approach involving both regulatory reform and top-down support for best-practices education to empower IT-procuring agencies to pursue more agile software development methods. By requiring that detailed specifications be outlined at the onset of the process, government procurement regulations encourage the less flexible, waterfall development techniques, rather than the more modern, agile development approaches used by the private sector today.[^16] While most prior attempts to reform federal IT procurement focused solely on statutory changes, [^17] this Note proposes more modern project management practices and argues for top-down reform on both a regulatory and a human level.
 
-## I. Background — Waterfall v. Agile
+## I. Background — Waterfall v. agile {#i-backgroundwaterfall-v-agile}
 
 Two primary schools of thought exist regarding software development practices: waterfall and agile software development. While today's contracting regulations may propel agencies to use waterfall development, changes in industry practice for large IT projects demands a government push toward more agile methodologies.
 
-### A. Waterfall Software Development Sees Modern Software Development as an Extension of its Traditional Engineering Roots
+### A. Waterfall software development sees modern software development as an extension of its traditional engineering roots {#a-waterfall-software-development-sees-modern-software-development-as-an-extension-of-its-traditional-engineering-roots}
 
 The traditional approach, "waterfall" software development, [^18] seeks all requirements and specifications up front, distinguishing design and analysis from construction and development.[^19] Waterfall development techniques trace their roots to long-standing engineering fields such as architecture and electrical engineering.[^20] In such fields, late changes are costly and rigid requirements are a practical necessity.[^21] With the rise of software development in the latter half of the twentieth century, engineers applied the same methodology to developing computer software.
 
 Despite their similar roots, traditional engineering is not a perfect metaphor for software development.[^22] First, unlike traditional engineering fields, software development benefits from nearly negligible switching costs.[^23] Second, the bulk of most software development projects is design and system architecture, a process requiring creative and analytical, rather than technical talent.[^24] In a world of widely adopted industry conventions, the creative necessities of a large-scale procurement project's information architecture often overshadow technical necessities.[^25] Third, because software development regularly prioritizes designing ideal workflows and simplifying human interactions rather than embracing a formulaic science, such creative processes cannot easily be planned or predicted.[^26] Given these industry trends, modern software development has recently embraced a more integrated practice known as agile software development.[^27]
 
-### B. Agile Software Development Mitigates the Risk Inherent in Uncertainty by Approaching a Project as Multiple Independent Tasks
+### B. Agile software development mitigates the risk inherent in uncertainty by approaching a project as multiple independent tasks {#b-agile-software-development-mitigates-the-risk-inherent-in-uncertainty-by-approaching-a-project-as-multiple-independent-tasks}
 
 Agile development adopts an incremental approach to software development, but it does not seek to build software systems in a sequential, step-wise manner. Instead it recognizes the reality that a future system owner may be unable to gather all requirements up front.[^28] Even if this were possible, those requirements likely would change over time to reflect shifting technological and organizational priorities.[^29] Thus the project is broken down into several smaller components.[^30] Plans are continuously inspected and adapted to the empirical reality of the project through rapid prototyping.[^31] As a practice widely used in the private sector, empirically agile development delivers better performing projects on time and under budget.[^32]
 
-### C. Modern Trends in Both Governance and Technology Push Federal Procurement Towards Agility
+### C. Modern trends in both governance and technology push federal procurement towards agility {#c-modern-trends-in-both-governance-and-technology-push-federal-procurement-towards-agility}
 
 Today's government IT landscape reflects a purposeful march toward privatization.[^33] Growing budget deficits in recent decades have rendered the Government anxious to deliver smarter, more cost-effective services to its citizens.[^34] In addition to advances in hardware and technology, the Government's approach to building complex, national systems has also evolved from the stand-alone computer systems of the 1960s, to the networked stovepipes of the 1970s and 1980s, to the glued-together middleware systems of the 1990s, and finally to the present day disaggregated, service-oriented architecture model.[^35] In a setting like today's, essential applications are distributed across multiple, loosely-coupled systems that communicate freely with one another, [^36] allowing for rapid development and repurposing of investments.[^37] Despite advancing industry approaches to large IT projects, by forcing all requirements to be outlined upfront, federal procurement regulations continue to lock agencies into large, single-pass procurements.[^38]
 
-## II. Despite its Advantages and Long-Standing History, the Rigidity of Traditional Software Development Bears Risks Disproportionate to its Returns
+## II. Despite its advantages and long-standing history, the rigidity of traditional software development bears risks disproportionate to its returns {#ii-despite-its-advantages-and-long-standing-history-the-rigidity-of-traditional-software-development-bears-risks-disproportionate-to-its-returns}
 
 Traditional software development methodologies, commonly known as waterfall software development, are defined primarily by a sequential process [^39] consisting primarily of two distinct stages: analysis and coding.[^40] The analysis stage, which in some situations can span months or even years, [^41] asks prospective system owners to outline all conceivable requirements in a rigidly structured process before formally giving the requirements documentation to a software development team.[^42] The development team then completes a prolonged development cycle, fulfilling the specifications the customer described in the requirements documentation.[^43] Following this cycle, stakeholders and developers come together (for the first time) to verify that the software meets all initial specifications.[^44] These five steps are traditionally understood as the typical waterfall framework completed over the course of the procurement system.[^45] While waterfall development provides many advantages in the federal contracting environment, it also introduces many shortcomings both conceptually and practically.
 
-### A. The Rigidity of the Waterfall Process Brings Several Advantages to Federal IT Procurement
+### A. The rigidity of the waterfall process brings several advantages to federal IT procurement {#a-the-rigidity-of-the-waterfall-process-brings-several-advantages-to-federal-it-procurement}
 
 In both form and function, waterfall development mirrors current procurement models. The first step requires that future system owners document their needs extensively, and such requirements are easily incorporated into a solicitation. This up-front documentation allows agencies to safely budget funds and allows contracting officers (COs) to marry funds to specific, predefined contractual events. "Phase gates" within the contract provide agencies objective standards to evaluate a project's propensity for success and allow agencies to abandon projects in some instances when the prospect of successful delivery appears grim. Within an agency, waterfall development requires COs to justify projects to stakeholders early in the development cycle, and this overall process has gained agencies' tacit endorsement over the years.[^46] By nature of its formal requirements, waterfall software development leaves behind it a wake of documentation, the lifeblood of bureaucracy.
 
-### B. Waterfall Software Development Fails to Adequately Respond to the Ever-Changing Conditions that Make Up a Project's Problem Space
+### B. Waterfall software development fails to adequately respond to the ever-changing conditions that make up a project's problem space {#b-waterfall-software-development-fails-to-adequately-respond-to-the-ever-changing-conditions-that-make-up-a-projects-problem-space}
 
 Despite its long-standing history, waterfall software development comes with shortcomings. The outdated methodology assumes requirements can be predicted upfront. As a result it fails to adequately respond to changing conditions and forces agencies to incur costs disproportionate to project returns.
 
@@ -67,11 +67,11 @@ If partway through the procurement process a superior new technology emerges or 
 
 The documentation requirements of waterfall impose an unnecessary burden on agencies. Agencies often spend as much as two years making project assumptions, [^65] defining requirements, and developing cost-and-time estimates.[^66] Today, detailed requirement-gathering has become a discipline in and of itself, which is wholly separate from system-development [^67] and is often contracted out by the Government.[^68] Traditional software development requires a one-direction, time-delayed information flow [^69] that is inherently inefficient.[^70] This waterfall software development inefficiency requires contracting agencies to invest significant amounts in outlining specifications, often forcing those agencies to hire more contracting specialists, technical experts, consultants, and managers than actual software developers.[^71]
 
-## III. Given its More Effective Response to Change, Agile Software Development Can Deliver Better Performing Projects More Quickly and Cheaply than Waterfall
+## III. Given its more effective response to change, agile software development can deliver better performing projects more quickly and cheaply than waterfall {#iii-given-its-more-effective-response-to-change-agile-software-development-can-deliver-better-performing-projects-more-quickly-and-cheaply-than-waterfall}
 
 Agile development mitigates many of the risks imposed on agencies by waterfall development. Agile represents an iterative approach to software development that prioritizes communication over documentation and that adapts to change rather than futilely attempting to predict it. As a result, agile projects tend to be more efficient, less costly, and more predictable than their waterfall counterparts.
 
-### A. The Ability to Rapidly Respond to Change is the Shibboleth of an Agile Project
+### A. The ability to rapidly respond to change is the shibboleth of an agile project {#a-the-ability-to-rapidly-respond-to-change-is-the-shibboleth-of-an-agile-project}
 
 At its most fundamental level, agility is the ability to quickly and effectively respond to change.[^72] Agile software development came about in the mid-1990s as an alternative to heavyweight approaches' tendency for budget overruns.[^73] Whereas waterfall requires an "over the fence" approach, by delaying decision making, agile software development embraces an "I'll know it when I see it" mentality.[^74] As a result, agile software development presents agencies with three key advantages over the traditional waterfall approach to IT procurement, in that agile software development prefers: (i) many short development cycles over a single pass; (ii) person-to-person communications over up-front documentation; and (iii) adapting to changing needs.
 
@@ -93,7 +93,7 @@ In practical terms, agile values individuals and interactions over processes and
 
 Traditional engineering methodologies emphasize rigid planning and forecasting.[^86] By contrast, agile embraces the philosophy that requirements are discovered through use and refinement.[^87] As requirements emerge organically during the software development process, [^88] they evolve as stakeholders gain a deeper understanding of the project and their needs.[^89] Put differently, by delaying decisions to the last possible moment, the agile model allows agencies to make decisions "based on facts rather than forecasts." [^90] This provides several distinct advantages over traditional waterfall methodologies.
 
-### B. By More Effectively Responding to Change, Agile Methodologies Can Offer Agencies Greater Predictability and More Timely and Less Costly Project-Delivery
+### B. By more effectively responding to change, agile methodologies can offer agencies greater predictability and more timely and less costly project-delivery {#b-by-more-effectively-responding-to-change-agile-methodologies-can-offer-agencies-greater-predictability-and-more-timely-and-less-costly-project-delivery}
 
 Agile projects more readily adapt to change and are delivered on time and for less cost, ensuring a high degree of predictability.
 
@@ -113,7 +113,7 @@ Agile projects tend to be less costly overall for three primary reasons. First, 
 
 While at first glance agile may seem less predictable, decreasing the amount of speculation involved in decision making inherently increases the predictability of the outcome.[^106] Unlike waterfall's hands-off approach, small increments of constant feedback provide a safety net of predictability upon which the contracting agency can base its decisions.[^107]
 
-### C. Despite its Advantages, Agile Methodologies Present Contracting Officers With Several Key Challenges
+### C. Despite its advantages, agile methodologies present contracting officers with several key challenges {#c-despite-its-advantages-agile-methodologies-present-contracting-officers-with-several-key-challenges}
 
 Agile's define-as-you-go approach does not often lend itself to satisfying government documentation requirements. Its lack of pre-award specificity makes costs difficult to estimate, and, when compared to waterfall, agile exposes the contracting agency to greater risk.[^108]
 
@@ -131,19 +131,19 @@ However, while it may allow for less specificity pre-award, agile constantly ada
 
 As a risk-avoidance measure, government contracting requires extensive reporting and detailed paper trails to accompany each step of the procurement process.[^114] By integrating the contractor and contracting agency, agile development forces both to share the burden of risk.[^115] Yet, while agile offers less risk avoidance up front, by integrating both the contractor and the contracting agency early on, it reduces the overall level of risk.[^116]
 
-## IV. Current Regulations and Agency Practices Restrict Adoption of More Efficient Agile Methods
+## IV. Current regulations and agency practices restrict adoption of more efficient agile methods {#iv-current-regulations-and-agency-practices-restrict-adoption-of-more-efficient-agile-methods}
 
 Current procurement practices restrict the Government's ability to adopt the agile model. The structure of the contracting process often conflicts with agile's central tenets, and even if this basic incongruence is overcome, government contracting embodies a culture averse to agile.
 
-### A. The Structure of Traditional Government Contracting is Not Amenable to Agile Development Methods
+### A. The structure of traditional government contracting is not amenable to agile development methods {#a-the-structure-of-traditional-government-contracting-is-not-amenable-to-agile-development-methods}
 
 For three reasons, government contracts are not written for agile.[^117] First, as a matter of public policy, government contracting typically requires agencies to prefer competition at the cost of project deliverables.[^118] Second, government programs generally involve significant lead times – forcing funding to be mapped out well in advance – rendering a "develop as you go" method counterintuitive.[^119] Finally, most contract vehicles call for stable requirements, a method inherently incompatible with an adaptive model.[^120]
 
-### B. Government Procurement Embodies a Culture Averse to Agile Methodologies
+### B. Government procurement embodies a culture averse to agile methodologies {#b-government-procurement-embodies-a-culture-averse-to-agile-methodologies}
 
 Government procurement embraces an entrenched culture of rigid parameters, documentation, and meticulously defined processes.[^121] This manifests itself in several forms. For one, government budgeting focuses on projects that fall within a single budget year, are controlled by a single budget program, and promise an easily predicted, low-risk return.[^122] Additionally, at the most basic level, it is not agencies who procure IT but rather individuals on behalf of those agencies. As in any sector, these individuals' incentives may not align with their employer's goals. A CO who chooses an innovative but ultimately flawed contracting vehicle may face termination or reprimand, and without specific financial incentives, may gain nothing if the innovation proves beneficial.[^123] Thus even if federal acquisition regulations on paper allow for agile development, in practice, COs have an incentive to avoid the near-term risk presented by innovation.[^124] Third, new ideas must compete against proven ones and "urgent needs […] take precedence over [future] possibilities." [^125] High-value but high-risk ideas like agile require support from upper management to take hold, and this support by-and-large does not exist.[^126] Finally, across the board both COs and in-house IT departments are either unfamiliar with or unaccustomed to agile methods.[^127] Before agile's adoption, significant cultural reform and education must take place on both an organizational and an individual level.
 
-### C. Current IT Procurement Methods are Not Amenable to Agile Development
+### C. Current IT procurement methods are not amenable to agile development {#c-current-it-procurement-methods-are-not-amenable-to-agile-development}
 
 Many IT contracting vehicles may exist in the context of any given project. While price-directed bids, competitive negotiations, conceptual negotiated sourcing, engineering selection, and modular contracting may provide some promise, no existing contracting vehicle is fully compatible with agile methodologies.
 
@@ -155,25 +155,25 @@ Where bids are solicited and chosen solely based on cost, traditional acquisitio
 
 A negotiated procurement model allows contracting agencies to solicit proposals, similar to the price-directed model.[^131] Unlike the price-directed model, however, bids are not sealed and agencies are permitted to discuss deficiencies with firms, which may then resubmit their bids.[^132] Nevertheless, the negotiated procurement model still requires the agency to outline technical specifications up front, making it incompatible with agile methods.
 
-#### iii. Technology/Conceptual Negotiated Sourcing
+#### iii. Technology/conceptual negotiated sourcing {#iii-technologyconceptual-negotiated-sourcing}
 
 Technology or conceptual negotiated sourcing is a two-phase model. First the contracting agency awards the initial phase of design and conception to multiple competing bidders through multiple small-dollar, short-term contracts.[^133] The agency then selects its preferred plan from among the submissions and continues with the procurement as if it were a sealed bid.[^134] This approach is not ideal from an agile perspective, as it lengthens the time for which major resources are committed and delays prototyping until multiple firms can submit project plans.[^135] This approach is also less efficient, as it forces the Government to fund parallel development and planning efforts.[^136] For the federal IT procurement to better embrace innovation, change is needed.
 
-#### iv. Engineering Selection under the Brooks Act
+#### iv. Engineering selection under the Brooks Act {#iv-engineering-selection-under-the-brooks-act}
 
 Under the Brooks Act, [^137] initially intended for traditional engineering fields, agencies may use a two-phase negotiated procurement model to procure systems that may justifiably be performed by engineers.[^138] In the first phase, following a solicitation, competing firms submit proposals outlining methodology and techniques.[^139] Purchasers evaluate and rank proposals based not on price but rather on each firm's unique qualifications, performance history, and likelihood of delivering a final product that meets agency needs.[^140] From these rankings, the purchasing agency generates a "short list" and requests more detailed proposals from the top-ranked firms before making a final selection.[^141] Despite the engineering provision's compatibility with agile, however, contracting agencies are statutorily prohibited from using the seemingly ideal contracting vehicle when procuring software.[^142]
 
-#### v. Modular Contracting
+#### v. Modular contracting {#v-modular-contracting}
 
 Section 5202 of the Information Technology Management Reform Act of 1996 (ITMRA) [^143] encourages agency heads to use modular contracting when acquiring major information systems.[^144] Designed to transform federal IT acquisitions into a results-oriented procurement system, [^145] under modular contracting, complex systems are disaggregated into several discrete, interoperable services and procured accordingly.[^146] To "reduce program risk and incentivize contractor performance while meeting the government's need for timely access to rapidly changing technology," [^147] ITMRA Section 5202 states that agencies *should* "to the maximum extent practicable" use modular contracting to acquire major systems, and *may* use modular contracting for all other systems.[^148] The Act notes that modular contracts are easier to manage, have an increased likelihood of success when implementing complex systems, mitigate risk through compartmentalization, and allow subsequent increments to take advantage of advances in technology.[^149] In its traditional form, however, modular contracting still requires that specifications be known and documented prior to each module, and thus is not fully compatible with agile methods.[^150]
 
 By forcing requirements to be outlined at the onset of the process, the procurement vehicles outlined above force contracting agencies to use outdated development methods and help to perpetuate the stereotype that government systems are overpriced, inefficient, and obsolete at the time of delivery.
 
-## V. Significant Reform is Necessary to Allow Federal IT Procurement to Take Advantage of Industry Advances that Have Far Outpaced Laws Intended to Govern Them
+## V. Significant reform is necessary to allow federal IT procurement to take advantage of industry advances that have far outpaced laws intended to govern them {#v-significant-reform-is-necessary-to-allow-federal-it-procurement-to-take-advantage-of-industry-advances-that-have-far-outpaced-laws-intended-to-govern-them}
 
 For the Federal Government to become more agile, three distinct but parallel initiatives are necessary. First, COs and technical representatives must be educated in proven methods for implementing agile in government contracting. Second, statutory requirements encouraging agencies into waterfall frameworks by demanding extensive requirements documentation pre-award should be avoided through alternative contracting vehicles. Finally, even if permitted by law, proponents must garner significant top-down support from within their agencies for agile practices to be accepted.
 
-### A. COs and COTRs Require Education Before Agile Can be Introduced to the Federal Contracting Environment
+### A. COs and COTRs require education before agile can be introduced to the federal contracting environment {#a-cos-and-cotrs-require-education-before-agile-can-be-introduced-to-the-federal-contracting-environment}
 
 Before federal IT procurement can embrace agile methodologies, best-practices education is required on two levels. First, COs must learn proven approaches to agile contracting. Second, technical officers within the agency must learn proven approaches to agile project management in the government sector.
 
@@ -187,7 +187,7 @@ Solicitations should outline functional rather than technical requirements [^153
 
 Alongside existing professional development efforts, contracting organization technical representatives must be trained in proven methods for executing and managing development projects through an agile framework. This may include formal workshops for employees; the recruitment of experienced, private sector project managers; or a push to increase awareness of agile methodology and educational resources already at agencies' disposal.
 
-### B. Existing Procurement Requirements Demand Extensive Documentation Up Front, Forcing Agencies into Waterfall Frameworks
+### B. Existing procurement requirements demand extensive documentation up front, forcing agencies into waterfall frameworks {#b-existing-procurement-requirements-demand-extensive-documentation-up-front-forcing-agencies-into-waterfall-frameworks}
 
 Even if agile-friendly contracts are prepared, executed, and overseen successfully, two statutory stumbling blocks may hinder agile's adoption: (i) the solicitation and subsequent award of the contract; and (ii) the governance of the contract while it is in progress.[^154]
 
@@ -203,7 +203,7 @@ Under FAR 36.601(4)(a)(3), to be eligible for the architecture-engineering route
 
 FAR 39.103 allows agencies to break large acquisitions into several smaller acquisition increments.[^158] To aid in accounting, budgeting, and documentation, an agile procurement can be contracted as one overarching contract defining the scope of the work and outlining a schedule by which each sprint's focus will be defined. This large contract may incorporate smaller contracts for each subsequent sprint, if necessary, as part of a process wholly in line with the Government's push toward system-oriented architectures.
 
-### C. COs Lack Top-Down Support for IT Procurement Reform
+### C. COs lack top-down support for IT procurement reform {#c-cos-lack-top-down-support-for-it-procurement-reform}
 
 The above goals cannot be realized without significant top-down support from the White House Office of Science and Technology Policy, OMB, and Chief Technology Officers at each agency. COs must be empowered to take risks with such an unconventional approach. While top administration officials have made statements supporting an agile approach to IT procurement reform, such rhetoric remains noncommittal. Tangible, specific guidance from senior administration officials to agency CIOs and CFOs must occur in order for innovation to succeed.
 

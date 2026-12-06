@@ -34,7 +34,7 @@ As a side project to scratch an intellectual itch, I created [Licensee](https://
 
 To encourage open source license adoption, we [launched choosealicense.com](https://github.blog/2013-07-15-choosing-an-open-source-license/) in hopes of demystifying the confusing world of open source licensing, and added a license picker to the repository creation flow, a move that had [a noticeable impact on the number of open source projects on GitHub](https://github.blog/2015-03-09-open-source-license-usage-on-github-com/). Today, Licensee continues to power license detection on GitHub (and [our own internal compliance tooling](https://github.com/licensee/licensed)), making high-confidence license information available via the GitHub UI (and API). It tells you exactly what you can and can't do with a given project, and it nudges the universe of open source licensing toward standardization along the way.
 
-## 6. Trust and Safety
+## 6. Trust and safety {#6-trust-and-safety}
 
 In 2016, after surprising my team (and then department head) at an offsite ("mini-summit" in GitHub speak) with a presentation on why my role should be eliminated, I moved to the Product organization, and after several rounds of pleading that I was a poor fit, became the Product Manager for what eventually became our Trust and Safety team. :quote[Our job was to make sure developers didn't have to risk their privacy or personal safety to participate in the open source community on GitHub.]{#privacy-or-personal-safety}
 

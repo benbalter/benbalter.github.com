@@ -32,7 +32,7 @@ The CMS is dead. Long live the CMS.
 
 <!-- more -->
 
-## The Results
+## The results {#the-results}
 
 :::warning
 Geek Content!
@@ -67,7 +67,7 @@ Command: `siege -c 20 -t 30S -b ben.balter.com`
 
 The first test was to benchmark the homepage, the most heavily trafficked page on the site. Given 30 seconds of continuous traffic from 20 concurrent users, Bluehost was able to serve a meager 40 users. AWS managed an impressive 2000 users during that same time period (a 50x performance improvement), and did so twice as fast. Enter Jekyll with more than 2600 users (65x increase), responding on average to each in less than a quarter of a second.
 
-#### Homepage via shared Hosting (Bluehost)
+#### Homepage via shared hosting (Bluehost) {#homepage-via-shared-hosting-bluehost}
 
 ```console
 Transactions:              40 hits
@@ -84,7 +84,7 @@ Longest transaction:          0.71
 Shortest transaction:          0.47
 ```
 
-#### Homepage via Varnish + Microcache + Page Cache + Object Cache (AWS)
+#### Homepage via Varnish + Microcache + page cache + object cache (AWS) {#homepage-via-varnish--microcache--page-cache--object-cache-aws}
 
 ```console
 Transactions:            1954 hits
@@ -124,7 +124,7 @@ Command: `siege -c 20 -t 30S -b ben.balter.com/aaaaaaa/`
 
 The true challenge comes in not from serving a static front page (which is presumably cached by WordPress after the first request), but in what happens when it has to reach into the database to retrieve content, for example, when processing a page that doesn't exist.[^3] Bluehost squeezed out a single response each second, AWS just over 50, and Jekyll didn't flinch at 80.
 
-#### 404s via shared Hosting (Bluehost)
+#### 404s via shared hosting (Bluehost) {#404s-via-shared-hosting-bluehost}
 
 ```console
 Transactions:              30 hits
@@ -141,7 +141,7 @@ Longest transaction:         22.88
 Shortest transaction:          0.00
 ```
 
-#### 404s via Varnish + Microcache + Page Cache + Object Cache (AWS)
+#### 404s via Varnish + Microcache + page cache + object cache (AWS) {#404s-via-varnish--microcache--page-cache--object-cache-aws}
 
 ```console
 Transactions:            1567 hits

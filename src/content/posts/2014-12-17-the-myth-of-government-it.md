@@ -20,7 +20,7 @@ It's not malicious, but, given the demographics of government IT, new ideas like
 
 At each agency the most valuable tool against that FUD (fear, uncertainty, and doubt) is not to ask "may I?", but rather, to get directly to the ground truth of what exactly needs to be done to get relevant stakeholders to "yes" (and who exactly those stakeholders are). *Using X service is going to violate agency policy? Do you have a copy of that policy I can read? Can you give me a checklist of everything we need to do to be in compliance with that policy? When was it last updated? Who can we talk to about getting that policy changed?*
 
-## Rewarding the risk-averse
+## Rewarding the risk-averse {#incentivizing-the-risk-averse}
 
 Government is often accused of harboring a CYA culture. Trying what's perceived as new and risky (whether it is or not) may get you in trouble, but absent the profit motive regularly found in the private sector, there's little incentive to offset that risk or do anything other than what's already been done. Put differently, a bureaucracy's primary goal is to ensure its own survival, and through that lens, individual changes are categorically perceived as a threat. As a result, you see two things:
 

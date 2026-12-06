@@ -29,7 +29,7 @@ I gave a brief [lightning talk at April's WordPress DC Meetup](https://www.meetu
   - Functions – predefined set of actions; always followed by "`( )`"
   - Don't forget semicolons
 
-## Links to Resources Mentioned
+## Links to resources mentioned {#links-to-resources-mentioned}
 
 - HTML
 

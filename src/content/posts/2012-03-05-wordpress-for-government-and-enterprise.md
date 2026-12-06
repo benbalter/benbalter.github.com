@@ -11,9 +11,9 @@ Over the past several years WordPress's market share has enjoyed explosive growt
 
 Drupal powers twice as many federal .govs as every other CMS combined. That's more than six Drupal sites for every one WordPress .Gov alone, not to mention the Joomlas, MovableTypes, and SharePoints of the world. The build-it-yourself software powers the White House, the House of Representatives, half a dozen agencies, and countless data-driven microsites like Recovery.gov and the IT Spending Dashboard, and its public sector use is [equally if not more impressive abroad](https://groups.drupal.org/node/19885).
 
-## A Problem of Perception
+## A problem of perception {#a-problem-of-perception}
 
-### Typical Enterprise Misconceptions
+### Typical enterprise misconceptions {#typical-enterprise-misconceptions}
 
 - WordPress is a blogging platform
 - WordPress doesn't scale well
@@ -39,7 +39,7 @@ Among those empowered to make purchasing decisions, there seems to be a sense th
 | Themes            | [893](https://www.drupal.org/project/themes)    | [1,426](http://wordpress.org/extend/themes/) (1.5x)        |
 | Community[^2]     | 1.5 Million                                | N/A                                                        |
 
-## Beyond Cowboy Coders
+## Beyond cowboy coders {#beyond-cowboy-coders}
 
 The two communities reflect their underlying software's position in the broader market. CodePoet.com, for example, a directory of WordPress consultants curated by Automattic, lists [a mere thirteen firms in North America that seek jobs over $250,000](http://codepoet.com/browse/regions/north-america/platforms/wordpress/project-size/250000-250000/)(often a small price tag for government or corporate sites), while its Drupal counterpart lists roughly 80 firms that specifically target [government](https://www.drupal.org/drupal-services/all/Government), [enterprise](https://www.drupal.org/drupal-services/all/Enterprise), and [NGO clients](https://www.drupal.org/drupal-services/all/Non-profit) daily.
 
@@ -51,19 +51,19 @@ The results of the recent WordPress survey suggest that the majority of sites us
 
 Especially in the buttoned-up context of corporate and government installs, "blog" can be a dirty word. Yet, to get the title of any site, the command we all still run is `get_bloginfo()`. Inside `<?php` tags and out, the technology we have created has far outpaced the metaphor we use to describe it.
 
-## 2. Make New Friends
+## 2. Make new friends {#2-make-new-friends}
 
 In a typical procurement, be it a federal agency, mid-sized corporation, or local municipality, the CMS does not come first. In fact, many stakeholders wouldn't know the site's underlying technology if it weren't for the logo on the login screen. A firm with a strong reputation in the industry is sought, and based largely on their recommendation, the technology – be it proprietary, open source, or purpose-built – is chosen by evaluating each across a handful of metrics.
 
 We all know the decision points. Performance and scaling, handling of complex data types, managing user roles, and so on. All challenges that WordPress doesn't even flinch at, yet the perception among the uninitiated is still widely that between open source alternatives, WordPress is the least-accomplished in the bunch. Whether it's inviting nearby firms to your next meetup, giving a WordPress talk at a non-WordPress conference, or just being an exemplar in your local development community, we need to show the tie-wearing few in the conference room that you don't have to be boring, overly complex, or unnecessarily expensive to get the job done right.
 
-## 3. But Wait, There's More…
+## 3. But wait, there's more… {#3-but-wait-theres-more}
 
 WordPress consultants are great at selling themselves, but rarely does anyone ever sell WordPress. Ask me why an agency or municipality should adopt Sharepoint, and I have page after page of [focus-group tested material tailored to my industry](http://sharepoint.microsoft.com/en-us/product/benefits/Pages/default.aspx). Ask me why anyone should use WordPress, and [I'm pretty much left to fend for myself](/2011/09/01/why-wordpress/). Somewhat counterintuitive in a world of free software, migrating to WordPress comes with significant costs that firms need to take into account, both real and imagined, costs that the technology's ambassadors must actively overcome. Beyond actual development and training costs, there are perceived risks of an immature codebase, insecure plugins, and a general inability to do the job.
 
 One of WordPress's greatest strengths is its tight-knit cadre of dedicated enthusiasts. Yet it can often be hard for those on the inside to see things as those outside do. Think about those who have not yet tasted just how sweet the punch is. The name WordPress most often makes its way into a CIO's inbox, for example, only when there's been a security breach, not when there's been a feature release. Where other platforms have stagnated, WordPress's "can-do" attitude has forged onward introducing even more one-of-a-kind features, yet all too often they go unnoticed or underappreciated where it matters. Both collectively and individually, for WordPress to gain the respect of "the man," we must seek to broadcast its excellence. Now is not the time for humility.
 
-## 4. Build Serious Features for Serious Users
+## 4. Build serious features for serious users {#4-build-serious-features-for-serious-users}
 
 [WordPress's core philosophy](https://wordpress.org/about/philosophy/) has always been to "code for the majority" and with the amount of customization required out-of-the-box to do just about anything, arguably Drupal's philosophy has been "code for yourself." While Automattic does a great job with [the CNN's and TechCrunch's of the world](http://en.wordpress.com/notable-users/), there's a huge opportunity here for developers to fill a void by giving rise to a new generation of core features, plugins, and themes with "serious" implementations in mind. Rather than another social media plugin, what's the next big thing? Large-scale data? Geolocation? APIs and interoperability?
 
@@ -75,7 +75,7 @@ It's important to note, though, it's not a zero-sum game. Drupal doesn't compete
 
 WordPress and government just make sense. As public institutions both large and small face growing budget concerns and begin to shift many of their services to the web, a platform like WordPress built with engagement, collaboration, and dialogue is the ideal fit, not to mention, incredibly persuasive when compared to expensive, proprietary, or purpose-built alternatives.
 
-## We All Have a Stake
+## We all have a stake {#we-all-have-a-stake}
 
 Whether WordPress is your primary source of income, a hobby, or just the thing that powers your personal site, we all have a stake in WordPress's future. The community needs to stay true to its scrappy roots. After all, there's no sense selling the couch to buy a new TV. Yet, to be taken seriously by the public sector as a platform for more than sharing photos of kittens and chronicling teenage angst, we must first take ourselves seriously, and take baby steps to bring government adoption in line with the WordPress community's otherwise unparalleled and well-deserved success.
 

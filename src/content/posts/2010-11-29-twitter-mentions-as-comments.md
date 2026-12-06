@@ -18,7 +18,7 @@ Twitter Mentions as Comments does exactly what it promises to do – scours Twit
 - Option to specify which posts to check (for example, 10 most recent posts, all posts, front page only)
 - Smart Caching of Tweets and user data – retrieves only what it needs to save on API calls and server load
 
-## Planned Features
+## Planned features {#planned-features}
 
 - Dynamic resizing of Twitter profile images to fit WordPress theme
 - Prioritization of newer posts

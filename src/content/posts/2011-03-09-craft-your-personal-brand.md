@@ -37,7 +37,7 @@ I gave a brief talk at March's joint [WordPress DC and Hacks/Hackers DC MeetUp](
 - [Subscribe to Comments](https://wordpress.org/plugins/subscribe-to-comments/)
 - [Syntax Highlighter Evolved](https://wordpress.org/plugins/syntaxhighlighter/)
 
-## Additional Resources
+## Additional resources {#additional-resources}
 
 - [Rapportive](http://rapportive.com/)
 - [How to generate a QR code](http://thenextweb.com/socialmedia/2010/10/13/bit-ly-now-lets-you-add-qr-codes-to-links-in-seconds/)

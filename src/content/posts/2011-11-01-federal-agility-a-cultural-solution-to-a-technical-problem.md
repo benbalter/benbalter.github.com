@@ -10,7 +10,7 @@ Federal IT infrastructure is beginning to show its age, losing its ability to se
 
 Agile development has an established history in the private sector. Tracing back to Toyota's lean engineering practices of the '70s, agile is essentially an incremental approach to software development that breaks a project into many independent, fungible tasks. Unlike traditional waterfall development, it does not seek to build software in a sequential, step-wise manner. Instead, it recognizes the reality that both requirements and technology are unpredictable and change over time. As a result, project plans are continuously inspected and adapted through iterative, rapid prototyping. Empirically, agile delivers software faster, cheaper, and with a greater emphasis on end user value.
 
-## Technology has Outpaced the Laws that Govern its Adoption
+## Technology has outpaced the laws that govern its adoption {#technology-has-outpaced-the-laws-that-govern-its-adoption}
 
 Yet despite these advantages, traditional government contracts have not been conducive to agile, and with good reason: As a matter of public policy, procurement regulations force agencies to prefer full and open competition over sound project deliverables. By purposeful design, federal procurement emphasizes the process surrounding the purchase, not on the purchase itself. To ensure bidders have equal footing, traditional contracting vehicles require that stable requirements be outlined up front and rigidly adhered to, regardless of advancements in technology or changes to the agency's needs. From the agency's perspective, contracting officers must often secure and commit funding well in advance, rendering adaptation impossible and Agile's "I'll know it when I see it" approach somewhat counterintuitive. Making matters worse, agencies rightly trying to minimize transaction costs must approach projects as large, single-pass batches rather than addressing the constituent parts as needed. All too often, that forces them into organization-wide transformations doomed from the start. These procedural necessities, rarely present in the private sector, are toxic to an approach that thrives on small iterations. They also create significant lead times that further hinder agencies' ability to respond to their customers' needs.
 
@@ -46,7 +46,7 @@ Relevant stakeholders within an agency must also be empowered to take risks with
 
 It would be foolish to suggest that a transition to agile can happen on a government-wide or even agency level. Instead, like the processes it espouses, the push for agile should be iterative and rely almost exclusively on successive prototyping across business units. Individual projects, or even segments of individual projects, should be attempted using a fully agile framework, and slowly iterate through the agency's efforts as subsequent development efforts learn from the evaluation of past sprints.
 
-## Beyond Technology
+## Beyond technology {#beyond-technology}
 
 Government agility is not important in so far as it helps agencies hit increasingly frugal budget targets, but rather because when federal projects are not delivered on time and on budget agency objectives suffer. IT programs that cost more than they should or ultimately fail to meet agency needs mean the Department of Education helps fewer students, the Department of Health and Human Services fosters cures for fewer patients, and the Department of Commerce creates fewer opportunities for the unemployed.
 

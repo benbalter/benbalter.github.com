@@ -7,7 +7,7 @@ writtenAtGitHub: true
 
 Two of the most frequent questions I get, as GitHub's Government Evangelist (other than "is that your real title?"), are "what exactly does a Government Evangelist do?", almost always followed by "wait, but why would GitHub do that?". Here's the what and why, along with why it's important to the open source community that roles like that exist, at GitHub and elsewhere:
 
-## What is a Government Evangelist
+## What is a government evangelist {#what-is-a-government-evangelist}
 
 In a sentence, the Government Evangelist role at GitHub is about helping government agencies to ship (open source) software better: to fold the map in half, and bring the West coast a bit closer to the East coast. We encourage agencies to take the first, often scary, step into the world of open source, open data, and open government, and to make sure that once they do, the agency has the resources and support they need to succeed.
 

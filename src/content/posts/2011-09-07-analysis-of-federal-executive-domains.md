@@ -6,7 +6,7 @@ archived: true
 
 The White House's Office of Management and Budget recently released a list of all domains owned and operated by federal executive agencies. Using a tool I built earlier called [Site Inspector](https://github.com/benbalter/Site-Inspector) which provides information about a domain and its technical capabilities, I imported the list into the content management system WordPress, and created a plugin called [Domain Inventory](https://github.com/benbalter/Domain-Inventory) to scan each domain and curate the results. A summary of my preliminary results appears below.
 
-## The project tracks each Federal Executive .Gov by
+## The project tracks each federal executive .gov by {#the-project-tracks-each-federal-executive-gov-by}
 
 - **Agency** (as provided in the data.gov list)
 - **Server status** (response code, if it is reachable, etc.)
@@ -19,7 +19,7 @@ The White House's Office of Management and Budget recently released a list of al
 - **Script Library** (do they use common JavaScript libraries)
 - **HTTPS Support** (is the site browsable via the secure HTTPS protocol)
 
-## Key Highlights of the Preliminary Results
+## Key highlights of the preliminary results {#key-highlights-of-the-preliminary-results}
 
 - Only 73% of domains are live and in use
 - *Of live domains* 80% are accessible without typing the `www.` prefix.

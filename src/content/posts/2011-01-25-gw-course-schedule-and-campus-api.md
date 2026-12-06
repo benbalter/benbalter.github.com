@@ -15,7 +15,7 @@ Creative ideas on how best to use the information welcome in the comments below.
 
 ---
 
-## Course Schedule
+## Course schedule {#course-schedule}
 
 ### Departments
 
@@ -77,7 +77,7 @@ Creative ideas on how best to use the information welcome in the comments below.
   </courses>
   ```
 
-## Campus Map
+## Campus map {#campus-map}
 
 ### Categories
 
@@ -133,7 +133,7 @@ Creative ideas on how best to use the information welcome in the comments below.
   </buildings>
   ```
 
-## API Wrapper
+## API wrapper {#api-wrapper}
 
 ### Source
 
@@ -147,7 +147,7 @@ Creative ideas on how best to use the information welcome in the comments below.
 <?php $gwapi = new gw_api; ?>
 ```
 
-#### List Departments
+#### List departments {#list-departments}
 
 ```php
 <?php
@@ -157,13 +157,13 @@ echo $department->departmentname . '<br />';
 ?>
 ```
 
-#### Get Course Schedule for Fall 2011
+#### Get course schedule for fall 2011 {#get-course-schedule-for-fall-2011}
 
 ```php
 <?php $courses = $gwapi->get_schedule('2011','03','ACCY');?>
 ```
 
-#### Get Course Schedule for current term
+#### Get course schedule for current term {#get-course-schedule-for-current-term}
 
 ```php
 <?php $courses = $gwapi->get_schedule(null,null,'ACCY'); ?>
@@ -175,7 +175,7 @@ echo $department->departmentname . '<br />';
 <?php $categories = $gwapi->get_map(); ?>
 ```
 
-#### Get Buildings
+#### Get buildings {#get-buildings}
 
 ```php
 <?php $buildings = $gwapi->get_map('academic'); ?>

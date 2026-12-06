@@ -8,7 +8,7 @@ Today countless teams are using WordPress to drive collaboration and facilitate 
 
 [Slides](https://speakerdeck.com/benbalter)
 
-## Plugins Mentioned
+## Plugins mentioned {#plugins-mentioned}
 
 - [WP Document Revisions](/2011/08/29/wp-document-revisions-document-management-version-control-wordpress/)
 - [Edit Flow](https://editflow.org)
