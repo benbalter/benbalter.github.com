@@ -49,6 +49,7 @@ These run automatically as part of `npm run build` (in order: `astro build` → 
 | `gsc-mcp` | Start the [Google Search Console MCP server](https://github.com/AminForou/mcp-gsc) that [`.mcp.json`](../.mcp.json) registers for Claude Code (queries, clicks, positions, sitemaps, URL inspection). Needs `GSC_SERVICE_ACCOUNT_KEY` in `.env` as an `op://` reference to a service-account key whose account has Restricted (read-only) access to the property; the key stays in memory | Started by Claude Code | Search performance questions; see "Finding Quick Wins" in the `seo` agent |
 | `gsc-report.ts` | Print a Markdown Search Console report: totals against the previous period, pages that gained or lost clicks, striking-distance queries (positions 8–20), top-ranking queries nobody clicks, sitemap health, and index status of recent posts. Uses the same `GSC_SERVICE_ACCOUNT_KEY` as `gsc-mcp` (JSON, base64, or `op://`) with a read-only scope. Search data is private: stdout only, never CI or a commit | `npm run gsc-report` (`-- --days 7`) | Run by the monthly Search Console routine; locally for a quick check |
 | `check-content-integrity.ts` | Flag post changes that go beyond prose: >10% word loss, or any edit to code blocks, inline code, scripts/styles, URLs, or blockquote text. Fails only for bulk diffs (6+ posts) without a `Content-Integrity: reviewed` commit trailer; smaller diffs get warnings | `npm run check-content-integrity -- --base=<ref>` | Runs in CI; run locally before committing any automated pass over the archive |
+| `glossary-vocab.ts` | Regenerate the committed Vale vocabulary (`.github/styles/config/vocabularies/Glossary/accept.txt`) from `src/data/acronyms.yml`, so BenBalter.Acronyms treats glossary acronyms as defined | `npm run glossary-vocab` | After editing the glossary; `npm run lint` runs it, and a test fails when the two drift |
 
 ### Utilities
 
@@ -97,6 +98,7 @@ npm run lint-md        → remark + markdownlint-cli2
 npm run lint-text      → textlint
 npm run validate-seo   → script/validate-seo.ts (via tsx)
 npm run check-content-integrity → script/check-content-integrity.ts (via tsx)
+npm run glossary-vocab → script/glossary-vocab.ts (via tsx)
 npm run check-image-privacy → script/check-image-privacy.ts (via tsx)
 npm run test           → astro check + check:tooling + lint-check + Vitest
 npm run test:vitest    → Vitest unit tests

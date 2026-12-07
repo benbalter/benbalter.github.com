@@ -1,30 +1,26 @@
 /**
- * The glossary's Vale vocabulary must list exactly the acronyms (and the parts of hyphenated ones, like DPUB-ARIA) in
- * src/data/acronyms.yml that BenBalter.Acronyms can match (2–5 capitals).
- * Those acronyms get a tooltip on first use, so the vocabulary tells Vale
- * they're defined. Regenerate the file from the YAML when this fails.
+ * The committed glossary vocabulary must match src/data/acronyms.yml.
+ * When this fails, run `npm run glossary-vocab` and commit the result.
  */
 
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
-import { load } from 'js-yaml';
+import { GLOSSARY_PATH, VOCABULARY_PATH, glossaryVocabulary } from './glossary-vocabulary';
 
 describe('acronym glossary vocabulary', () => {
-  it('matches src/data/acronyms.yml', () => {
-    const entries = load(readFileSync(join(process.cwd(), 'src/data/acronyms.yml'), 'utf-8')) as {
-      acronym: string;
-    }[];
-    const expected = entries
-      .flatMap((entry) => entry.acronym.split('-'))
-      .filter((acronym) => /^[A-Z]{2,5}$/.test(acronym))
-      .sort();
-    const vocab = readFileSync(
-      join(process.cwd(), '.github/styles/config/vocabularies/Glossary/accept.txt'),
-      'utf-8',
-    )
-      .split('\n')
-      .filter(Boolean);
-    expect(vocab).toEqual(expected);
+  it('matches src/data/acronyms.yml (run `npm run glossary-vocab` to fix)', () => {
+    expect(readFileSync(VOCABULARY_PATH, 'utf-8')).toBe(
+      glossaryVocabulary(readFileSync(GLOSSARY_PATH, 'utf-8')),
+    );
+  });
+
+  it('keeps 2–5 capital acronyms and splits hyphenated ones', () => {
+    const yaml = [
+      '- acronym: OKR',
+      '- acronym: DPUB-ARIA',
+      '- acronym: WordPress',
+      '- acronym: M-10-22',
+    ].join('\n');
+    expect(glossaryVocabulary(yaml)).toBe('ARIA\nDPUB\nOKR\n');
   });
 });
