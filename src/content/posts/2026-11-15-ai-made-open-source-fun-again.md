@@ -1,5 +1,6 @@
 ---
 title: AI made open source fun again
+image: /assets/img/wp-document-revisions-commits-by-year-1200x630.png
 description: "Maintaining open source stops being fun when catching up costs more than ignoring it. AI agents flipped that math on my 15-year-old WordPress plugin."
 tldr: "AI agents took over the toil on my 15-year-old WordPress plugin, and maintaining it got fun again. Point agents at the work you've been dreading, read every diff, and keep the decisions for yourself."
 ---

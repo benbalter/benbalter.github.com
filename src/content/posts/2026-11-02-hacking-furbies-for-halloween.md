@@ -1,5 +1,5 @@
 ---
-title: How I over-engineered Halloween with two hacked Furbies
+title: Over-engineering Halloween with hacked Furbies
 description: "Two hacked Furby Connects by my front door bickered at trick-or-treaters all night: an evil pink one with demon eyes and a sweet blue one, cued by a Bluetooth board hidden under the candy bowl."
 image: /assets/img/furby-halloween-porch-1200x630.jpg
 tldr: "Furbies already creep people out, so I leaned in. Two hacked Furby Connects by my front door traded spooky lines all night, an evil pink one and a sweet blue one, cued over Bluetooth by a board hidden under the candy bowl. The code is open source, and you can build your own with a laptop, two Furbies, and a stock Furby DLC."

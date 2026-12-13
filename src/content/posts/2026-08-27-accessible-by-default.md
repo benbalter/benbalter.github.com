@@ -1,6 +1,6 @@
 ---
-title: "Accessible by default: writing a book like software"
-description: "The ebook meets the Web Content Accessibility Guidelines (WCAG 2.1 Level AA): Markdown won't let me fake a heading, and a browser audits every build. axe-core under Playwright catches what Markdown can't check, like color contrast, and nobody had to schedule a week for it."
+title: My ebook was accessible by accident
+description: "My ebook passed an accessibility audit before I ever ran one: Markdown won't let you fake a heading, and a browser checks every build for WCAG 2.1 Level AA. axe-core under Playwright catches what Markdown can't check, like color contrast, and nobody had to schedule a week for it."
 tldr: "Accessibility is mostly setup: pick a format where a heading is really a heading, then let one automated check gate every build. Get those right and every build checks conformance for you. The structure that passes the check is the same one a screen reader and an LLM both read."
 ---
 
