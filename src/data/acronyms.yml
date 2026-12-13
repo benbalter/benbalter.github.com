@@ -6,11 +6,12 @@
 # are safe to add. Curate freely: add a term here and it lights up everywhere.
 #
 # Scope: define genuine jargon — process/role/security/AI terms a reader might
-# not know or benefit from seeing spelled out. Deliberately NOT included are
-# acronyms this audience (engineers, EMs, technical folks) can be assumed to
-# know: computer/web literacy (URL, HTML, HTTP(S), CSS, API, SDK, CLI, PDF, CSV),
-# general business/org (CEO, VP, HR), and ubiquitous shorthand (AI, MVP, DM, IRL,
-# WFH, EOD, 2FA). Spelling those out is noise, not help.
+# not know or benefit from seeing spelled out. Leave out acronyms every reader
+# knows (URL, CEO, PDF): they're the exceptions in vale-styles'
+# BenBalter/Acronyms.yml, the shared list BenBalter.Acronyms already skips.
+# Spelling those out is noise, not help. Technical jargon (PR, CI, SLA) does
+# belong here: the blog doesn't turn on vale-styles' BenBalterTechnical
+# vocabulary, so each one needs an entry and a tooltip.
 #
 # Fields:
 #   acronym  (required)  The exact, case-sensitive string to match.
