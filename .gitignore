@@ -7,6 +7,8 @@ node_modules
 !.github/styles/config/
 .github/styles/config/*
 !.github/styles/config/vocabularies/
+# Synced from vale-styles' BenBalterConfig package; the blog doesn't use it.
+.github/styles/config/vocabularies/BenBalterTechnical/
 # Keep the directory itself: Vale refuses to run (even `vale sync`) when
 # StylesPath doesn't exist, and every style is now a synced package.
 !.github/styles/.gitkeep
