@@ -42,7 +42,7 @@ Strip away the acronyms and conformance levels and what's left is a question abo
 
 An accessible ebook reflows, so a reader sets their own font, size, spacing, and colors instead of squinting at whatever I happened to pick. I'm one of those readers, after enough years of staring at a screen all day. Its navigation works, letting anyone jump straight to the chapter they came for. It reads cleanly aloud, which matters as much for someone on a commute with the screen off as for someone using a screen reader. I can vouch for that part firsthand: I read the whole book screen off, listening straight through, while prepping the narration. A narrated edition turned out to be a much smaller lift than I'd budgeted for, because the structure that passed axe is the structure a voice follows. I wrote up [how the narration came together](/2026/09/08/gif-or-jif-audiobook-both-ways/) separately.
 
-### Exclusion dressed as preference
+### The format decides who gets in
 
 A book that only works at my font size is making the same mistake as a decision that only happens in a meeting. The format quietly decides who gets to participate, and then everyone calls the result a preference.
 

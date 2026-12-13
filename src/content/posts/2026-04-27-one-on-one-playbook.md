@@ -45,7 +45,7 @@ Add context to each item. Don't just write "career growth." Write "I've been thi
 
 ## Skip-levels give leaders unfiltered signal
 
-Skip-level 1\:1s, regular conversations with your manager's manager, build rapport and broader perspective. They're typically less frequent (monthly or quarterly), but they matter for career visibility and organizational context. They give senior leaders unfiltered signal about how the team is actually doing, and they give ICs a line of sight into strategy they wouldn't otherwise have.
+Skip-level 1\:1s, regular conversations with your manager's manager, build rapport and broader perspective. They're typically less frequent (monthly or quarterly), but they matter for career visibility and organizational context. They give senior leaders unfiltered signal about how the team is doing, and they give ICs a line of sight into strategy they wouldn't otherwise have.
 
 ## Anti-patterns to avoid
 

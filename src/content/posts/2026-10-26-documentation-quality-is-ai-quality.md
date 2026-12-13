@@ -61,7 +61,7 @@ A `.docx` is a zipped bundle of XML built for one application to reopen. The boo
 
 > Word processing documents are tiny jails for content. Proprietary formats blend text with the commands the software needs to recreate it, in formats built for the application rather than the reader. We put in text, one of the simplest things computers understand, and get back a mess that only specific software can open. It's like keeping every grocery list inside a screenshot of an Instagram post: the words are there, but only one tool can read them, and you can't edit so much as a typo without retaking the picture.
 
-In 2014, I measured the same sample both ways: 33,621 bytes as Word, 80 as Markdown.[^bytes] Your chatbot throws most of that away before the model ever sees it, and every trip out of the jail is a chance to lose structure, the way that table lost its columns. A smaller file won't fix that. A format where the structure *is* the text will.
+In 2014, I measured the same sample both ways: 33,621 bytes as Word, 80 as Markdown.[^bytes] Your chatbot throws most of that away before the model ever sees it, and every trip out of the jail is a chance to lose structure, the way that table lost its columns. A smaller file won't fix that. A format where the text carries its own structure will.
 
 :::objection[Markdown can't handle merged cells, diagrams, or complex layouts.]
 True, and that's mostly a feature. If a table needs merged cells to make sense, it's usually two tables, and a model will read two simple tables better than one clever one. For the rare document that really needs a layout, keep it in Word, but give it real heading and list styles.
@@ -70,7 +70,7 @@ True, and that's mostly a feature. If a table needs merged cells to make sense, 
 ## Two directions, two tools
 
 - **Getting content in.** [word2md.com](https://word2md.com) converts Word documents to clean Markdown, entirely in your browser, so the file never leaves your computer.
-- **Getting content out.** [md2word.app](https://md2word.app) goes the other way. Your AI assistant drafted the policy in Markdown, but legal wants a Word file they can redline.[^round-trip] md2word builds one, also in your browser.[^source]
+- **Getting content out.** [md2word.app](https://md2word.app) goes the other way. Your AI assistant drafted the policy in Markdown, but legal wants a Word file they can mark up with tracked changes.[^round-trip] md2word builds one, also in your browser.[^source]
 
 Markdown is where you and your AI tools do the work. Word is a delivery format you add at the last possible moment, for the people who need it.
 
@@ -106,7 +106,7 @@ Markdown has bet on structure over formatting for more than twenty years. :quote
 
 [^bytes]: That's about 420 times the bytes (33,621 ÷ 80), which overstates it: most of a `.docx` is fixed overhead that doesn't grow with the document. Bytes aren't tokens, but even the HTML version, a fairer comparison, was about 17 times the Markdown (1,359 ÷ 80).
 
-[^round-trip]: The round trip isn't lossless. When legal sends the redline back, word2md drops the comments and silently accepts every tracked change. Resolve both in Word first, then convert the clean copy and compare it against your source.
+[^round-trip]: The round trip isn't lossless. When legal sends their marked-up copy back, word2md drops the comments and silently accepts every tracked change. Resolve both in Word first, then convert the clean copy and compare it against your source.
 
 [^source]: Both are open source and available in 21 languages. word2md is a 2024 rewrite of [that original Heroku app](https://github.com/benbalter/word-to-markdown-server) ([source on GitHub](https://github.com/benbalter/word-to-markdown-js)), and I built md2word this year ([source on GitHub](https://github.com/benbalter/markdown-to-word-js)).
 

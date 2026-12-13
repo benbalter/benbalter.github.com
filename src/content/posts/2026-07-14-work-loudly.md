@@ -7,7 +7,7 @@ description: "In an office, some visibility is free. Go remote and it's gone. Wo
 
 You did the work. The hard kind: the three weeks of chasing a race condition that only showed up under load, the careful refactor that made the next six features trivial, the quiet design call that saved the team a quarter of pain. Then your performance review comes around, and your manager (who likes you, who's genuinely on your side) can't quite say what you did. Not because the work wasn't real. Because they never saw it happen.
 
-This is the part nobody warns you about when you go remote: In an office, some of your visibility was free. People saw you at the whiteboard, overheard you unblock someone in the kitchen, watched you stay late. None of that was a measure of your impact, but it added up to a vague, ambient sense that you were *doing things*. Take away the building, and that ambient signal goes to zero. The work doesn't get less valuable. It gets less visible. :quote[And invisible work is, for every practical purpose (promotion, credit, getting pulled into the interesting projects), work that didn't happen.]{#q-and-invisible-work-is-for}
+In an office, some of your visibility was free. People saw you at the whiteboard, overheard you unblock someone in the kitchen, watched you stay late. None of that was a measure of your impact, but it added up to a vague, ambient sense that you were *doing things*. Take away the building, and that ambient signal goes to zero. The work doesn't get less valuable. It gets less visible. :quote[And invisible work is, for every practical purpose (promotion, credit, getting pulled into the interesting projects), work that didn't happen.]{#q-and-invisible-work-is-for}
 
 ## Work in the open, not in a summary
 
@@ -30,7 +30,7 @@ Working loudly is the bell: the low-effort, ambient signal that you're on the tr
 It's the objection I hear most.
 
 :::objection[Won't I look like I'm bragging?]
-There's a difference between narrating your work and performing it. Performing busyness is noise *about* work: the "just pushed through lunch 💪" posts, the green-dot theater, the reply-all to look engaged. Working loudly is the work itself, made legible. One is activity cosplaying as impact. The other is impact you can actually point to. If you're sharing the artifact (the issue, the PR, the doc, the decision), you're working loudly. If you're sharing your *effort*, you're just being loud.
+There's a difference between narrating your work and performing it. Performing busyness is noise *about* work: the "just pushed through lunch 💪" posts, the green-dot theater, the reply-all to look engaged. Working loudly is the work itself, made legible. One is activity that imitates impact. The other is impact you can actually point to. If you're sharing the artifact (the issue, the PR, the doc, the decision), you're working loudly. If you're sharing your *effort*, you're just being loud.
 :::
 
 ## The payoff compounds

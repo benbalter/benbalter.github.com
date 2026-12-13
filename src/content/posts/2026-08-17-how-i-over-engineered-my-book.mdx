@@ -112,7 +112,7 @@ Claims is one of **20 single-purpose lenses** in a "prose audits" test, a per-ch
 | Legal | Legal or reputational risk (naming names, unverified claims) |
 | Dated | Perishable references that will age badly ("recently," "this year") |
 | Global | Idioms and cultural assumptions that trip up non-US readers |
-| Dual-audience | Whether a chapter serves managers *and* individual contributors |
+| Dual-audience | Whether a chapter serves both managers and individual contributors |
 | Promise | Whether the chapter delivers on the book's core promise |
 
 Separately, I also had a traits analysis test, which scored each chapter on persuasion and engagement traits, catching prose that was technically clean but flat so I could give it another (human) pass.
@@ -158,7 +158,7 @@ These checks are unglamorous. The bugs they catch break silently in a Friday CSS
 
 ## Building
 
-We've got clean Markdown, and tests that check the content is clean, but we still need to get it into a format that can be published (EPUB, Kindle, paperback in two flavors, and web). Core to that custom build pipeline was [Pandoc](https://pandoc.org/), a universal document converter that can read Markdown and spit out just about anything else. I used Pandoc as the engine, but Pandoc alone gets you a generic document. Turning that into five store-ready formats took a pile of custom tooling.
+I had clean Markdown, and tests that checked the content was clean, but I still needed to get it into a format that can be published (EPUB, Kindle, paperback in two flavors, and web). Core to that custom build pipeline was [Pandoc](https://pandoc.org/), a universal document converter that can read Markdown and spit out just about anything else. I used Pandoc as the engine, but Pandoc alone gets you a generic document. Turning that into five store-ready formats took a pile of custom tooling.
 
 ### A reproducible toolchain
 
@@ -274,8 +274,8 @@ One Markdown source, a linter with opinions, and a build that yells when I'm wro
 | Commits | 5,000+ to get here |
 | Books | 1 (frankly over-engineered, but fun) |
 
-:::objection[Wasn't this over-engineered, procrastination dressed up as rigor?]
-Over-engineered, absolutely. But procrastination it wasn't: of the ~5,000 commits here, only about one in five touched the build tooling at all. The other four were the book. Every check caught something I'd otherwise have shipped. Would I do it again? Without hesitation.
+:::objection[Wasn't this over-engineered, procrastination with a test suite?]
+Over-engineered, absolutely. But procrastination it wasn't: of the ~5,000 commits here, only about one in five touched the build tooling at all. The other four were the book. Every check caught something I'd otherwise have shipped. I'd do it again without hesitation.
 :::
 
 The tooling outgrew the book, too. I pointed the whole apparatus at this blog's fifteen-year archive and caught a 2011 post that had been saying "its clear" where it meant "it's clear" the entire time, the exact missing apostrophe my linter now flags on every keystroke. Thousands of people read it; nobody ever mentioned it. You don't find out. You have to go looking.
