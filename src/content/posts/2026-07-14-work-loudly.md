@@ -45,6 +45,14 @@ I once led a team at GitHub that split, roughly down the middle, into two styles
 
 If you manage people, this is how you lead [without surveilling](/2022/03/17/why-async/#working-asynchronously). You don't need standups-as-status-roundup or "just checking in" pings when the work is legible by default. You can see it, link to it, and build on it. You get to evaluate your team on [what they actually shipped instead of who happened to be online when you looked](/2022/03/17/why-async/#:~:text=measured%20on%20its%20impact). Make the work visible, and you can finally reward outcomes instead of hours. The alternative, rewarding the people who are merely *around*, is how good remote engineers quietly conclude they're better off somewhere else.
 
+## Five ways to work loudly this week
+
+- **Open the issue before you start.** Say what you're trying and why, before you know the answer.
+- **Write the pull request description for the approach.** Explain why, not just what the diff already shows.
+- **Get stuck in public.** Post "here's where I'm stuck, here's what I've ruled out" in a team channel, not a DM.
+- **Share the draft at 40%.** The rough version gets feedback while it can still change the outcome.
+- **Point to the artifact, not the effort.** Link the issue, the PR, the doc, or the decision.
+
 ## The trail test
 
 Here's the test, on the work you're doing right now: could your manager write your review from the trail alone, not from your memory or a meeting you'd have to attend, but from what you've left behind? If yes, you're working loudly. If no, the work might be excellent, and it's still happening where the one person whose job is to see it can't. :quote[Ring the bell.]{#ring-the-bell}
