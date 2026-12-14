@@ -32,7 +32,7 @@ With the exception of [18F](https://web.archive.org/web/20140626163855/https://1
 
 The contract likely calls for a throw-it-over-the-fence workflow, where the agency doesn't even see the code until it's already in production, if at all. That's a long way from open source. Even if asked, the contractors may not have experience with more modern, open source workflows, or with participating in the open source community, creating a bad experience for all involved and further chilling open source efforts across government.
 
-### Contractors rebuild the same software for every agency
+### Contractors rebuild the same software for every agency {#reinventing-the-wheel-as-a-business-model}
 
 I also suspect that federal contractors have a disincentive to open source their work, considering that technical requirements likely don't vary much from agency to agency. :quote[A FOIA request is a FOIA request and a press release is a press release, regardless of whether it's on FAA or FDA letterhead.]{#foia-request-is-foia-request} Open sourcing these solutions the first time around could potentially decrease the demand for that same code being written a second time at the taxpayer's expense.
 
