@@ -20,7 +20,7 @@ It is tempting to try and meet open data benchmarks, at least on face, by publis
 
 ## 4. Curate discrete pieces of data
 
-APIs are most useful when they do the heavy lifting for those consuming them, especially by sifting through large amounts of data for them. In practical terms that means returning data to the most discrete level possible, be it a single row, rather than merely returning a subset of the dataset, or even returning a single cell. Seemingly obvious but often overlooked, a query for the broadband speeds at a given address, for example, should return only the data relating to that address, not the entire city or even state-wide dataset. When developers can query the data directly, they need less development time on their end, so an application is more likely to get built.
+APIs are most useful when they do the hard work for those consuming them, especially by sifting through large amounts of data for them. In practical terms that means returning data to the most discrete level possible, be it a single row, rather than merely returning a subset of the dataset, or even returning a single cell. Seemingly obvious but often overlooked, a query for the broadband speeds at a given address, for example, should return only the data relating to that address, not the entire city or even state-wide dataset. When developers can query the data directly, they need less development time on their end, so an application is more likely to get built.
 
 ## 5. Serve data in multiple formats
 

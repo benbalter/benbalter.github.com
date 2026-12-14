@@ -24,7 +24,7 @@ For 18F, the goal isn't only to deliver the piece of software that they were ask
 
 Sure, it's leading by example, but it's also the teach-a-CIO-how-to-fish strategy, and for them, culture's a first-class deliverable right alongside the open source code that the culture necessitates. Think of them like the "consultant" in the movie Hitch: they're the guy behind the scenes whispering a few pointers in your ear to help you be the best you can be (except without all the food poisoning and rom-com drama).
 
-## The healthcare.gov wake-up call
+## What healthcare.gov changed
 
 To get a better sense of the full picture, let's take a step back for a second: On October 1st, 2013 `healthcare.gov` happened. While surely it wasn't the impetus for modern IT reform efforts, it certainly made them a priority among non-technical decision makers. [The administration quickly realized that throwing more money at "enterprise grade solutions" wasn't a defensible strategy](/2014/12/18/geeks-and-suits/#the-age-of-the-geek), at least not for long. The West Wing knew that the government needed to get smart about technology, and needed to get smart fast. Not to mention, coming off the tech-centric 2008 and 2012 campaign cycles, there was a legacy as "the technology president" at stake.
 

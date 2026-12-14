@@ -8,7 +8,7 @@ You may be familiar with grammar checking tools like Grammarly,[^grammarly] but 
 
 ## Set up the local server
 
-First you need to install the backend server, which is a Java application. You could do this manually or via Docker (trust me, I tried both with varying levels of success), but I recommend letting Homebrew do the heavy lifting for you.[^homebrew] Homebrew creates its own `languagetool-server` executable that wraps the LanguageTool jar around the Homebrew-maintained Java runtime, saving you from having to manage a Java environment yourself. In theory, it "just works." Here's how to install and run it:
+First you need to install the backend server, which is a Java application. You could do this manually or via Docker (trust me, I tried both with varying levels of success), but I recommend letting Homebrew handle it for you.[^homebrew] Homebrew creates its own `languagetool-server` executable that wraps the LanguageTool jar around the Homebrew-maintained Java runtime, saving you from having to manage a Java environment yourself. In theory, it "just works." Here's how to install and run it:
 
 1. `brew install languagetool`
 2. `brew services start languagetool`
