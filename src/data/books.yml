@@ -4,10 +4,6 @@ Management:
     asin: B06XP3GJ7F
     tldr: "A career map for engineering leaders, from mentoring an intern to running teams of teams, by Rent the Runway's former CTO. Practical advice for every step, so you know what the next job asks of you."
 
-  - title: High Output Management
-    asin: B015VACHOK
-    tldr: "It looks like it belongs on the airport bookstore's business-traveler shelf, but don't judge it by its cover. Intel's former CEO explains how to build and grow teams, and it still holds up."
-
   - title: "The Making of a Manager: What to Do When Everyone Looks to You"
     asin: B079WNPRL2
     tldr: "A modern field guide to managing people in tech, from a design leader at Facebook who learned it on the job. Read it before your first one-on-one as a manager, not after."
@@ -20,13 +16,17 @@ Management:
     asin: B00ACC5Z1U
     tldr: "The jump from engineer to manager, told by someone who made it. Corporate politics, conflict, managing your boss, managing other geeks, and that strange ritual called meetings."
 
-  - title: "First, Break All the Rules: What the World's Greatest Managers Do Differently"
-    asin: B01E7M6INO
-    tldr: "Gallup boiled what makes a great workplace down to 12 simple questions, like whether you have what you need to do your job. The counterintuitive lesson is to build on people's strengths instead of fixing their weaknesses."
-
   - title: "Being Geek: The Software Developer's Career Handbook"
     asin: B003XDUCEU
     tldr: "Your career is about more than code. Should you become a manager, tell your boss they're a jerk, or join that startup? If you're a geek, this is the owner's manual for yourself."
+
+  - title: High Output Management
+    asin: B015VACHOK
+    tldr: "It looks like it belongs on the airport bookstore's business-traveler shelf, but don't judge it by its cover. Intel's former CEO explains how to build and grow teams, and it still holds up."
+
+  - title: "First, Break All the Rules: What the World's Greatest Managers Do Differently"
+    asin: B01E7M6INO
+    tldr: "Gallup boiled what makes a great workplace down to 12 simple questions, like whether you have what you need to do your job. The counterintuitive lesson is to build on people's strengths instead of fixing their weaknesses."
 
 Leadership and culture:
   - title: "The Culture Code: The Secrets of Highly Successful Groups"
