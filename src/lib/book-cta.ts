@@ -66,18 +66,15 @@ export function bookCtaHeadline(relation?: BookRelation): string {
 
 /**
  * Book title with its conjunction colorized via the site's signature lime→pink
- * gradient. Surrounding spaces are consumed so `mx-1` controls the total gap
- * (natural spaces + margin would read as an uncomfortably wide space in prose).
+ * gradient. The spaces around it stay in the text: a margin looks the same, but
+ * screen readers and copied text got "OpenandAsync".
  *
  * Matches "&" or the word "and" so the treatment survives the title being
  * spelled either way. Only the first conjunction is styled.
  */
 export const bookTitleHtml = siteConfig.bookTitle.replace(
-  /\s*&\s*|\s+\band\b\s+/i,
-  match => {
-    const conjunction = match.trim();
-    return `<span class="oa-amp mx-1">${conjunction === '&' ? '&amp;' : conjunction}</span>`;
-  },
+  /&|\band\b/i,
+  match => `<span class="oa-amp">${match === '&' ? '&amp;' : match}</span>`,
 );
 
 /**

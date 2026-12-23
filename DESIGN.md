@@ -188,7 +188,7 @@ These colors mirror open-and-async.com and appear only in book promos: `BookCta`
 - **Badge Navy** (`brand-900`): The "Out now" badge background.
 - **Spine Navy** (`brand-600`): Book card and badge borders.
 - **Commit Lime** (`accent-400`): Badge prompt glyph, inline book link, focus outline on book CTAs, and the start of the gradient.
-- **Merge Pink** (`pink-400`): The end of the lime-to-pink gradient on the ampersand and the buy button; the inline book link's hover color.
+- **Merge Pink** (`pink-400`): The end of the lime-to-pink gradient on the title's "and" and the buy button; the inline book link's hover color.
 
 ### Named Rules
 
@@ -291,7 +291,7 @@ Footnotes don't get to push that order down the page. A post with footnotes ends
 
 ### Book CTA (signature component)
 
-A navy card (`brand-950`) with a 12px corner, a 1px `brand-600` border, and a faint commit-graph SVG along its bottom edge. It holds the 3D book cover, a mono "> Out now" badge, the title with a lime-to-pink gradient ampersand, and the gradient buy button. The featured variant fades up on load. It's the only place the site shows color beyond blue.
+A navy card (`brand-950`) with a 12px corner, a 1px `brand-600` border, and a faint commit-graph SVG along its bottom edge. It holds the 3D book cover, a mono "> Out now" badge, the title with a lime-to-pink gradient "and", and the gradient buy button. The keyboard focus ring sits inside the card, since lime on a white page is only 1.55:1. The featured variant fades up on load. It's the only place the site shows color beyond blue.
 
 A post's `bookRelation` front matter (`adapted`, `cut`, `inspired`, or `collected` for a reading list whose posts are mostly in the book; one list in `src/lib/book-cta.ts`) sets the card's headline, makes adapted and inspired posts get the featured variant, and adds the book to the post's structured data. Both cards are `data-nosnippet` so search snippets quote the post, not the promo.
 
@@ -312,7 +312,7 @@ A 320px floating card (8px corners, `shadow-card-hover`, fading up 4px over 150m
 - **Ben's tools** (word2md, md2word): name, a pitch kept under 90 characters so the two-line clamp never cuts it (`src/data/tools.ts`), and a facts line.
 - **Internet Archive snapshot:** the original site as the title, its path in mono, and the capture date with the month spelled out ("April 14, 2015").
 - **GitHub repository and Wikipedia article:** from metadata cached at build time (`npm run link-previews`). GitHub star counts are rounded ("1.6k stars") because the cache drifts, and an archived repository leads its facts line in bold.
-- **Book:** a small version of the book object (navy, 12px corners, the mono "> The book by Ben Balter" badge, the gradient ampersand). No price: the price belongs to the end-of-post promo, not to a card that opens mid-sentence.
+- **Book:** a small version of the book object (navy, 12px corners, the mono "> The book by Ben Balter" badge, the gradient "and"). No price: the price belongs to the end-of-post promo, not to a card that opens mid-sentence.
 
 Every card except the book's has the same anatomy: title, description, then a facts line in `gray-600` (`gray-400` in dark mode) that names the source ("Wikipedia", "GitHub · Ruby · 1.6k stars"). There's no label above the title; the facts line says what kind of thing it is.
 

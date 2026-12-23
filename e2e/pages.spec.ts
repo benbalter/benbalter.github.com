@@ -142,6 +142,28 @@ test.describe('Other Recommended Reading Page', () => {
   });
 });
 
+test.describe('Book launch panel', () => {
+  for (const width of [390, 768, 1280]) {
+    test(`should fit its content at ${width}px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto('/2026/07/21/open-and-async/');
+      await waitForPageReady(page);
+      const panel = page.locator('.book-launch-cta');
+      await expect(panel).toContainText('Open and Async');
+      // The panel hides its overflow, so clipped text never widens the page.
+      const clipped = await panel.evaluate((el) => {
+        const right = el.getBoundingClientRect().right;
+        return [...el.querySelectorAll('p, a')].filter((node) => {
+          const range = document.createRange();
+          range.selectNodeContents(node);
+          return range.getBoundingClientRect().right > right || node.getBoundingClientRect().right > right;
+        }).length;
+      });
+      expect(clipped).toBe(0);
+    });
+  }
+});
+
 test.describe('Other Recommended Reading Redirects', () => {
   // Built file: these rules come from the page's redirect_from front matter.
   const readRedirects = () => readFileSync(resolve(process.cwd(), 'dist-astro/_redirects'), 'utf-8');

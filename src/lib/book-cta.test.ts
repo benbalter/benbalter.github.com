@@ -15,21 +15,21 @@ describe('bookTitleHtml', () => {
     vi.doUnmock('../config');
   });
 
-  it('wraps the word "and" and consumes the surrounding spaces', async () => {
-    expect(await titleHtmlFor('Open and Async')).toBe('Open<span class="oa-amp mx-1">and</span>Async');
+  it('wraps the word "and" and keeps the surrounding spaces', async () => {
+    expect(await titleHtmlFor('Open and Async')).toBe('Open <span class="oa-amp">and</span> Async');
   });
 
   it('wraps an ampersand and escapes it', async () => {
-    expect(await titleHtmlFor('Open & Async')).toBe('Open<span class="oa-amp mx-1">&amp;</span>Async');
+    expect(await titleHtmlFor('Open & Async')).toBe('Open <span class="oa-amp">&amp;</span> Async');
   });
 
   it('keeps the original casing of the conjunction', async () => {
-    expect(await titleHtmlFor('Open AND Async')).toBe('Open<span class="oa-amp mx-1">AND</span>Async');
+    expect(await titleHtmlFor('Open AND Async')).toBe('Open <span class="oa-amp">AND</span> Async');
   });
 
   it('styles only the first conjunction', async () => {
     expect(await titleHtmlFor('Bread and Butter and Jam')).toBe(
-      'Bread<span class="oa-amp mx-1">and</span>Butter and Jam',
+      'Bread <span class="oa-amp">and</span> Butter and Jam',
     );
   });
 

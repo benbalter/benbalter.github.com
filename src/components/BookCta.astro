@@ -45,7 +45,7 @@ const inlineHeadline = headline ?? bookCtaHeadline(relation);
     data-track-book-cta
     data-nosnippet
     data-pagefind-ignore
-    class="book-cta-featured not-prose block overflow-hidden rounded-xl bg-brand-950 border border-brand-600 p-6 md:p-8 relative group no-underline shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-hover-dark motion-safe:hover:-translate-y-px transition-all duration-200 motion-safe:animate-fade-up focus-visible:outline-2 focus-visible:outline-accent-400 focus-visible:outline-offset-2"
+    class="book-cta-featured not-prose block overflow-hidden rounded-xl bg-brand-950 border border-brand-600 p-6 pb-10 md:p-8 relative group no-underline shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-hover-dark motion-safe:hover:-translate-y-px transition-all duration-200 motion-safe:animate-fade-up focus-visible:outline-2 focus-visible:outline-accent-400 focus-visible:-outline-offset-6"
   >
     <svg class="pointer-events-none absolute inset-x-0 bottom-0 w-full h-10 opacity-40" viewBox="0 0 1200 60" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" set:html={commitGraphPaths} />
     <div class="relative flex flex-col md:flex-row md:items-center gap-6 md:gap-8">
@@ -74,7 +74,7 @@ const inlineHeadline = headline ?? bookCtaHeadline(relation);
         {relation && (
           <p class="text-base md:text-lg font-semibold text-white mb-2">{inlineHeadline}</p>
         )}
-        <p class="text-sm md:text-base text-slate-300 mb-5">
+        <p class="text-sm md:text-base text-slate-300 mb-5 hyphens-none">
           {siteConfig.bookDescription}. Drawing on over a decade at GitHub. On Kindle, Apple Books, Kobo &amp; more.
         </p>
         <span class="oa-cta-btn inline-flex items-center gap-1.5 rounded-lg px-5 py-2.5 text-sm font-semibold text-brand-950 transition-all duration-200 whitespace-nowrap">
@@ -87,9 +87,9 @@ const inlineHeadline = headline ?? bookCtaHeadline(relation);
     </div>
   </a>
 ) : (
-  <aside aria-label="Open and Async book" data-nosnippet data-pagefind-ignore class="book-cta-inline not-prose my-8 overflow-hidden rounded-xl bg-brand-950 border border-brand-600 p-5 relative group shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-hover-dark transition-all duration-200 cursor-pointer">
+  <aside aria-label="Open and Async book" data-nosnippet data-pagefind-ignore class="book-cta-inline not-prose my-8 overflow-hidden rounded-xl bg-brand-950 border border-brand-600 relative group shadow-card dark:shadow-card-dark hover:shadow-card-hover dark:hover:shadow-card-hover-dark transition-all duration-200 cursor-pointer">
     <svg class="pointer-events-none absolute inset-x-0 bottom-0 w-full h-7 opacity-35" viewBox="0 0 1200 60" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" set:html={commitGraphPaths} />
-    <div class="relative flex items-center gap-4">
+    <div class="relative flex flex-wrap items-center gap-4 p-5 pb-7">
       <Image
         src={coverImage}
         alt="Open and Async book cover"
@@ -100,7 +100,7 @@ const inlineHeadline = headline ?? bookCtaHeadline(relation);
         decoding="async"
         class="w-16 sm:w-[72px] h-auto shrink-0"
       />
-      <div>
+      <div class="min-w-0 grow basis-32">
         <p class="font-mono text-[0.7rem] uppercase tracking-widest text-accent-400 mb-1">
           <span aria-hidden="true">&gt;</span> Out now
         </p>
@@ -112,9 +112,9 @@ const inlineHeadline = headline ?? bookCtaHeadline(relation);
           target="_blank"
           rel="noopener"
           data-track-book-cta
-          class="inline-flex min-h-6 items-center gap-1.5 text-sm font-semibold text-accent-400 no-underline transition-colors duration-200 before:absolute before:inset-0 before:rounded-xl focus-visible:outline-2 focus-visible:outline-accent-400 focus-visible:outline-offset-2"
+          class="inline-block text-sm leading-6 font-semibold text-accent-400 no-underline transition-colors duration-200 before:absolute before:inset-0 before:rounded-xl focus-visible:outline-2 focus-visible:outline-accent-400 focus-visible:outline-offset-2"
         >
-          Buy Open and Async, {siteConfig.bookPrice} <span aria-hidden="true" class="motion-safe:group-hover:translate-x-0.5 transition-transform duration-200">→</span><span class="sr-only"> (opens in a new tab)</span>
+          Buy Open and Async, <span class="whitespace-nowrap">{siteConfig.bookPrice} <span aria-hidden="true" class="inline-block motion-safe:group-hover:translate-x-0.5 transition-transform duration-200">→</span></span><span class="sr-only"> (opens in a new tab)</span>
         </a>
       </div>
     </div>
@@ -122,14 +122,7 @@ const inlineHeadline = headline ?? bookCtaHeadline(relation);
 )}
 
 <script>
-  import { onPageLoad } from '../scripts/on-page-load';
-  import { track } from '../scripts/track';
-
-  onPageLoad(() => {
-    document.querySelectorAll('[data-track-book-cta]').forEach((link) => {
-      link.addEventListener('click', () => track('book-cta'));
-    });
-  });
+  import '../scripts/track-book-cta';
 </script>
 
 <style>

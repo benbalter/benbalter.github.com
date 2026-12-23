@@ -196,8 +196,9 @@
   margin-bottom: 0.5em;
 }
 
-/* Paragraph spacing */
-.prose p {
+/* Paragraph spacing. The book cards set their own, and this rule is unlayered,
+   so without the exemption it beats their utilities. */
+.prose p:not(:where(.book-cta-inline *, .book-cta-featured *, .book-launch-cta *)) {
   margin-bottom: 1.25em;
 }
 
@@ -1452,6 +1453,7 @@ mark.tk-marker {
   .subscribe-card,
   .book-cta-featured,
   .book-cta-inline,
+  .book-launch-cta,
   .open-source-cta,
   .contact-links,
   .social-link,

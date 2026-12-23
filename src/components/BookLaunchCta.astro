@@ -15,20 +15,10 @@ import coverImage from '../../assets/img/open-and-async-cover.webp';
 // bookTitleHtml + commitGraphPaths shared with BookCta (see lib/book-cta).
 ---
 
-<div data-pagefind-ignore class="book-launch-cta not-prose my-12 motion-safe:animate-fade-up">
+<div data-pagefind-ignore class="book-launch-cta not-prose font-sans my-12 motion-safe:animate-fade-up">
   <!-- Gradient ring wrapper: 2px lime→pink frame with a soft outer glow. -->
   <div class="oa-ring rounded-2xl p-[2px] shadow-card dark:shadow-card-dark">
-    <div class="relative overflow-hidden rounded-2xl bg-brand-950 px-6 py-8 md:px-10 md:py-10">
-      <!-- Stretched link: the whole panel is clickable. Real buttons below sit
-           above this overlay (z-20) so they stay independently focusable. -->
-      <a
-        href={siteConfig.bookUrlLaunchPost}
-        target="_blank"
-        rel="noopener"
-        class="absolute inset-0 z-10 rounded-2xl focus-visible:outline-2 focus-visible:outline-accent-400 focus-visible:outline-offset-2"
-        aria-label={`${siteConfig.bookTitle} is out now. Buy the book`}
-      ></a>
-
+    <div class="relative overflow-hidden rounded-2xl bg-brand-950 px-6 pt-8 pb-14 md:px-10 md:pt-10">
       <svg
         class="pointer-events-none absolute inset-x-0 bottom-0 w-full h-12 opacity-40"
         viewBox="0 0 1200 60"
@@ -38,58 +28,62 @@ import coverImage from '../../assets/img/open-and-async-cover.webp';
         set:html={commitGraphPaths}
       />
 
-      <div class="relative flex flex-col items-center gap-8 text-center md:flex-row md:items-center md:gap-10 md:text-left">
+      <div class="relative flex flex-col items-center gap-8 text-center md:flex-row md:text-left">
         <!-- Cover -->
         <div class="shrink-0">
           <Image
             src={coverImage}
             alt="Open and Async by Ben Balter, book cover"
-            width={240}
-            height={266}
+            width={192}
+            height={213}
             densities={[1, 2]}
             loading="lazy"
             decoding="async"
-            class="mx-auto w-44 md:w-60 h-auto"
+            class="mx-auto w-44 md:w-48 h-auto"
           />
         </div>
 
-        <!-- Copy + actions -->
-        <div class="flex-1">
+        <!-- Copy + actions. Sized for the 40rem post column this always sits in. -->
+        <div class="min-w-0 flex-1">
           <p class="mb-4">
             <span class="inline-flex items-center gap-1.5 rounded-md bg-brand-900 border border-brand-600 px-3 py-1 font-mono text-xs uppercase tracking-widest text-white">
               <span aria-hidden="true" class="text-accent-400">&gt;</span> Out now &middot; {siteConfig.bookLaunch}
             </span>
           </p>
 
-          <p class="text-3xl md:text-5xl font-bold leading-[1.05] text-white">
+          <p class="mb-0 text-3xl md:text-4xl font-bold leading-[1.05] text-white">
             <Fragment set:html={bookTitleHtml} />
           </p>
 
-          <p class="mt-4 text-base md:text-lg text-slate-300 max-w-xl mx-auto md:mx-0">
+          <p class="mt-4 mb-0 text-base text-slate-300 hyphens-none">
             {siteConfig.bookDescription}.
           </p>
 
-          <div class="relative z-20 mt-7 flex flex-col sm:flex-row items-center gap-3 justify-center md:justify-start">
+          <div class="mx-auto mt-7 flex max-w-sm flex-col gap-3 md:mx-0">
             <a
               href={siteConfig.bookUrlLaunchPost}
               target="_blank"
               rel="noopener"
-              class="oa-cta-btn group inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl px-7 py-3.5 text-base font-bold text-brand-950 transition-all duration-200 focus-visible:outline-2 focus-visible:outline-accent-400 focus-visible:outline-offset-2"
+              data-track-book-cta
+              class="oa-cta-btn group inline-flex items-center justify-center gap-2 rounded-xl px-7 py-3.5 text-base font-bold text-brand-950 transition-all duration-200 focus-visible:outline-2 focus-visible:outline-accent-400 focus-visible:outline-offset-2"
             >
               Buy the ebook for {siteConfig.bookPrice}
               <span aria-hidden="true" class="transition-transform duration-200 group-hover:translate-x-0.5">&rarr;</span>
+              <span class="sr-only"> (opens in a new tab)</span>
             </a>
             <a
               href={siteConfig.bookUrlLaunchPost}
               target="_blank"
               rel="noopener"
-              class="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl border border-brand-600 px-7 py-3.5 text-base font-semibold text-white no-underline transition-colors duration-200 hover:bg-brand-900 focus-visible:outline-2 focus-visible:outline-accent-400 focus-visible:outline-offset-2"
+              data-track-book-cta
+              class="inline-flex items-center justify-center gap-2 rounded-xl border border-brand-600 px-7 py-3.5 text-base font-semibold text-white no-underline transition-colors duration-200 hover:bg-brand-900 focus-visible:outline-2 focus-visible:outline-accent-400 focus-visible:outline-offset-2"
             >
               Paperback for {siteConfig.bookPricePaperback}
+              <span class="sr-only"> (opens in a new tab)</span>
             </a>
           </div>
 
-          <p class="mt-4 text-sm text-slate-400">
+          <p class="mt-4 mb-0 text-sm text-slate-400 hyphens-none">
             One link, every store: Kindle, Apple Books, Kobo &amp; more.
           </p>
         </div>
