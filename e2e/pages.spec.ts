@@ -152,6 +152,8 @@ test.describe('Book launch panel', () => {
       await expect(panel).toContainText('Open and Async');
       // The panel hides its overflow, so clipped text never widens the page.
       const clipped = await panel.evaluate((el) => {
+        // Screen reader labels are hidden, so where their text would end doesn't matter.
+        el.querySelectorAll('.sr-only').forEach((label) => label.remove());
         const right = el.getBoundingClientRect().right;
         return [...el.querySelectorAll('p, a')].filter((node) => {
           const range = document.createRange();
