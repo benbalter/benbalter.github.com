@@ -12,26 +12,30 @@ Management:
     asin: B079WNPRL2
     tldr: "A modern field guide to managing people in tech, from a design leader at Facebook who learned it on the job. Read it before your first one-on-one as a manager, not after."
 
+  - title: "Peopleware: Productive Projects and Teams"
+    asin: B00DY5A8X2
+    tldr: "The biggest problems in software are human, not technical, and managers who ignore them pay for it. Decades old and still right about quiet workspaces and teams that jell."
+
   - title: "Managing Humans: Biting and Humorous Tales of a Software Engineering Manager"
     asin: B00ACC5Z1U
     tldr: "The jump from engineer to manager, told by someone who made it. Corporate politics, conflict, managing your boss, managing other geeks, and that strange ritual called meetings."
-
-  - title: "Being Geek: The Software Developer's Career Handbook"
-    asin: B003XDUCEU
-    tldr: "Your career is about more than code. Should you become a manager, tell your boss they're a jerk, or join that startup? If you're a geek, this is the owner's manual for yourself."
 
   - title: "First, Break All the Rules: What the World's Greatest Managers Do Differently"
     asin: B01E7M6INO
     tldr: "Gallup boiled what makes a great workplace down to 12 simple questions, like whether you have what you need to do your job. The counterintuitive lesson is to build on people's strengths instead of fixing their weaknesses."
 
-  - title: "Peopleware: Productive Projects and Teams"
-    asin: B00DY5A8X2
-    tldr: "The biggest problems in software are human, not technical, and managers who ignore them pay for it. Decades old and still right about quiet workspaces and teams that jell."
+  - title: "Being Geek: The Software Developer's Career Handbook"
+    asin: B003XDUCEU
+    tldr: "Your career is about more than code. Should you become a manager, tell your boss they're a jerk, or join that startup? If you're a geek, this is the owner's manual for yourself."
 
 Leadership and culture:
   - title: "The Culture Code: The Secrets of Highly Successful Groups"
     asin: B01MSY1Y6Z
     tldr: "Great culture is a set of learnable behaviors, not luck. Coyle studies high-performing teams and distills what they do: build safety, share vulnerability, and establish purpose."
+
+  - title: "Remote Not Distant: Design a Company Culture That Will Help You Thrive in a Hybrid Workplace"
+    asin: B09VXX4FN3
+    tldr: "Hybrid work needs a culture designed on purpose, not one inherited from the office. A practical guide to keeping a team connected, working asynchronously, having hard conversations, and choosing your hybrid model."
 
   - title: "The Art of Leadership: Small Things, Done Well"
     asin: B088KV4P6T
@@ -45,9 +49,14 @@ Leadership and culture:
     asin: B006IDG1K6
     tldr: "Every organization runs on tribes, groups of 20–150 people that decide how much good work gets done. A 10-year study of 24,000 people maps five stages, from “life sucks” to “life is great.”"
 
-  - title: "Remote Not Distant: Design a Company Culture That Will Help You Thrive in a Hybrid Workplace"
-    asin: B09VXX4FN3
-    tldr: "Hybrid work needs a culture designed on purpose, not one inherited from the office. A practical guide to keeping a team connected, working asynchronously, having hard conversations, and choosing your hybrid model."
+Communicating:
+  - title: "Made to Stick: Why Some Ideas Survive and Others Die"
+    asin: B000N2HCKQ
+    tldr: "Urban legends spread effortlessly while important ideas die in slide decks. The Heath brothers break down why: sticky ideas are simple, unexpected, concrete, credible, emotional, and told as stories."
+
+  - title: Typography for Lawyers
+    asin: "1598390775"
+    tldr: "Lawyers make documents, so the form deserves as much care as the content. A how-to on why typography matters and how to set legal type worthy of its words, useful well beyond the courtroom."
 
 Product and strategy:
   - title: "Good Strategy Bad Strategy: The Difference and Why It Matters"
@@ -117,6 +126,18 @@ Tech, policy, and society:
     asin: B0G3Q5BGRS
     tldr: "Some of tech's richest people would rather replace democratic government with corporate rule than reform it. Durán traces the idea from *The Sovereign Individual* to Thiel, Andreessen, and Musk."
 
+  - title: "Technically Wrong: Sexist Apps, Biased Algorithms, and Other Threats of Toxic Tech"
+    asin: B06XJBGPT9
+    tldr: "The apps we use for everything from groceries to dating are full of oversights, bias, and ethical nightmares. A clear-eyed look at the assumptions and processes in tech that produce them."
+
+  - title: "Big Math: The Hidden Codes That Run Our World"
+    asin: B0GR7HP3WZ
+    tldr: "Simple math gets powerful, and strange, once computers run it at massive scale. Two Cornell mathematicians trace the ideas behind Netflix recommendations, medical imaging, and AI, and ask how to live with math that's outgrowing human understanding."
+
+  - title: "The Internet Of Garbage"
+    asin: B07GT9C337
+    tldr: "Platforms can't end stalking, abuse, or harassment on their own. What they can do is design for better behavior through thoughtful architecture, active moderation, and real community management."
+
   - title: "The Wealth of Networks: How Social Production Transforms Markets and Freedom"
     asin: B0015GWX0S
     tldr: "Collaborators and non-market actors, like Wikipedia and open source, are reshaping how things get made. Benkler argues social production is a real economic force in the networked information economy."
@@ -124,14 +145,6 @@ Tech, policy, and society:
   - title: "Here Comes Everybody: The Power of Organizing Without Organizations"
     asin: B0013TTKQC
     tldr: "Cheap social tools let people form groups without an organization in charge. Shirky shows how that shift changes the way we come together, with lasting economic and social effects."
-
-  - title: "The Internet Of Garbage"
-    asin: B07GT9C337
-    tldr: "Platforms can't end stalking, abuse, or harassment on their own. What they can do is design for better behavior through thoughtful architecture, active moderation, and real community management."
-
-  - title: "Technically Wrong: Sexist Apps, Biased Algorithms, and Other Threats of Toxic Tech"
-    asin: B06XJBGPT9
-    tldr: "The apps we use for everything from groceries to dating are full of oversights, bias, and ethical nightmares. A clear-eyed look at the assumptions and processes in tech that produce them."
 
   - title: The Cluetrain Manifesto
     asin: B002EF2AE8
@@ -141,10 +154,6 @@ Tech, policy, and society:
     asin: B000JMKSE2
     tldr: "With effectively infinite shelf space online, the mainstream shatters into countless niches. Selling a little of a lot can add up to more than chasing the next blockbuster."
 
-  - title: "Big Math: The Hidden Codes That Run Our World"
-    asin: B0GR7HP3WZ
-    tldr: "Simple math gets powerful, and strange, once computers run it at massive scale. Two Cornell mathematicians trace the ideas behind Netflix recommendations, medical imaging, and AI, and ask how to live with math that's outgrowing human understanding."
-
 Government:
   - title: "Hack Your Bureaucracy: Get Things Done No Matter What Your Role on Any Team"
     asin: B09PL57GRD
@@ -153,12 +162,3 @@ Government:
   - title: "Bureaucracy: What Government Agencies Do And Why They Do It"
     asin: "0465007856"
     tldr: "Why agencies behave the way they do, told from the bottom, where the work happens. Neither more money nor smaller government is the answer, and policy is too often written by people who don't understand implementation."
-
-Communicating:
-  - title: "Made to Stick: Why Some Ideas Survive and Others Die"
-    asin: B000N2HCKQ
-    tldr: "Urban legends spread effortlessly while important ideas die in slide decks. The Heath brothers break down why: sticky ideas are simple, unexpected, concrete, credible, emotional, and told as stories."
-
-  - title: Typography for Lawyers
-    asin: "1598390775"
-    tldr: "Lawyers make documents, so the form deserves as much care as the content. A how-to on why typography matters and how to set legal type worthy of its words, useful well beyond the courtroom."
