@@ -1,12 +1,12 @@
 ---
 Management:
-  - title: High Output Management
-    asin: B015VACHOK
-    tldr: "It looks like it belongs on the airport bookstore's business-traveler shelf, but don't judge it by its cover. Intel's former CEO explains how to build and grow teams, and it still holds up."
-
   - title: "The Manager's Path: A Guide for Tech Leaders Navigating Growth and Change"
     asin: B06XP3GJ7F
     tldr: "A career map for engineering leaders, from mentoring an intern to running teams of teams, by Rent the Runway's former CTO. Practical advice for every step, so you know what the next job asks of you."
+
+  - title: High Output Management
+    asin: B015VACHOK
+    tldr: "It looks like it belongs on the airport bookstore's business-traveler shelf, but don't judge it by its cover. Intel's former CEO explains how to build and grow teams, and it still holds up."
 
   - title: "The Making of a Manager: What to Do When Everyone Looks to You"
     asin: B079WNPRL2
