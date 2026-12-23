@@ -16,6 +16,7 @@
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import PageLayout from '../layouts/PageLayout.astro';
+import BookCta from '../components/BookCta.astro';
 import { readFileSync } from 'node:fs';
 import { load } from 'js-yaml';
 import { join } from 'node:path';
@@ -93,7 +94,8 @@ const bookGroups = Object.entries(booksData).map(([category, books]) => ({
     </ul>
   </nav>
 
-  {bookGroups.map(({ category, id, books }) => (
+  {bookGroups.map(({ category, id, books }, index) => (
+    <>
     <section class="not-prose mb-16" aria-labelledby={id}>
       <div class="mb-2 flex items-baseline justify-between gap-4 border-b border-gray-200 pb-3 dark:border-gray-700">
         <h2 id={id} class="m-0 font-sans text-2xl font-semibold text-balance text-gray-900 dark:text-gray-100">
@@ -133,5 +135,13 @@ const bookGroups = Object.entries(booksData).map(([category, books]) => ({
         ))}
       </ul>
     </section>
+    {/* After the first category, not above it, so the recommendations still
+        lead. Kept out of books.yml so it doesn't pose as a neutral pick. */}
+    {index === 0 && (
+      <div class="mb-16 font-sans">
+        <BookCta headline="I wrote one, too. It's about how remote teams build software together." />
+      </div>
+    )}
+    </>
   ))}
 </PageLayout>

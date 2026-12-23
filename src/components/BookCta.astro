@@ -22,15 +22,17 @@ interface Props {
   // chapter). Swaps the inline headline; all read true before and after launch,
   // so no staleness at launch.
   relation?: BookRelation | undefined;
+  // Overrides the inline headline where "this post" doesn't fit, like a page.
+  headline?: string;
 }
 
-const { variant = 'inline', relation } = Astro.props;
+const { variant = 'inline', relation, headline } = Astro.props;
 
 // Explicit, launch-safe headline, shared with the email card. The inline
 // variant always shows it; the featured variant shows it only for posts tied to
 // the book (`relation`). Stating the book lineage is itself the marketing win:
 // "adapted" signals depth, "cut" signals there's more where this came from.
-const inlineHeadline = bookCtaHeadline(relation);
+const inlineHeadline = headline ?? bookCtaHeadline(relation);
 
 // bookTitleHtml + commitGraphPaths shared with BookLaunchCta (see lib/book-cta).
 ---

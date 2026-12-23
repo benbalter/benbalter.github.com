@@ -127,6 +127,13 @@ test.describe('Other Recommended Reading Page', () => {
     expect(href).toContain('tag=benbalter07-20');
   });
 
+  test('should promote Open and Async once', async ({ page }) => {
+    const card = page.locator('.book-cta-inline');
+    await expect(card).toHaveCount(1);
+    await expect(card).toContainText('I wrote one, too.');
+    await expect(card.getByRole('link')).toHaveAttribute('href', /^https:\/\/open-and-async\.com\//);
+  });
+
   test('should display book images', async ({ page }) => {
     const bookImages = page.locator('img[alt]');
     const count = await bookImages.count();
