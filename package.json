@@ -60,7 +60,7 @@
     "image-size": "^2.0.4",
     "js-yaml": "^5.5.0",
     "knip": "6.56.2",
-    "markdownlint-cli2": "^0.24.0",
+    "markdownlint-cli2": "^0.25.0",
     "markdownlint-cli2-formatter-pretty": "^0.0.10",
     "mdast-util-find-and-replace": "^3.0.4",
     "pagefind": "^1.5.2",
