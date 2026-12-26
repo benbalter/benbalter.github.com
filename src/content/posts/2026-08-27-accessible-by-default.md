@@ -10,7 +10,7 @@ The build pipeline behind [*Open and Async*](https://open-and-async.com/?utm_sou
 
 Most of accessibility, at least for a book, is structure. Headings that are actually headings, lists that are actually lists, and links that say where they go.
 
-Markdown is inflexible about that, in the best way. `##` is an `<h2>` or it's nothing. There's no font size to reach for, so there's no way to make a line that *looks* like a heading without being one. Alt text sits on the same line as the image it describes, conspicuously empty when it's missing.
+Markdown is inflexible about that, in the best way. `##` is an `<h2>` or it's nothing. With no font size to reach for, you can't make a line that *looks* like a heading without being one. Alt text sits on the same line as the image it describes, conspicuously empty when it's missing.
 
 [Open a word processor](/2014/03/31/word-versus-markdown-more-than-mere-semantics/#exposing-author-intent) and a heading is a style you're welcome to apply, or you can select the line, bump it to 18pt bold, and move on. Both look identical on the page. Only one of them is a heading when assistive tech comes looking, and nothing in the editor tells you which one you made. :quote[I didn't get real headings through discipline. I got them because my formatting doesn't offer the other option.]{#format-offers-no-option}
 
@@ -18,13 +18,13 @@ And everything downstream inherits those semantics. Pandoc renders the same sour
 
 ## Markdown can't check the parts you didn't write
 
-Three weeks out from launch, the book came out to 575 pages. Print books get bound in signatures (big sheets folded down into 16 or 32 pages at a time), so an odd count meant a blank page at the end. Might as well fill it. At midnight I wrote a one-page back-matter spread (a QR code pointing at the book's [quote wall](https://open-and-async.com/q/)) and print landed at a tidy 576. Deploying on a Friday afternoon, in book form. It went about how you'd expect.
+Three weeks out from launch, the book came out to 575 pages. Print books get bound in signatures (big sheets folded down into 16 or 32 pages at a time), and an odd count meant a blank page at the end. Might as well fill it. At midnight I wrote a one-page back-matter spread (a QR code pointing at the book's [quote wall](https://open-and-async.com/q/)) and print landed at a tidy 576. Deploying on a Friday afternoon, in book form. It went about how you'd expect.
 
-In the EPUB, that QR went out as a bare inline `<svg>`. Nobody marked it decorative or gave it a name, so assistive tech was left to guess. It sat two files away from my own [conformance claims](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html). Every build already ran the rendered book through [axe-core](https://github.com/dequelabs/axe-core), and every EPUB through [EPUBCheck](https://www.w3.org/publishing/epubcheck/) and [Ace by DAISY](https://daisy.org/activities/software/ace/).[^checks][^standards] All three came back green and the book shipped with it.[^found]
+In the EPUB, that QR went out as a bare inline `<svg>`. Nobody marked it decorative or gave it a name, which left assistive tech to guess. It sat two files away from my own [conformance claims](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html). Every build already ran the rendered book through [axe-core](https://github.com/dequelabs/axe-core), and every EPUB through [EPUBCheck](https://www.w3.org/publishing/epubcheck/) and [Ace by DAISY](https://daisy.org/activities/software/ace/).[^checks][^standards] All three came back green and the book shipped with it.[^found]
 
 ### Contrast doesn't exist until the render
 
-Start with contrast, the cleanest example of something the source can't check, because the source doesn't contain it. Markdown has no color. The foreground comes from one CSS rule, the background from another (usually a different file, often behind a media query), and the pair only exists once the cascade has run. There's nothing to grep, so the accessibility suite is [Playwright](https://playwright.dev/) driving a real browser over the built HTML, injecting axe-core into the page, and auditing the DOM the browser actually resolved.
+Start with contrast, the cleanest example of something the source can't check, because the source doesn't contain it. Markdown has no color. The foreground comes from one CSS rule, the background from another (usually a different file, often behind a media query), and the pair only exists once the cascade has run. There's nothing to grep. The accessibility suite is [Playwright](https://playwright.dev/) driving a real browser over the built HTML, injecting axe-core into the page, and auditing the DOM the browser actually resolved.
 
 That's what makes the contrast rule possible. For every text node, axe reads the computed `color` and walks up the ancestors until it finds a background that isn't transparent, blending in any semi-transparent layers it passes through. Then it converts both ends to relative luminance (a weighted brightness value, not the raw RGB), and checks the ratio against [WCAG 1.4.3](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html): 4.5:1 for body text, 3:1 for large text (18pt, or 14pt bold). :quote[The pairs that fail are the ones nobody designed.]{#pairs-nobody-designed} Inline `<code>` inside a tinted callout. A muted caption on a page background that isn't quite white. Two rules that are each fine alone and only meet in the render.
 
@@ -44,7 +44,7 @@ An accessible ebook reflows, so a reader sets their own font, size, spacing, and
 
 ### The format decides who gets in
 
-A book that only works at my font size is making the same mistake as a decision that only happens in a meeting. The format quietly decides who gets to participate, and then everyone calls the result a preference.
+A book that only works at my font size is making the same mistake as a decision that only happens in a meeting. The format decides who gets to participate, and then everyone calls the result a preference.
 
 ### Readers you'll never meet
 
@@ -80,7 +80,7 @@ Do both and accessibility stops being a heroic sprint at the end of the project.
 
 [^gate]: It's a separate CI job rather than a step inside the build, so the audit runs in parallel with the EPUB, Kindle, and PDF builds instead of adding to the critical path. The whole graph finishes in about five minutes, which is the actual reason the checks survived: a gate slow enough to be annoying is a gate you start skipping.
 
-[^qr]: Fixed in v1.0.1. My decorative-image rule matched `<img class="callout-emoji">`, and the QR was neither an `img` nor a callout, so it walked right past. The EPUB postprocessing step now tags QR SVGs with `aria-hidden="true"`, identifying them by the `shape-rendering="crispEdges"` attribute that's unique to QR renders, so the cover art is left alone. Nothing is lost by hiding it. The URL is printed right underneath as a real link.
+[^qr]: Fixed in v1.0.1. My decorative-image rule matched `<img class="callout-emoji">`, and the QR was neither an `img` nor a callout, so it walked right past. The EPUB postprocessing step now tags QR SVGs with `aria-hidden="true"`, identifying them by the `shape-rendering="crispEdges"` attribute that's unique to QR renders. The cover art is left alone. Nothing is lost by hiding it. The URL is printed right underneath as a real link.
 
 [^found]: Not from a check. All three passed it. I caught it weeks later while prepping the audiobook, going through the book with the screen off to decide what the narration should and shouldn't voice. A QR with no accessible name is silent when read aloud, so it stood out by producing nothing at all. That screen-off read-through, which I get into later, is the one audit my pipeline doesn't run.
 

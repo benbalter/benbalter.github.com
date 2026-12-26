@@ -59,7 +59,7 @@ When someone brings you bad news early, :quote[how you react sets the price of e
 
 Punish yellow (the "at risk" status), and you'll get watermelon status updates: green on the outside, red on the inside.
 
-I've been on the receiving end of one. Someone on my team was green for weeks, across every one of their projects. Then the quarter closed, it was time to share results, and I learned the scope had been quietly whittled away the whole time. Deliverables dropped one at a time, never flagged, each project technically "on track" to deliver a little less, until there was little to show for the quarter. No single update was a lie.
+I've been on the receiving end of one. Someone on my team was green for weeks, across every one of their projects. Then the quarter closed, it was time to share results, and I learned the scope had been whittled away the whole time. Deliverables dropped one at a time, never flagged, each project technically "on track" to deliver a little less, until there was little to show for the quarter. No single update was a lie.
 
 Watermelons are usually a rational response to an environment where "at risk" hurts more than silence. If every status you see is green, don't congratulate yourself. Ask what it would cost someone to tell you otherwise, and what's been cut to keep it green.
 
